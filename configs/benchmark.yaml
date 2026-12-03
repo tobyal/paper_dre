@@ -1,4 +1,4 @@
-version: replication-v1
+version: replication-v2
 seeds:
   development: 20261203
   validation: 20261204

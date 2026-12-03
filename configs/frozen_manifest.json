@@ -23,10 +23,10 @@
     "tests/test_replication.py": "09d0aecb372c2d0dea76d84f39d544e44c645ed1fae38a0c6234e2d8cfb09ef5",
     "tests/test_patterns.py": "0501fd6cc48ae02abdca489a6440bb97d12dfbeedc3eedc98dd854b3314901c4",
     "tests/test_coordinates.py": "9dcb517e67e2594d36800dc605f8543e1df069772c59ef1aec9753f77bbc1668",
-    "configs/acceptance_smoke.json": "f85ddd425ca3e66cb75065f23c0da3d9aa57ed377ddc405b1bf1728be6616261",
-    "configs/acceptance_quick.json": "ea36d969f9f37c53ff6bc5dc82240484ad9f146a5d9f14b6b7d28d3acee4fdf5",
-    "configs/benchmark.yaml": "10084e0d77341afe7a3fda90552af4b7a58aa5b898528bb789b433090a26e44c",
-    "configs/acceptance_standard.json": "cb784ea49cbf08549d04af467158fce5e759f05a276764fec066d65f308ded08",
+    "configs/acceptance_smoke.json": "1b7ccb86ed16b90f448073a70d767a23a48b58ada21940917911e91a308ceea3",
+    "configs/acceptance_quick.json": "a8ef08764dfd4d8f188bf104524982ab59575e176c49b5667ef6427566c91b06",
+    "configs/benchmark.yaml": "102e6269c9fd190e083ef0823b9bab7323218da856e05a871166eb8714e6356d",
+    "configs/acceptance_standard.json": "eed1905ecbfe097c0dde7233292654e6f6f19753dbe4cfcb6c8ce5525d7c06e3",
     "data/cases/validation.json": "69352d5276ef101b55d6edb65a63f05235348b949402ac010545bd294ef212f4",
     "data/cases/heldout.json": "38a8f56fe7a13d399494e964cf805001bbced0c495c64a44d5f57bc0c99f52ac",
     "data/cases/development.json": "68ed04b35d187acfe0f39bd324addbcc1b00feb0a9f23ed3ab2bca84aa3580bc",
@@ -49,5 +49,8 @@
     "data/scenes/birdwing_crop.json": "6980e482d4731af226ee8782105805bd47eda81044ff89152601decc344e8c4c"
   },
   "finalized_at": "2026-12-03T17:27:42.430807+00:00",
-  "prefreeze_note": "Scene definitions separated from per-render metadata; reference cache included. No candidate executed before finalization."
+  "prefreeze_note": "Scene definitions separated from per-render metadata; reference cache included. No candidate executed before finalization.",
+  "version": "replication-v2",
+  "correction": "Known exact unmasked determinant required to reject false finite-difference convergence plateaus; all old runs retained and all candidates reevaluated.",
+  "corrected_at": "2026-12-03T17:34:41.150245+00:00"
 }

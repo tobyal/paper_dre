@@ -6,6 +6,7 @@ from mixwell.candidates import run
 from mixwell.baseline.cpu import run as base_run,cases_from_points
 from mixwell.bench.acceptance import measure,decide,METRICS
 from mixwell.bench.data import load
+from mixwell.bench.metrics import distribution
 
 def verify_frozen():
     manifest=json.loads((ROOT/'configs/frozen_manifest.json').read_text())
@@ -20,16 +21,25 @@ def main():
         for key,group in base['groups'].items():
             floor=lims[suite]['floor_evidence'][key]['position_floor']
             lims[suite]['position'][key]={m:1.02*group['position'][m]+floor for m in METRICS}
+        reliable=np.asarray(lims[suite]['geometry_limits']['reliable'],bool)
+        gc=np.load(ROOT/'outputs/baseline/geometry_inputs.npz')['cases']
+        det=np.array(base['geometry']['area']['0.003']['det']);reverse=np.array(base['geometry']['reverse_values'])
+        for mask in [0,1]:
+            sel=reliable&(gc[:,3]==mask);gl=lims[suite]['geometry_limits'][str(mask)]
+            gl['area']={m:1.02*distribution(np.abs(det[sel]-1))[m]+gl['area_floor'] for m in ['p95','p99']}
+            gl['reverse']={m:1.02*distribution(reverse[sel])[m]+gl['reverse_floor'] for m in ['p95','p99']}
     (ROOT/'outputs/baseline/cpu_search_baselines.json').write_text(json.dumps(baselines,indent=2))
     smoke=load(suite='smoke')[0]['cases'];original=base_run(smoke)[0];control=run(smoke,'midpoint_0.1')[0]
     np.testing.assert_array_equal(original,control)
+    control_metrics,_=measure('midpoint_0.1','quick',backend='cpu')
+    assert decide(control_metrics,baselines['quick'],lims['quick'])['pass_correctness'], 'Identical B0 control must pass'
     families=[('R1-01','midpoint',[.025,.05,.1,.2,.3,.5]),('R1-02','rk4',[.1,.2,.4,.8]),('R1-03','ralston',[.05,.1,.2,.4]),('R1-05a','bodymid',[.025,.05,.1,.2]),('R1-05b','bodyrk4',[.1,.2,.4,.8]),('R2-05','project',[.05,.1])]
     rows=[];git_sha=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     for experiment,kind,alphas in families:
         for alpha in alphas:
             name=f'{kind}_{alpha:g}';rid=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%f')+'-'+name
             out=ROOT/'experiments/runs'/rid;out.mkdir(parents=True)
-            meta=dict(run_id=rid,experiment_id=experiment,method=name,git_sha=git_sha,upstream_sha='33d1a1c305628511510e1b7340652b8919c93e34',command=[sys.executable]+sys.argv,timestamp=datetime.now(timezone.utc).isoformat(),parameters={'alpha':alpha,'kind':kind},backend='cpu',dtype='f32',status='RUNNING')
+            meta=dict(run_id=rid,experiment_id=experiment,method=name,git_sha=git_sha,benchmark_sha=hashlib.sha256((ROOT/'configs/frozen_manifest.json').read_bytes()).hexdigest(),upstream_sha='33d1a1c305628511510e1b7340652b8919c93e34',command=[sys.executable]+sys.argv,timestamp=datetime.now(timezone.utc).isoformat(),parameters={'alpha':alpha,'kind':kind},backend='cpu',dtype='f32',status='RUNNING')
             started=time.perf_counter()
             try:
                 d,steps=run(smoke,name);assert np.isfinite(d).all() and np.all(steps>=0)

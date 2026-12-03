@@ -1,0 +1,27 @@
+{
+  "nominal_resolution": 64,
+  "shape": [
+    64,
+    65
+  ],
+  "domain": {
+    "x": [
+      -256,
+      256
+    ],
+    "abs_h": [
+      1e-08,
+      128
+    ]
+  },
+  "dtype": "f32 online / f64 offline",
+  "bytes_online": 17156,
+  "precompute_seconds": 0.5352890715003014,
+  "quadrature_estimated_error_max": 2.9448455676239745e-12,
+  "independent_spot_check_error": 5.684341886080802e-14,
+  "sha256": "57ace6f7ee7111bbd73045dcdfe8e08df689a3e94706e3cb16f53079a114e986",
+  "strictly_monotone_rows": true,
+  "interpolation": "shared x knots; linear in x and log(abs(h)); same interpolant inverted",
+  "fallback": "bodyrk4_0.1 for h=0, tiny h, input or output out of bounds",
+  "training": "general function sampling; no case IDs or reference arrays used"
+}

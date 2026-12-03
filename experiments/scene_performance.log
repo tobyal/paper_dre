@@ -1,0 +1,6 @@
+{"scene": "birdwing", "spp": 1, "speedup": 1.0118609056334533, "frame_loop_speedup": 1.0268297296094744}
+{"scene": "birdwing", "spp": 4, "speedup": 1.0080191366298585, "frame_loop_speedup": 1.0142875488961414}
+{"scene": "birdwing", "spp": 16, "speedup": 1.0021606940843302, "frame_loop_speedup": 0.9999438915057747}
+{"scene": "random100", "spp": 1, "speedup": 1.0274485196821868, "frame_loop_speedup": 1.1097452209625698}
+{"scene": "random100", "spp": 4, "speedup": 1.0460632009231672, "frame_loop_speedup": 1.070604934313255}
+{"scene": "random100", "spp": 16, "speedup": 1.0332541888453888, "frame_loop_speedup": 1.0414782755926664}

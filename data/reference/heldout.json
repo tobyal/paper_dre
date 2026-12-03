@@ -1,0 +1,10 @@
+{
+  "seconds": 37.186108669266105,
+  "samples": 27648,
+  "unmasked_independent_solves": 13824,
+  "checked": 2382,
+  "unresolved": 0,
+  "max_checked_uncertainty": 1.6704859717719955e-10,
+  "unchecked": 11442,
+  "workers": 8
+}

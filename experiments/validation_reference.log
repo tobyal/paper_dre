@@ -1,0 +1,22 @@
+reference validation: 0/12288, elapsed 0.1s
+reference validation: 1024/12288, elapsed 0.3s
+reference validation: 2048/12288, elapsed 0.6s
+reference validation: 3072/12288, elapsed 0.8s
+reference validation: 4096/12288, elapsed 1.2s
+reference validation: 5120/12288, elapsed 2.0s
+reference validation: 6144/12288, elapsed 2.6s
+reference validation: 7168/12288, elapsed 4.2s
+reference validation: 8192/12288, elapsed 6.6s
+reference validation: 9216/12288, elapsed 8.8s
+reference validation: 10240/12288, elapsed 15.7s
+reference validation: 11264/12288, elapsed 25.6s
+{
+  "seconds": 34.93333203159273,
+  "samples": 24576,
+  "unmasked_independent_solves": 12288,
+  "checked": 2148,
+  "unresolved": 0,
+  "max_checked_uncertainty": 1.503082103226916e-10,
+  "unchecked": 10140,
+  "workers": 8
+}

@@ -1,0 +1,28 @@
+{
+  "id": "S5",
+  "domain": [
+    -0.15,
+    0.15,
+    -0.15,
+    0.15
+  ],
+  "pattern": "birdwing",
+  "color": "stripes",
+  "label": "Reconstruction based on official GLSL; not an exact published figure",
+  "res": 512,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "sampling": "fixed centered square lattice; prefix for nonsquare spp",
+  "color_space": "linear RGB numerical; sRGB PNG display",
+  "compile_seconds": 0.21454480662941933,
+  "end_to_end_seconds": 0.09008689224720001,
+  "gpu_dispatch_ms": [
+    1.387264,
+    2.731328,
+    2.672128,
+    2.76192
+  ],
+  "finite_field": true,
+  "finite_rgb": true
+}

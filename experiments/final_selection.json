@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-12-03T17:45:32.065429+00:00",
+  "methods": [
+    "bodyrk4_0.2",
+    "bodyrk4_0.1"
+  ],
+  "primary": "bodyrk4_0.2",
+  "selection_evidence": "GPU development standard correctness; R1/R2 CPU sweeps; monotone linear/cubic/hybrid LUT failures. Stop candidate tuning before heldout.",
+  "benchmark_sha": "98df654b1857ee8984bb56ec4255b58bace8e989adf138a3b9e282472614a7d5"
+}

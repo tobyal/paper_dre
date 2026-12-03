@@ -1,0 +1,15 @@
+{"workload": "active", "n": 65536, "baseline_median_ms": 0.038592, "candidate_median_ms": 0.031264, "speedup": 1.23439099283521}
+{"workload": "active", "n": 262144, "baseline_median_ms": 0.092032, "candidate_median_ms": 0.073888, "speedup": 1.245560848852317}
+{"workload": "active", "n": 1048576, "baseline_median_ms": 0.273504, "candidate_median_ms": 0.212288, "speedup": 1.288362978595116}
+{"workload": "mixed_lengths", "n": 65536, "baseline_median_ms": 0.16576, "candidate_median_ms": 0.103584, "speedup": 1.6002471424158171}
+{"workload": "mixed_lengths", "n": 262144, "baseline_median_ms": 0.35552, "candidate_median_ms": 0.2608, "speedup": 1.3631901840490799}
+{"workload": "mixed_lengths", "n": 1048576, "baseline_median_ms": 1.860768, "candidate_median_ms": 1.292224, "speedup": 1.4399732554108264}
+{"workload": "masked_mixed", "n": 65536, "baseline_median_ms": 0.439296, "candidate_median_ms": 0.321888, "speedup": 1.3647479868774233}
+{"workload": "masked_mixed", "n": 262144, "baseline_median_ms": 0.939328, "candidate_median_ms": 0.62048, "speedup": 1.5138731304796287}
+{"workload": "masked_mixed", "n": 1048576, "baseline_median_ms": 2.816832, "candidate_median_ms": 2.401856, "speedup": 1.1727730555037437}
+{"workload": "spatial_ordered", "n": 65536, "baseline_median_ms": 0.194656, "candidate_median_ms": 0.159264, "speedup": 1.2222222222222223}
+{"workload": "spatial_ordered", "n": 262144, "baseline_median_ms": 0.60096, "candidate_median_ms": 0.575648, "speedup": 1.0439713158041024}
+{"workload": "spatial_ordered", "n": 1048576, "baseline_median_ms": 2.139392, "candidate_median_ms": 2.152928, "speedup": 0.9937127484058917}
+{"workload": "shuffled", "n": 65536, "baseline_median_ms": 0.33856, "candidate_median_ms": 0.262944, "speedup": 1.2875745405865888}
+{"workload": "shuffled", "n": 262144, "baseline_median_ms": 1.15488, "candidate_median_ms": 0.932864, "speedup": 1.2379939626783754}
+{"workload": "shuffled", "n": 1048576, "baseline_median_ms": 3.736544, "candidate_median_ms": 2.831488, "speedup": 1.3196397088739207}

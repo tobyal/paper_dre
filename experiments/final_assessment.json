@@ -1,0 +1,39 @@
+{
+  "primary": "bodyrk4_0.2",
+  "primary_status": "KEEP_SPEED",
+  "accuracy_option": "bodyrk4_0.1",
+  "accuracy_status": "KEEP_PARETO",
+  "scope": "Frozen standard/development/validation/heldout numerical domain and recorded GPU workloads only; independent heldout geometry supports the bounded result",
+  "challenge_1_5_to_2x_overall_met": false,
+  "full_pipeline_speedup_range": [
+    1.0021606940843302,
+    1.0460632009231672
+  ],
+  "limitations": [
+    "Exact official figures and interactive demos remain partial",
+    "Extreme absolute-guard flow differs from ideal model",
+    "Long masked compositions retain substantial model and floating-point errors",
+    "Shared GPU performance varies; no global speed guarantee"
+  ],
+  "tuning_after_heldout": false,
+  "table_methods_status": "REJECT",
+  "evidence": [
+    "final_validation.json",
+    "heldout_geometry.json",
+    "gpu_workloads.json",
+    "scene_performance.json",
+    "stress_composition.json"
+  ],
+  "heldout": [
+    {
+      "method": "bodyrk4_0.2",
+      "speedup": 1.23463687150838,
+      "position_p99": 0.0001997794320161006
+    },
+    {
+      "method": "bodyrk4_0.1",
+      "speedup": 0.6463706461047594,
+      "position_p99": 1.5904211256414504e-05
+    }
+  ]
+}

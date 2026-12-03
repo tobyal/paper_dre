@@ -1,0 +1,40 @@
+{
+  "id": "S3",
+  "domain": [
+    -1.2,
+    1.2,
+    -1.2,
+    1.2
+  ],
+  "pattern": "birdwing",
+  "color": "paint",
+  "label": "Reconstruction based on official GLSL; not an exact published figure",
+  "res": 512,
+  "width": 512,
+  "height": 512,
+  "spp": 16,
+  "sampling": "fixed centered square lattice; prefix for nonsquare spp",
+  "color_space": "linear RGB numerical; sRGB PNG display",
+  "compile_seconds": 0.0021335557103157043,
+  "end_to_end_seconds": 0.26618759520351887,
+  "gpu_dispatch_ms": [
+    1.677376,
+    2.780608,
+    2.716128,
+    2.711072,
+    2.7112,
+    2.711552,
+    2.711776,
+    2.72224,
+    2.710048,
+    2.710336,
+    2.780832,
+    2.710752,
+    2.71024,
+    2.8312,
+    2.710016,
+    2.711168
+  ],
+  "finite_field": true,
+  "finite_rgb": true
+}

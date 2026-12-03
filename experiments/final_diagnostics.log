@@ -1,0 +1,79 @@
+{
+  "fallback": [
+    {
+      "method": "lut64",
+      "fallback_count": 232,
+      "fallback_fraction": 0.07552083333333333
+    },
+    {
+      "method": "lut128",
+      "fallback_count": 232,
+      "fallback_fraction": 0.07552083333333333
+    },
+    {
+      "method": "lut256",
+      "fallback_count": 232,
+      "fallback_fraction": 0.07552083333333333
+    },
+    {
+      "method": "lutcubic256",
+      "fallback_count": 232,
+      "fallback_fraction": 0.07552083333333333
+    },
+    {
+      "method": "hybridcubic256",
+      "fallback_count": 1892,
+      "fallback_fraction": 0.6158854166666666
+    }
+  ],
+  "sampling": [
+    {
+      "method": "baseline",
+      "scene": "single_crop",
+      "spp": [
+        64,
+        256
+      ],
+      "linear_rgb_mae": 0.0021958351135253906,
+      "linear_rgb_rmse": 0.01129323585218129,
+      "max": 0.1875,
+      "scope": "Sampling convergence diagnostic of the same solver; neither image is an exact color ground truth"
+    },
+    {
+      "method": "baseline",
+      "scene": "birdwing_crop",
+      "spp": [
+        64,
+        256
+      ],
+      "linear_rgb_mae": 0.0011076085337903645,
+      "linear_rgb_rmse": 0.0051142527912624355,
+      "max": 0.12724031452671625,
+      "scope": "Sampling convergence diagnostic of the same solver; neither image is an exact color ground truth"
+    },
+    {
+      "method": "best",
+      "scene": "single_crop",
+      "spp": [
+        64,
+        256
+      ],
+      "linear_rgb_mae": 0.002201557159423828,
+      "linear_rgb_rmse": 0.011299666470061533,
+      "max": 0.1875,
+      "scope": "Sampling convergence diagnostic of the same solver; neither image is an exact color ground truth"
+    },
+    {
+      "method": "best",
+      "scene": "birdwing_crop",
+      "spp": [
+        64,
+        256
+      ],
+      "linear_rgb_mae": 0.0011075405474520277,
+      "linear_rgb_rmse": 0.005177247235366996,
+      "max": 0.13304220838472247,
+      "scope": "Sampling convergence diagnostic of the same solver; neither image is an exact color ground truth"
+    }
+  ]
+}

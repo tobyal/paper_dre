@@ -1,0 +1,126 @@
+{
+  "R4_01": [
+    {
+      "method": "linear",
+      "samples": 128,
+      "det_ratio_residual": {
+        "count": 128,
+        "finite": 128,
+        "invalid": 0,
+        "mean": 2.7147888884831994e-10,
+        "rmse": 3.696559524834593e-10,
+        "median": 2.1326418409017833e-10,
+        "p95": 7.271173108058804e-10,
+        "p99": 1.1663641741321843e-09,
+        "max": 1.3356946659826008e-09
+      },
+      "area_error": {
+        "count": 128,
+        "finite": 128,
+        "invalid": 0,
+        "mean": 0.0025898617975004404,
+        "rmse": 0.003962531191844746,
+        "median": 0.0014170799108338406,
+        "p95": 0.008404130812592977,
+        "p99": 0.013889740943646308,
+        "max": 0.014581825730275
+      },
+      "j_error": {
+        "count": 256,
+        "finite": 256,
+        "invalid": 0,
+        "mean": 0.0016261381703237842,
+        "rmse": 0.002612105212833522,
+        "median": 0.0008659754396241892,
+        "p95": 0.00643198692957786,
+        "p99": 0.00940820709322364,
+        "max": 0.011397495387130863
+      },
+      "scope": "f64 evaluation of stored f32 coefficients, excluding fallback and near-axis singular region; independent finite differences"
+    },
+    {
+      "method": "cubic",
+      "samples": 128,
+      "det_ratio_residual": {
+        "count": 128,
+        "finite": 128,
+        "invalid": 0,
+        "mean": 3.732967294653444e-10,
+        "rmse": 4.811704691540287e-10,
+        "median": 3.145788074476741e-10,
+        "p95": 9.47491407554679e-10,
+        "p99": 1.2302586471779627e-09,
+        "max": 1.5336580894143026e-09
+      },
+      "area_error": {
+        "count": 128,
+        "finite": 128,
+        "invalid": 0,
+        "mean": 6.766415200137356e-05,
+        "rmse": 0.00010218002973990759,
+        "median": 3.217491395596239e-05,
+        "p95": 0.00023839453490657187,
+        "p99": 0.0002753510974323703,
+        "max": 0.0003279208876614259
+      },
+      "j_error": {
+        "count": 256,
+        "finite": 256,
+        "invalid": 0,
+        "mean": 3.7569877538924656e-05,
+        "rmse": 7.030921612098361e-05,
+        "median": 1.3937590034263092e-05,
+        "p95": 0.00018361412349549022,
+        "p99": 0.00025714450668253816,
+        "max": 0.00031858596990308463
+      },
+      "scope": "f64 evaluation of stored f32 coefficients, excluding fallback and near-axis singular region; independent finite differences"
+    }
+  ],
+  "R2_06": [
+    {
+      "x": 100.0,
+      "h": 1.0,
+      "ell": 0.1,
+      "reference_drift_x": 5.003126366892596e-06,
+      "f32_direct_drift": 1.5273690223693848e-06,
+      "f32_delay_drift": 5.0067901611328125e-06,
+      "direct_error": 3.4757573445232115e-06,
+      "delay_error": 3.6637942402162338e-09,
+      "note": "D values independently precomputed in f64 then cast; this diagnoses cancellation, not an online speed candidate"
+    },
+    {
+      "x": 1000.0,
+      "h": 1.0,
+      "ell": 0.1,
+      "reference_drift_x": 5.0004564405847773e-08,
+      "f32_direct_drift": 2.4415552616119385e-05,
+      "f32_delay_drift": 4.470348358154297e-08,
+      "direct_error": 2.4365548051713537e-05,
+      "delay_error": 5.301080824304805e-09,
+      "note": "D values independently precomputed in f64 then cast; this diagnoses cancellation, not an online speed candidate"
+    },
+    {
+      "x": 10000.0,
+      "h": 1.0,
+      "ell": 0.1,
+      "reference_drift_x": 4.816683996100579e-10,
+      "f32_direct_drift": 0.0003906264901161194,
+      "f32_delay_drift": 0.0,
+      "direct_error": 0.0003906260084477198,
+      "delay_error": 4.816683996100579e-10,
+      "note": "D values independently precomputed in f64 then cast; this diagnoses cancellation, not an online speed candidate"
+    },
+    {
+      "x": 100.0,
+      "h": 10.0,
+      "ell": 1.0,
+      "reference_drift_x": 4.89961798564309e-05,
+      "f32_direct_drift": 4.57763671875e-05,
+      "f32_delay_drift": 4.899594932794571e-05,
+      "direct_error": 3.2198126689308992e-06,
+      "delay_error": 2.305284851900069e-10,
+      "note": "D values independently precomputed in f64 then cast; this diagnoses cancellation, not an online speed candidate"
+    }
+  ]
+}

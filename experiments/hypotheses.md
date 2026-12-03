@@ -31,3 +31,13 @@ on the observed error mechanism and remaining budget.
 Stop/change route after three ineffective configurations where they test
 the same hypothesis. Preserve each result and its failure reason. Final
 heldout is used only after choosing a fixed finalist; no subsequent retuning.
+
+
+R3-03: use cubic T only for ell>=2, .01<=abs(h)<=4 and -2<=x0<=ell+2; short/far/near-axis use validated bodyrk4_0.2. Bounds are physical coordinates chosen from development failures, not case IDs. Includes all fallback cost.
+
+
+R3-03: use cubic T only for ell>=2, .01<=abs(h)<=4 and -2<=x0<=ell+2; short/far/near-axis use validated bodyrk4_0.2. Bounds are physical coordinates chosen from development failures, not case IDs. Includes all fallback cost.
+
+## Execution audit at close
+
+Executed 9 parameter-sweep groups and 29 unique configurations (6+4+4+4+4+2+3+1+1). The program explicitly allows each sweep as one experiment. The earlier local wording about three ineffective configurations was stricter than the actual group-wise execution; this deviation is recorded, not retroactively hidden. Re-evaluations after the independently documented v2 fix and GPU/final validation are not new hypotheses. Ralston was implemented, but the mentioned optional RK3/RK23 was not executed. Two repeated R3-03 registration paragraphs above are retained as writing history, not two experiments. After linear/cubic/hybrid time-map attempts all failed, no more candidates were tuned. Held-out remained post-selection only.

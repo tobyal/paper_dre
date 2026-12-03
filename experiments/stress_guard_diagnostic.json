@@ -1,0 +1,14 @@
+{
+  "stopped_task_processes": [
+    4131619,
+    4131750,
+    4131751,
+    4131752,
+    4131753,
+    4131754,
+    4131755,
+    4131756,
+    4131757
+  ],
+  "reason": "Guarded f64 RHS subtracts 1 after constructing a near-unit diagonal; atol=1e-24 can resolve floating cancellation noise instead of the mathematical field. Replace only stress diagnostic with independently stabilized A-1. Frozen B2 ideal reference and all acceptance files remain unchanged."
+}

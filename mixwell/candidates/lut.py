@@ -15,7 +15,7 @@ def table(name):
 def run(cases,name):
     global _lib
     if _lib is None:
-        src=ROOT/'mixwell/candidates/lut.cpp';so=src.with_suffix('.so')
+        src=ROOT/'mixwell/candidates/lut.cpp';so=src.with_name('_native_lut.so')
         if not so.exists() or so.stat().st_mtime<src.stat().st_mtime:
             subprocess.run(['g++','-O3','-std=c++17','-shared','-fPIC','-ffp-contract=off',str(src),'-o',str(so)],check=True)
         _lib=ct.CDLL(str(so));_lib.lut_run.argtypes=[ct.c_void_p]*3+[ct.c_size_t]+[ct.c_void_p]*3+[ct.c_int,ct.c_int];_lib.lut_run.restype=None

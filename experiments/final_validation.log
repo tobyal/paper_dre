@@ -1,0 +1,28 @@
+reference heldout: 0/13824, elapsed 0.1s
+reference heldout: 1024/13824, elapsed 0.2s
+reference heldout: 2048/13824, elapsed 0.4s
+reference heldout: 3072/13824, elapsed 1.0s
+reference heldout: 4096/13824, elapsed 1.5s
+reference heldout: 5120/13824, elapsed 2.3s
+reference heldout: 6144/13824, elapsed 3.7s
+reference heldout: 7168/13824, elapsed 4.8s
+reference heldout: 8192/13824, elapsed 7.8s
+reference heldout: 9216/13824, elapsed 9.2s
+reference heldout: 10240/13824, elapsed 15.3s
+reference heldout: 11264/13824, elapsed 17.6s
+reference heldout: 12288/13824, elapsed 26.0s
+reference heldout: 13312/13824, elapsed 33.6s
+{
+  "seconds": 37.186108669266105,
+  "samples": 27648,
+  "unmasked_independent_solves": 13824,
+  "checked": 2382,
+  "unresolved": 0,
+  "max_checked_uncertainty": 1.6704859717719955e-10,
+  "unchecked": 11442,
+  "workers": 8
+}
+{"method": "bodyrk4_0.2", "split": "validation", "status": "KEEP_SPEED_PROVISIONAL", "violations": [], "speedup": 1.2155874369910817, "position": {"count": 24576, "finite": 24576, "invalid": 0, "mean": 1.2727152566549443e-05, "rmse": 3.919990101646343e-05, "median": 2.194400670318053e-06, "p95": 8.957691047754557e-05, "p99": 0.00020690731506434198, "max": 0.00026446183697714787}}
+{"method": "bodyrk4_0.1", "split": "validation", "status": "KEEP_PARETO_PROVISIONAL", "violations": [], "speedup": 0.6296445069291022, "position": {"count": 24576, "finite": 24576, "invalid": 0, "mean": 1.1828682679434426e-06, "rmse": 3.1344179265568852e-06, "median": 2.0773498920323763e-07, "p95": 6.32806187226833e-06, "p99": 1.5742408136228494e-05, "max": 4.413344422477382e-05}}
+{"method": "bodyrk4_0.2", "split": "heldout", "status": "KEEP_SPEED_PROVISIONAL", "violations": [], "speedup": 1.23463687150838, "position": {"count": 27648, "finite": 27648, "invalid": 0, "mean": 1.3559364569072903e-05, "rmse": 3.945978396704998e-05, "median": 2.4235787746214616e-06, "p95": 0.00010178285601867694, "p99": 0.0001997794320161006, "max": 0.00026954874745399593}}
+{"method": "bodyrk4_0.1", "split": "heldout", "status": "KEEP_PARETO_PROVISIONAL", "violations": [], "speedup": 0.6463706461047594, "position": {"count": 27648, "finite": 27648, "invalid": 0, "mean": 1.3009699525286707e-06, "rmse": 3.251180643645755e-06, "median": 2.7290883389447794e-07, "p95": 6.998206339102378e-06, "p99": 1.5904211256414504e-05, "max": 3.0517578125e-05}}

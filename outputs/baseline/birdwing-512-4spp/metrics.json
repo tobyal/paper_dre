@@ -10,16 +10,18 @@
   "color": "paint",
   "label": "Reconstruction based on official GLSL; not an exact published figure",
   "res": 512,
+  "width": 512,
+  "height": 512,
   "spp": 4,
   "sampling": "fixed centered square lattice; prefix for nonsquare spp",
   "color_space": "linear RGB numerical; sRGB PNG display",
-  "compile_seconds": 0.18439633212983608,
-  "end_to_end_seconds": 0.08293085731565952,
+  "compile_seconds": 0.002042870968580246,
+  "end_to_end_seconds": 0.09351936168968678,
   "gpu_dispatch_ms": [
-    1.273088,
-    1.434368,
-    1.407424,
-    1.407232
+    2.122144,
+    2.804896,
+    2.75616,
+    2.75648
   ],
   "finite_field": true,
   "finite_rgb": true

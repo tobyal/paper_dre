@@ -1,0 +1,10 @@
+{
+  "bytes_online": 528388,
+  "extra_precompute_seconds": 0.059919629245996475,
+  "source_table": "time_256.npz",
+  "slope_clipped_intervals": 0,
+  "interpolation": "monotone cubic Hermite in x with analytical 1/V endpoint slopes and Fritsch-Carlson circle limiter; linear convex mixing in log h",
+  "inverse": "same cubic; bracketed safeguarded Newton up to 24 iterations",
+  "sha256": "3b0bb05c6cac586a72c9a6c412a339cd9e3428e3e4c3984f14c76e26be7fce29",
+  "experiment_id": "R3-02/R4-02"
+}

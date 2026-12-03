@@ -10,3 +10,6 @@ data/papers/*.txt
 *.png
 *.jpg
 *.html
+
+.repro_check/
+deliverables/

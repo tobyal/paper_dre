@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/scripts/hybrid_experiment.py", line 13, in <module>
+    b,_=measure('baseline','quick',backend='cpu');q,_=measure('hybridcubic256','quick',backend='cpu');dec=decide(q,b,cpu_limits(b,'quick'));_,fb=run(load(suite='quick')[0]['cases'],'hybridcubic256')
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/mixwell/bench/acceptance.py", line 27, in measure
+    fun,gpu=solver(name,backend);d=fun(c)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/mixwell/bench/acceptance.py", line 23, in <lambda>
+    return lambda c:run(c,name)[0],None
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/mixwell/candidates/__init__.py", line 21, in run
+    from .cubic import run as cr
+ImportError: dynamic module does not define module export function (PyInit_cubic)

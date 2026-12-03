@@ -17,6 +17,9 @@ def parameters(name):
 
 def run(cases,name):
     global _lib
+    if name.startswith('lutcubic') or name.startswith('hybridcubic'):
+        from .cubic import run as cr
+        return cr(cases,name)
     if name.startswith('lut'):
         from .lut import run as lr
         return lr(cases,name)

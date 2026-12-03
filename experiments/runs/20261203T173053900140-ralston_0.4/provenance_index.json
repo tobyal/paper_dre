@@ -1,0 +1,21 @@
+{
+  "scope": "Post-run provenance index; not a contemporaneous stdout capture",
+  "command": [
+    "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/bin/python",
+    "scripts/research_integrators.py"
+  ],
+  "parameters": {
+    "alpha": 0.4,
+    "kind": "ralston"
+  },
+  "exit_code": 0,
+  "metrics_file": "metrics.json",
+  "shared_logs": {
+    "R1": "experiments/integrator_search_v2.log",
+    "R1-GPU": "experiments/gpu_lut_evaluation.log",
+    "R3-01": "experiments/gpu_lut_evaluation.log",
+    "R3-02-R4-02": "experiments/cubic_experiment.log",
+    "R3-03": "experiments/hybrid_experiment.log"
+  },
+  "source_snapshot": "experiments/source_snapshot.json"
+}

@@ -11,7 +11,7 @@ Every image under outputs/baseline is labeled an official-library reconstruction
 | P2 finite stroke/reference | PASS with explicitly reported f32 failure domain | 24,576 standard cases; 2,162 unmasked tighter solves; all checked uncertainties <2.36e-10; max 2D-vs-quadrature difference 1.23e-12 on 80 independent cross-checks |
 | P3 RDF/composition | PASS | mask boundaries, reverse order, independent infinite-series/comb/TriWave ports, commuting parallel shears |
 | P4 images | PASS for reconstructed scenes; exact figures PARTIAL | S0-S5, 512x512, 4 fixed samples/pixel; finite coordinate fields and linear RGB saved |
-| P5 gate | Prepared; authoritative status is configs/benchmark.yaml and frozen_manifest.json | source, cases, thresholds, reference and evaluator frozen only after tests and diagnostics succeed |
+| P5 gate | FROZEN_NUMERICAL_BASELINE, replication-v2 | 44 frozen hashes verified; v1 preserved; independent framework corrections and full affected reevaluation documented |
 
 ## Numerical findings and limitations
 
@@ -55,3 +55,7 @@ The source audit corrects the task's B3 model distinction: the published
 insertion/cylinder/removal map is conjugate to the same continuous Sharp
 Mixwell flow. Its patched, finite-precision Newton implementation is still
 reported separately and is never used as B2 ground truth.
+
+## Final delivery addendum
+
+Research and final diagnostics are complete within the documented scope. See research_report.md. The final suite passes 22 tests with one recorded SciPy long-axis error-norm warning. High-quality output includes 1080p/16 spp and 64/256/1024 spp crops. Exact official figure/demo matching remains PARTIAL. The v2 correction and 690/768 reliable structural subset are documented in experiments/framework_corrections.md. No positional input was removed.

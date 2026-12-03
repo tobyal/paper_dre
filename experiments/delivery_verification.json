@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-03T18:16:47.364891+00:00",
+  "frozen_files": 44,
+  "ledger_rows": 76,
+  "required_files": 14,
+  "binary_artifacts": 151,
+  "binary_bytes": 345920229,
+  "render_fields_checked": [
+    "outputs/baseline/single-512-4spp/fields.npz",
+    "outputs/baseline/cross-512-4spp/fields.npz",
+    "outputs/baseline/nonpareil-512-4spp/fields.npz",
+    "outputs/baseline/birdwing-512-4spp/fields.npz",
+    "outputs/baseline/random20-512-4spp/fields.npz",
+    "outputs/baseline/random100-512-4spp/fields.npz",
+    "outputs/baseline/zoom-512-4spp/fields.npz",
+    "outputs/baseline/single-1920x1080-16spp/fields.npz",
+    "outputs/baseline/birdwing-1920x1080-16spp/fields.npz",
+    "outputs/best/single-512-4spp/fields.npz",
+    "outputs/best/cross-512-4spp/fields.npz",
+    "outputs/best/nonpareil-512-4spp/fields.npz",
+    "outputs/best/birdwing-512-4spp/fields.npz",
+    "outputs/best/random20-512-4spp/fields.npz",
+    "outputs/best/random100-512-4spp/fields.npz",
+    "outputs/best/zoom-512-4spp/fields.npz",
+    "outputs/best/single-1920x1080-16spp/fields.npz",
+    "outputs/best/birdwing-1920x1080-16spp/fields.npz"
+  ],
+  "tests": "22 passed in original and clean isolated environments",
+  "heldout_geometry": {
+    "samples": 288,
+    "reliable": 240,
+    "unreliable": 48
+  },
+  "status": "DELIVERY_VERIFIED_WITH_DOCUMENTED_LIMITATIONS"
+}

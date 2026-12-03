@@ -1,0 +1,157 @@
+[
+  {
+    "scene": "single",
+    "crop_size": 64,
+    "base_pixel_offset": 224,
+    "sampling": "first of fixed 4 spp, offsets .25,.25; identical quantized p and stroke parameters",
+    "source": "DOP853 f64 finite strokes; published infinite-line series f64 for mixed patterns",
+    "units": "world-coordinate error, no single eps normalization for composites",
+    "baseline_error": {
+      "count": 4096,
+      "finite": 4096,
+      "invalid": 0,
+      "mean": 2.7099945258210873e-05,
+      "rmse": 3.2554974348013744e-05,
+      "median": 2.6800096460644218e-05,
+      "p95": 5.1298118824571604e-05,
+      "p99": 0.00013590426697435008,
+      "max": 0.0001389900614520081
+    },
+    "candidate_error": {
+      "count": 4096,
+      "finite": 4096,
+      "invalid": 0,
+      "mean": 6.117475041927887e-07,
+      "rmse": 1.2180960402725137e-06,
+      "median": 2.42535276160203e-07,
+      "p95": 2.8543601679033655e-06,
+      "p99": 5.909904261853096e-06,
+      "max": 6.518397195179625e-06
+    },
+    "seconds": 9.49903529509902
+  },
+  {
+    "scene": "cross",
+    "crop_size": 64,
+    "base_pixel_offset": 224,
+    "sampling": "first of fixed 4 spp, offsets .25,.25; identical quantized p and stroke parameters",
+    "source": "DOP853 f64 finite strokes; published infinite-line series f64 for mixed patterns",
+    "units": "world-coordinate error, no single eps normalization for composites",
+    "baseline_error": {
+      "count": 4096,
+      "finite": 4096,
+      "invalid": 0,
+      "mean": 0.00010485314523760776,
+      "rmse": 0.00044396145203076334,
+      "median": 4.430607131105076e-05,
+      "p95": 0.0002615481735474205,
+      "p99": 0.0011504747745299014,
+      "max": 0.015443717961719814
+    },
+    "candidate_error": {
+      "count": 4096,
+      "finite": 4096,
+      "invalid": 0,
+      "mean": 1.3623861607547183e-06,
+      "rmse": 4.975456444411523e-06,
+      "median": 4.4899821337955413e-07,
+      "p95": 4.54645767128251e-06,
+      "p99": 9.76809197653481e-06,
+      "max": 0.00018370473556021365
+    },
+    "seconds": 16.84188237413764
+  },
+  {
+    "scene": "birdwing",
+    "crop_size": 32,
+    "base_pixel_offset": 240,
+    "sampling": "first of fixed 4 spp, offsets .25,.25; identical quantized p and stroke parameters",
+    "source": "DOP853 f64 finite strokes; published infinite-line series f64 for mixed patterns",
+    "units": "world-coordinate error, no single eps normalization for composites",
+    "baseline_error": {
+      "count": 1024,
+      "finite": 1024,
+      "invalid": 0,
+      "mean": 0.0001439789466604544,
+      "rmse": 0.0006388729960420902,
+      "median": 2.5784150278481434e-05,
+      "p95": 0.0004571547536962351,
+      "p99": 0.0022511141112350566,
+      "max": 0.011369006214603197
+    },
+    "candidate_error": {
+      "count": 1024,
+      "finite": 1024,
+      "invalid": 0,
+      "mean": 1.920220787478108e-06,
+      "rmse": 8.467510866368974e-06,
+      "median": 3.69038581216509e-07,
+      "p95": 5.966888169497252e-06,
+      "p99": 3.245545213908555e-05,
+      "max": 0.00016814274068863646
+    },
+    "seconds": 11.284885291010141
+  },
+  {
+    "scene": "random20",
+    "crop_size": 32,
+    "base_pixel_offset": 240,
+    "sampling": "first of fixed 4 spp, offsets .25,.25; identical quantized p and stroke parameters",
+    "source": "DOP853 f64 finite strokes; published infinite-line series f64 for mixed patterns",
+    "units": "world-coordinate error, no single eps normalization for composites",
+    "baseline_error": {
+      "count": 1024,
+      "finite": 1024,
+      "invalid": 0,
+      "mean": 0.0006273087921869567,
+      "rmse": 0.00652696535689859,
+      "median": 9.543192771852799e-05,
+      "p95": 0.0013897737412722462,
+      "p99": 0.0065822322629561164,
+      "max": 0.19715018691714303
+    },
+    "candidate_error": {
+      "count": 1024,
+      "finite": 1024,
+      "invalid": 0,
+      "mean": 4.944450360434098e-05,
+      "rmse": 0.0009034043058388073,
+      "median": 3.2959711618824696e-06,
+      "p95": 5.4230606826653455e-05,
+      "p99": 0.00040542313725105066,
+      "max": 0.028559496012828044
+    },
+    "seconds": 38.887882720679045
+  },
+  {
+    "scene": "random100",
+    "crop_size": 32,
+    "base_pixel_offset": 240,
+    "sampling": "first of fixed 4 spp, offsets .25,.25; identical quantized p and stroke parameters",
+    "source": "DOP853 f64 finite strokes; published infinite-line series f64 for mixed patterns",
+    "units": "world-coordinate error, no single eps normalization for composites",
+    "baseline_error": {
+      "count": 1024,
+      "finite": 1024,
+      "invalid": 0,
+      "mean": 0.017030530629046657,
+      "rmse": 0.05165354222412743,
+      "median": 0.0013645163131001344,
+      "p95": 0.09935545494584949,
+      "p99": 0.24054730656645512,
+      "max": 0.5731297928323241
+    },
+    "candidate_error": {
+      "count": 1024,
+      "finite": 1024,
+      "invalid": 0,
+      "mean": 0.0020189454488586406,
+      "rmse": 0.01734238357043543,
+      "median": 2.828979463566391e-05,
+      "p95": 0.002999564482023681,
+      "p99": 0.03421577492610911,
+      "max": 0.40356316544631465
+    },
+    "seconds": 168.04557474702597
+  }
+]

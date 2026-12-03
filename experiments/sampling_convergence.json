@@ -1,0 +1,102 @@
+[
+  {
+    "method": "baseline",
+    "scene": "single_crop",
+    "spp": [
+      64,
+      256
+    ],
+    "linear_rgb_mae": 0.0021958351135253906,
+    "linear_rgb_rmse": 0.01129323585218129,
+    "max": 0.1875,
+    "scope": "Sampling convergence diagnostic of the same solver; neither image is an exact color ground truth"
+  },
+  {
+    "method": "baseline",
+    "scene": "birdwing_crop",
+    "spp": [
+      64,
+      256
+    ],
+    "linear_rgb_mae": 0.0011076085337903645,
+    "linear_rgb_rmse": 0.0051142527912624355,
+    "max": 0.12724031452671625,
+    "scope": "Sampling convergence diagnostic of the same solver; neither image is an exact color ground truth"
+  },
+  {
+    "method": "best",
+    "scene": "single_crop",
+    "spp": [
+      64,
+      256
+    ],
+    "linear_rgb_mae": 0.002201557159423828,
+    "linear_rgb_rmse": 0.011299666470061533,
+    "max": 0.1875,
+    "scope": "Sampling convergence diagnostic of the same solver; neither image is an exact color ground truth"
+  },
+  {
+    "method": "best",
+    "scene": "birdwing_crop",
+    "spp": [
+      64,
+      256
+    ],
+    "linear_rgb_mae": 0.0011075405474520277,
+    "linear_rgb_rmse": 0.005177247235366996,
+    "max": 0.13304220838472247,
+    "scope": "Sampling convergence diagnostic of the same solver; neither image is an exact color ground truth"
+  },
+  {
+    "method": "baseline",
+    "scene": "single_crop",
+    "spp": [
+      256,
+      1024
+    ],
+    "linear_rgb_mae": 0.0009224414825439453,
+    "linear_rgb_rmse": 0.00508804544370725,
+    "max": 0.0869140625,
+    "seconds": 1.057235550135374,
+    "scope": "Sampling convergence only; fixed square lattice; 1024 spp is not exact color truth"
+  },
+  {
+    "method": "baseline",
+    "scene": "birdwing_crop",
+    "spp": [
+      256,
+      1024
+    ],
+    "linear_rgb_mae": 0.00031662788149751836,
+    "linear_rgb_rmse": 0.001887661868899379,
+    "max": 0.06582854551379569,
+    "seconds": 0.5877626892179251,
+    "scope": "Sampling convergence only; fixed square lattice; 1024 spp is not exact color truth"
+  },
+  {
+    "method": "best",
+    "scene": "single_crop",
+    "spp": [
+      256,
+      1024
+    ],
+    "linear_rgb_mae": 0.0009313821792602539,
+    "linear_rgb_rmse": 0.005100305880783074,
+    "max": 0.087890625,
+    "seconds": 0.5565437469631433,
+    "scope": "Sampling convergence only; fixed square lattice; 1024 spp is not exact color truth"
+  },
+  {
+    "method": "best",
+    "scene": "birdwing_crop",
+    "spp": [
+      256,
+      1024
+    ],
+    "linear_rgb_mae": 0.0003224042118049238,
+    "linear_rgb_rmse": 0.0018976657185251335,
+    "max": 0.06679458171856822,
+    "seconds": 0.7976577710360289,
+    "scope": "Sampling convergence only; fixed square lattice; 1024 spp is not exact color truth"
+  }
+]

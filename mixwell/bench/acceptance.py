@@ -55,8 +55,14 @@ def decide(result,baseline,limits):
     violations=[]
     if result['invalid']:violations.append(dict(metric='invalid',value=result['invalid']))
     for key,group in result['groups'].items():
-        if key not in limits['position']:continue
-        for metric,limit in limits['position'][key].items():
+        if key in limits['position']:thresholds=limits['position'][key]
+        else:
+            # New lengths in validation/heldout: fixed rule, same-input B0,
+            # and the maximum pre-frozen portability floor for this group/mask.
+            suffix='/'.join(key.split('/')[1:])
+            floor=max(v['position_floor'] for k,v in limits['floor_evidence'].items() if k.endswith('/'+suffix))
+            thresholds={m:1.02*baseline['groups'][key]['position'][m]+floor for m in METRICS}
+        for metric,limit in thresholds.items():
             value=group['position'][metric]
             if value>limit:violations.append(dict(group=key,metric=metric,value=value,limit=limit))
     if 'geometry' in result and 'geometry_limits' in limits:

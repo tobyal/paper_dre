@@ -1,0 +1,11 @@
+{
+  "id": "S5",
+  "domain": [
+    -0.15,
+    0.15,
+    -0.15,
+    0.15
+  ],
+  "pattern": "birdwing",
+  "color": "stripes"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "S0",
+  "domain": [
+    -1.2,
+    1.2,
+    -1.2,
+    1.2
+  ],
+  "strokes": [
+    {
+      "a": [
+        -0.7,
+        0
+      ],
+      "b": [
+        0.7,
+        0
+      ],
+      "eps": 0.1
+    }
+  ],
+  "color": "grid",
+  "label": "Reconstruction based on official GLSL; not an exact published figure",
+  "res": 1080,
+  "width": 1920,
+  "height": 1080,
+  "spp": 16,
+  "sampling": "fixed centered square lattice; prefix for nonsquare spp",
+  "color_space": "linear RGB numerical; sRGB PNG display",
+  "compile_seconds": 0.0014800895005464554,
+  "end_to_end_seconds": 1.36766766756773,
+  "gpu_dispatch_ms": [
+    0.181568,
+    2.5944,
+    2.561728,
+    2.563296,
+    2.583392,
+    2.611584,
+    2.687936,
+    2.63488,
+    2.654336,
+    2.569088,
+    2.632512,
+    2.572096,
+    2.58016,
+    2.706304,
+    2.907232,
+    2.58656
+  ],
+  "finite_field": true,
+  "finite_rgb": true
+}

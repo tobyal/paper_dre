@@ -1,15 +1,54 @@
-version: prefreeze-v1
-seeds: {development: 20261203, validation: 20261204, heldout: 20261205}
-lengths: [0.1, 1, 2, 5, 10, 20, 50, 100]
-heldout_lengths: [0.3, 3, 7, 15, 35, 75]
-groups: [G0, G1, G2, G3, G4, G5]
+version: replication-v1
+seeds:
+  development: 20261203
+  validation: 20261204
+  heldout: 20261205
+lengths:
+- 0.1
+- 1
+- 2
+- 5
+- 10
+- 20
+- 50
+- 100
+heldout_lengths:
+- 0.3
+- 3
+- 7
+- 15
+- 35
+- 75
+groups:
+- G0
+- G1
+- G2
+- G3
+- G4
+- G5
 standard_per_group_length: 256
 heldout_per_group_length: 384
 quick_per_group_length: 32
 smoke_per_group_length: 4
-mask_modes: [false, true]
-reference: {rtol: 1.0e-10, atol: 1.0e-22, max_step: 0.5, tight_rtol: 1.0e-12, tight_atol: 1.0e-24, tight_max_step: 0.1, workers: 8}
-timing: {warmup: 5, repeats: 15, cpu_threads: 1, gpu_batch_sizes: [65536, 262144, 1048576]}
+mask_modes:
+- false
+- true
+reference:
+  rtol: 1.0e-10
+  atol: 1.0e-22
+  max_step: 0.5
+  tight_rtol: 1.0e-12
+  tight_atol: 1.0e-24
+  tight_max_step: 0.1
+  workers: 8
+timing:
+  warmup: 5
+  repeats: 15
+  cpu_threads: 1
+  gpu_batch_sizes:
+  - 65536
+  - 262144
+  - 1048576
 rho: 0.02
 research_budget: 24
-status: NOT_FROZEN
+status: FROZEN_NUMERICAL_BASELINE

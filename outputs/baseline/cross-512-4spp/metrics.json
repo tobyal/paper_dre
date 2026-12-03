@@ -1,0 +1,49 @@
+{
+  "id": "S1",
+  "domain": [
+    -1.2,
+    1.2,
+    -1.2,
+    1.2
+  ],
+  "strokes": [
+    {
+      "a": [
+        -0.7,
+        0
+      ],
+      "b": [
+        0.7,
+        0
+      ],
+      "eps": 0.1
+    },
+    {
+      "a": [
+        0,
+        -0.7
+      ],
+      "b": [
+        0,
+        0.7
+      ],
+      "eps": 0.1
+    }
+  ],
+  "color": "stripes",
+  "label": "Reconstruction based on official GLSL; not an exact published figure",
+  "res": 512,
+  "spp": 4,
+  "sampling": "fixed centered square lattice; prefix for nonsquare spp",
+  "color_space": "linear RGB numerical; sRGB PNG display",
+  "compile_seconds": 0.07426359131932259,
+  "end_to_end_seconds": 0.1169492993503809,
+  "gpu_dispatch_ms": [
+    0.061984,
+    0.589856,
+    0.529952,
+    0.529344
+  ],
+  "finite_field": true,
+  "finite_rgb": true
+}

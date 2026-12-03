@@ -1,0 +1,11 @@
+{
+  "id": "S2",
+  "domain": [
+    -1.2,
+    1.2,
+    -1.2,
+    1.2
+  ],
+  "pattern": "nonpareil",
+  "color": "paint"
+}

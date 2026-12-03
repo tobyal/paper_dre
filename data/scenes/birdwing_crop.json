@@ -1,0 +1,11 @@
+{
+  "id": "S3-crop",
+  "domain": [
+    -0.15,
+    0.15,
+    -0.15,
+    0.15
+  ],
+  "pattern": "birdwing",
+  "color": "paint"
+}

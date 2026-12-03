@@ -1,0 +1,40 @@
+Collecting scipy
+  Using cached scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7 MB)
+Collecting pytest
+  Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Collecting moderngl
+  Downloading moderngl-5.13.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (299 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 299.9/299.9 KB 492.3 kB/s eta 0:00:00
+Collecting glcontext
+  Downloading glcontext-3.2.0-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (47 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 47.4/47.4 KB 10.7 MB/s eta 0:00:00
+Collecting pypdf
+  Using cached pypdf-7.2.0-py3-none-any.whl (428 kB)
+Requirement already satisfied: matplotlib in /usr/local/lib/python3.10/dist-packages (3.10.6)
+Requirement already satisfied: numpy<2.5,>=1.23.5 in /usr/local/lib/python3.10/dist-packages (from scipy) (1.26.4)
+Collecting packaging>=24
+  Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Collecting iniconfig>=2
+  Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Requirement already satisfied: exceptiongroup>=1 in /usr/local/lib/python3.10/dist-packages (from pytest) (1.3.0)
+Requirement already satisfied: pygments>=2.15 in /usr/local/lib/python3.10/dist-packages (from pytest) (2.19.2)
+Collecting pluggy<2,>=1.6
+  Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Collecting tomli>=2
+  Using cached tomli-2.5.0-py3-none-any.whl (14 kB)
+Requirement already satisfied: typing_extensions>=4.0 in /usr/local/lib/python3.10/dist-packages (from pypdf) (4.15.0)
+Collecting fonttools>=4.22.0
+  Using cached fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.3 MB)
+Requirement already satisfied: pyparsing>=2.3.1 in /usr/lib/python3/dist-packages (from matplotlib) (2.4.7)
+Requirement already satisfied: python-dateutil>=2.7 in /usr/local/lib/python3.10/dist-packages (from matplotlib) (2.9.0.post0)
+Requirement already satisfied: pillow>=8 in /usr/lib/python3/dist-packages (from matplotlib) (9.0.1)
+Requirement already satisfied: contourpy>=1.0.1 in /usr/local/lib/python3.10/dist-packages (from matplotlib) (1.3.2)
+Collecting kiwisolver>=1.3.1
+  Using cached kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (1.6 MB)
+Collecting cycler>=0.10
+  Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Requirement already satisfied: six>=1.5 in /usr/lib/python3/dist-packages (from python-dateutil>=2.7->matplotlib) (1.16.0)
+Installing collected packages: glcontext, tomli, scipy, pypdf, pluggy, packaging, moderngl, kiwisolver, iniconfig, fonttools, cycler, pytest
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+librosa 0.11.0 requires decorator>=4.3.0, which is not installed.
+Successfully installed cycler-0.12.1 fonttools-4.65.0 glcontext-3.2.0 iniconfig-2.3.1 kiwisolver-1.5.1 moderngl-5.13.0 packaging-26.4 pluggy-1.7.0 pypdf-7.2.0 pytest-9.2.0 scipy-1.15.3 tomli-2.5.0

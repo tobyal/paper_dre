@@ -1,0 +1,22 @@
+reference development: 0/12288, elapsed 0.2s
+reference development: 1024/12288, elapsed 0.4s
+reference development: 2048/12288, elapsed 0.8s
+reference development: 3072/12288, elapsed 1.1s
+reference development: 4096/12288, elapsed 1.7s
+reference development: 5120/12288, elapsed 3.0s
+reference development: 6144/12288, elapsed 4.1s
+reference development: 7168/12288, elapsed 6.1s
+reference development: 8192/12288, elapsed 9.0s
+reference development: 9216/12288, elapsed 12.0s
+reference development: 10240/12288, elapsed 20.4s
+reference development: 11264/12288, elapsed 32.9s
+{
+  "seconds": 44.69536729902029,
+  "samples": 24576,
+  "unmasked_independent_solves": 12288,
+  "checked": 2162,
+  "unresolved": 47,
+  "max_checked_uncertainty": 2.129362471237073e-06,
+  "unchecked": 10126,
+  "workers": 8
+}

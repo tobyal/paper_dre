@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.so
+upstream/
+data/papers/*.pdf
+data/papers/*.txt
+*.npz
+*.npy
+*.png
+*.jpg
+*.html

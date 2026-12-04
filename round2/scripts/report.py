@@ -1,0 +1,341 @@
+"""Export measured evidence, plots and a Chinese report; never adjust a candidate."""
+import csv,json,hashlib,math
+from pathlib import Path
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from round2 import ROOT
+from round2.kernels.spec import spec,radial,velocity_world,signature
+from round2.bench.metrics import distribution
+
+def read(name):return json.loads((ROOT/'experiments'/name).read_text())
+def fmt(x):return 'NA' if x is None else f'{x:.6g}' if isinstance(x,(float,np.floating)) else str(x)
+def cell(x):return json.dumps(x,ensure_ascii=False,sort_keys=True) if isinstance(x,(dict,list)) else fmt(x)
+def table(rows,keys):return '|'+ '|'.join(keys)+'|\n|'+'|'.join(['---']*len(keys))+'|\n'+'\n'.join('|'+ '|'.join(cell(r.get(k)).replace('|','/') for k in keys)+'|' for r in rows)
+def savefig(name):plt.tight_layout();plt.savefig(ROOT/'outputs/figures'/name,dpi=160,bbox_inches='tight');plt.close()
+
+def export():
+    fields=['run_id','hypothesis','kernel','params','Rc','R0','solver','backend','dtype','suite','split','mask','reference_id','runtime_seconds','E_solver_p99','E_solver_max','E_behavior','area_p99','reverse_p99','invariant_p99','Mplus','Mminus','D_neg','mixing','outside_leakage','invalid','fallback','precompute_seconds','memory_bytes','status','reason','commit','framework_version'];rows=[];groups=[]
+    for folder,version in [('runs',3),('archive_v2/runs',2)]:
+        for path in sorted((ROOT/'experiments'/folder).glob('*/metrics.json')):
+            r=json.loads(path.read_text());s=r['kernel'];g=r.get('geometry',{});row={k:'NA' for k in fields};row.update(run_id=('v2:' if version==2 else '')+r['run_id'],hypothesis=r['hypothesis'],kernel=s['family'],params=s,Rc=s['rc'],R0=s['r0'],solver=f'RK4 alpha={r["alpha"]} E{r["events"]}' if r['solver']==0 else f'implicit midpoint dt={r["alpha"]}',backend=r['backend'],dtype=r['dtype'],suite=r['suite'],split=r['split'],mask=False,reference_id=r['reference']['key'],runtime_seconds=r['runtime_seconds'],E_solver_p99=r['error_solver'].get('p99'),E_solver_max=r['error_solver'].get('max'),area_p99=g.get('area',{}).get('p99'),reverse_p99=g.get('reverse',{}).get('p99'),invariant_p99=g.get('invariant',{}).get('p99'),outside_leakage=r['outside_leakage'].get('max'),invalid=r['error_solver']['invalid'],fallback=r['fallback'],precompute_seconds=r['reference']['seconds'],memory_bytes=(path.parent/'raw.npz').stat().st_size,status=r['status'] if version==3 else 'SUPERSEDED_GEOMETRY_V2',reason='Position gate only; consult final selection for full local gates.' if 'geometry' in r else 'C02 design challenge rejected; structural reference UNRESOLVED.',commit=r['commit'],framework_version=version);rows.append(row)
+            for g in json.loads((path.parent/'grouped.json').read_text()):groups.append(dict(run_id=row['run_id'],framework_version=version,metric='solver_position',group='region_length',radius_bin='all',**g))
+            if version==3:
+                raw=np.load(path.parent/'raw.npz');eps=raw['cases'][:,2];err=raw['error']
+                for lo,hi in [(0,.01),(.01,.1),(.1,1),(1,10),(10,100),(100,np.inf)]:
+                    take=(eps>=lo)&(eps<hi)
+                    if np.any(take):groups.append(dict(run_id=row['run_id'],framework_version=version,metric='solver_position',group='radius_descriptive_only',region='all',length='all',radius_bin=f'[{lo},{hi})',**distribution(err[take])))
+    for i,r in enumerate(read('design_search.json')['rows']):
+        s=r['kernel'];row={k:'NA' for k in fields};row.update(run_id=f'design-{i:03}',hypothesis='D04' if s['family']=='bernstein' else 'C04',kernel=s['family'],params=s,Rc=s['rc'],R0=s['r0'],backend='numpy quadrature',dtype='float64',suite='design',split='development',mask=False,E_behavior=r['core_error'],Mplus=r['Mplus'],Mminus=r['Mminus'],D_neg=r['negative_peak'],status='KEEP_DESIGN_SCREEN' if r['feasible'] and r['improves'] else 'REJECT_DESIGN_CHALLENGE',reason='Frozen noninferiority, M+ floor and >=10% core/energy improvement; not a full solver acceptance.',framework_version=3);rows.append(row)
+    for i,r in enumerate(read('performance.json')['throughput']):
+        row={k:'NA' for k in fields};row.update(run_id=f'gpu-profile-{i:03}',hypothesis='F03',kernel=r['method'],params=r.get('kernel'),solver=f'alpha={r["alpha"]} E{r["events"]}',backend='GPU timer query',dtype='float32 (optional fp64 coordinate transform)',suite=r['workload'],runtime_seconds=r['device_ms']['median']/1000,memory_bytes=r['n']*48,status='MEASURED',reason='Same context/persistent buffers, 5 warmups and 15 alternating rounds; full quantiles in performance.json.',framework_version=3);rows.append(row)
+    seq=read('sequences.json')+(read('precision_sequences.json') if (ROOT/'experiments/precision_sequences.json').exists() else [])
+    for i,r in enumerate(seq):
+        row={k:'NA' for k in fields};row.update(run_id=f'sequence-{i:03}',hypothesis='F01',kernel=r['method'],params=r.get('kernel'),backend='GPU',dtype='float32 world state',suite=r['family'],split=f'seed={r["seed"]}, count={r["count"]}',reverse_p99=r['reverse']['p99'],E_solver_p99=(r.get('reference') or {}).get('error',{}).get('p99'),status='MEASURED_LONG_SEQUENCE',reason='World units. Same-model reference subset is explicitly recorded; not all points independently referenced.',framework_version=3);rows.append(row)
+    with (ROOT/'experiments/results.tsv').open('w',newline='') as f:
+        w=csv.DictWriter(f,fields,delimiter='\t');w.writeheader();w.writerows({k:cell(v) for k,v in r.items()} for r in rows)
+    keys=['run_id','framework_version','metric','group','region','length','radius_bin','n','invalid','mean','rmse','p50','p95','p99','max','worst_index']
+    with (ROOT/'experiments/grouped_results.tsv').open('w',newline='') as f:
+        w=csv.DictWriter(f,keys,delimiter='\t',extrasaction='ignore');w.writeheader();w.writerows(groups)
+    return rows,seq
+
+def plots(seq):
+    out=ROOT/'outputs/figures';out.mkdir(parents=True,exist_ok=True);design=read('design_search.json');best=design['provisional_kernel'];cons=read('conservation.json')
+    colors={'quintic':'#0072B2','wendland':'#009E73','bernstein':'#D55E00'}
+    fig,ax=plt.subplots(1,3,figsize=(15,4))
+    rr=np.linspace(0,10,500)
+    for s in [spec(),spec('wendland'),best]:
+        f,_=radial(rr,s);ax[0].plot(rr,f,label=s['family'],color=colors[s['family']])
+        val=next(v for v in design['validation'] if v['kernel']==s);h=np.array(val['moments']['h']);d=np.array(val['moments']['D']);ax[1].plot(h,d,label=s['family'],color=colors[s['family']])
+    ax[0].set(xlabel='R',ylabel='f(R)',title='Same support, different center behavior');ax[0].legend();ax[1].set(xlabel='h',ylabel='Full-crossing D(h)',xlim=(.05,10),ylim=(-2.3,10),title='Positive drift requires compensation');ax[1].axhline(0,color='gray',lw=.6)
+    for row in design['rows']:
+        if row['kernel']['rc']==10 and row['core_error']<.05:ax[2].scatter(row['core_error'],row['negative_energy'],c='#0072B2' if row['feasible'] else '#999999',s=18,alpha=.6)
+    for label,val in [('C1',design['validation'][0]),('Selected design',design['validation'][-1])]:ax[2].scatter(val['core_error'],val['moments']['negative_energy'],marker='*',s=150,label=label)
+    ax[2].set(xlabel='Core drift error (log-h weighted)',ylabel='Negative-drift energy',title='Bounded design search, Rc=10');ax[2].legend();savefig('kernel_design.png')
+    fig,axes=plt.subplots(2,3,figsize=(15,8),sharex=True)
+    styles={'official_mask':('#888888','--'),'original_unmasked':('#111111','-.'),'quintic':('#0072B2','-'),'best':('#E69F00',':'),'best_robust':('#D55E00','-')}
+    for ax,fam in zip(axes.ravel(),['sparse','cluster','cross','overlap','reversal','near_axis']):
+        for name,(color,ls) in styles.items():
+            values=[]
+            for count in [20,100,500,1000]:
+                v=[r['reverse']['p99'] for r in seq if r['family']==fam and r['method']==name and r['count']==count];values.append(np.median(v) if v else np.nan)
+            ax.plot([20,100,500,1000],np.maximum(values,1e-9),label=name,color=color,ls=ls,marker='.')
+        ax.set(xscale='log',yscale='log',title=fam,xlabel='Number of strokes',ylabel='Reverse P99 (world units)');ax.grid(alpha=.2)
+    axes[0,0].legend(fontsize=7);savefig('composition.png')
+    perf=read('performance.json');fig,axes=plt.subplots(1,2,figsize=(14,4))
+    for name in ['official_mask','body01','quintic_naive','quintic_exit','best','best_robust']:
+        vals=[next((r['device_ms']['median'] for r in perf['throughput'] if r['n']==262144 and r['workload']==w and r['method']==name),np.nan) for w in ['active','mixed_lengths','compact_mixed','spatial_sorted','spatial_shuffled','near_axis']]
+        axes[0].plot(range(6),vals,marker='.',label=name)
+    axes[0].set_xticks(range(6),['active','mixed','compact','sorted','shuffled','axis'],rotation=25);axes[0].set(yscale='log',ylabel='Device ms, 262144 samples',title='Same-context alternating timing');axes[0].legend(fontsize=7)
+    for name in ['official_mask','body01','quintic','best','best_robust']:
+        vals=[next((r['persistent_frame_ms']['median'] for r in perf['frames'] if r['width']==1920 and r['spp']==spp and r['method']==name),np.nan) for spp in [1,4,16]];axes[1].plot([1,4,16],vals,marker='.',label=name)
+    axes[1].set(xscale='log',yscale='log',xlabel='Samples per pixel',ylabel='Persistent frame ms',title='1080p single stroke, includes readback');axes[1].legend(fontsize=7);savefig('performance.png')
+    fig,axes=plt.subplots(1,3,figsize=(15,4))
+    for name in ['quintic','wendland','bernstein']:
+        rows=cons[name]['moments'];axes[0].loglog([r['nh'] for r in rows],np.maximum([abs(r['zero_moment']) for r in rows],1e-15),'.-',label=name)
+    axes[0].set(xlabel='h quadrature nodes',ylabel='Absolute zero-moment residual',title='Independent compensation identity');axes[0].legend()
+    mb=read('mask_boundary.json')
+    for name in ['ideal','ideal_mask','quintic','wendland','bernstein']:
+        rows=[r for r in mb if r['method']==name];axes[1].loglog([r['n'] for r in rows],np.maximum([abs(r['relative_area_error']) for r in rows],1e-15),'.-',label=name)
+    axes[1].set(xlabel='Boundary samples',ylabel='Relative area error',title='Closed region crossing mask seam');axes[1].legend(fontsize=7)
+    mass=read('color_mass.json')
+    for name in ['official_mask','original_unmasked','quintic','best','best_robust']:
+        rows=[r for r in mass if r['method']==name and r['count']==1000];axes[2].loglog([r['res']**2*r['spp'] for r in rows],np.maximum([np.max(abs(np.array(r['relative_error']))) for r in rows],1e-8),'.-',label=name)
+    axes[2].set(xlabel='Padded-domain samples',ylabel='Max relative color-mass error',title='1000 clustered strokes');axes[2].legend(fontsize=7);savefig('conservation.png')
+    fig,axes=plt.subplots(1,3,figsize=(14,4));x=np.linspace(-11,11,32);X,Y=np.meshgrid(x,x);q=np.stack([X,Y],axis=-1)
+    for ax,s in zip(axes,[spec(),spec('wendland'),best]):
+        u=velocity_world(q,s);speed=np.linalg.norm(u,axis=-1);ax.quiver(X,Y,u[:,:,0],u[:,:,1],speed,cmap='viridis');ax.add_patch(plt.Circle((0,0),10,fill=False,color='gray'));ax.set(aspect='equal',title=s['family'],xlabel='x',ylabel='y')
+    savefig('velocity_fields.png')
+    methods=['official_mask','original_unmasked','quintic','best','best_robust'];fig,axes=plt.subplots(3,len(methods),figsize=(15,9))
+    for i,scene in enumerate(['birdwing','random100','zoom']):
+        for j,method in enumerate(methods):
+            p=ROOT/'outputs/images'/f'{scene}-{method}-512x512-16spp'/'image.png'
+            if p.exists():axes[i,j].imshow(plt.imread(p))
+            axes[i,j].axis('off');axes[i,j].set_title(f'{scene}: {method}',fontsize=8)
+    savefig('gallery.png')
+
+def report(seq):
+    selection=read('final_selection.json');assessment=read('final_assessment.json');design=read('design_search.json');cons=read('conservation.json');perf=read('performance.json');precision=read('precision.json');guard=read('guard.json');diag=read('diagnostics.json');kernel=selection['kernel'];sig=signature(kernel)
+    selected_run=read(f'runs/{sig}-a0.1-e2-s0-gpu-standard-validation/metrics.json');baseline=read('runs/2d0cb614b2ca0c26-a0.1-e2-s0-gpu-standard-validation/metrics.json');newmom=cons['bernstein']['moments'][-1];c1mom=cons['quintic']['moments'][-1]
+    values=[]
+    for family in ['quintic','wendland','bernstein']:
+        r=cons[family]['moments'][-1];values.append(dict(model=family,Mplus=r['Mplus'],Mminus=r['Mminus'],zero=r['zero_moment'],negative_peak=r['negative_peak'],negative_energy=r['negative_energy']))
+    numerics=[]
+    for p in sorted((ROOT/'experiments/runs').glob('*gpu-standard-validation/metrics.json')):
+        r=json.loads(p.read_text());g=r.get('geometry',{});numerics.append(dict(kernel=r['kernel']['family']+(' robust' if r['kernel'].get('coordinates') else ''),E=r['events'],P99=r['error_solver']['p99'],max=r['error_solver']['max'],area_P99=g.get('area',{}).get('p99'),trusted=f'{g.get("trusted_count")}/{g.get("n")}',reverse_P99=g.get('reverse',{}).get('p99'),position_status=r['status']))
+    speed=[]
+    for w in ['active','mixed_lengths','compact_mixed','spatial_sorted','spatial_shuffled','near_axis']:
+        rows={r['method']:r for r in perf['throughput'] if r['n']==262144 and r['workload']==w}
+        speed.append(dict(workload=w,C1_naive_ms=rows['quintic_naive']['device_ms']['median'],C1_E2_ms=rows['quintic_exit']['device_ms']['median'],C1_speedup=rows['quintic_naive']['device_ms']['median']/rows['quintic_exit']['device_ms']['median'],robust_speedup=rows['best_robust_naive']['device_ms']['median']/rows['best_robust']['device_ms']['median'] if 'best_robust' in rows else None))
+    seqsummary=[]
+    for fam in ['sparse','cluster','cross','overlap','reversal','near_axis']:
+        row=dict(family=fam)
+        for name in ['official_mask','original_unmasked','quintic','best','best_robust']:
+            vals=[r['reverse']['p99'] for r in seq if r['family']==fam and r['count']==1000 and r['method']==name];row[name]=float(np.median(vals)) if vals else None
+        seqsummary.append(row)
+    mb=[r for r in read('mask_boundary.json') if r['n']==32768];mass=[r for r in read('color_mass.json') if r['count']==1000 and r['res']==1024 and r['spp']==16]
+    sample=[dict(method=r['method'],mass_max_relative_error=float(max(abs(np.array(r['relative_error']))))) for r in mass]
+    report=f'''# 第二轮研究报告：紧支撑与守恒流体笔刷
+
+## 摘要与结论
+
+本轮在独立 `research/round2` 分支完成有界研究，首轮冻结产物保持不变。
+新连续核由流函数构造，具有严格有限支撑和连续流的面积保持性质；
+这些性质不等于 float32 离散映射的严格守恒。简单五次核是有效基线，
+Wendland 是已有 DFK 构造且中心行为显著不同。
+
+同 Rc=10、R0=5，69 个预注册配置中选出的二阶 Bernstein 权重为
+`{design['provisional_kernel']['a']}`。独立验证的核心漂移误差相对 C1
+降低 **{selection['design_gate']['core_gain']*100:.3f}%**，负补偿能量降低
+**{(1-newmom['negative_energy']/c1mom['negative_energy'])*100:.3f}%**，
+核心闭合边界长度比为 **{selection['design_gate']['boundary_length_ratio']:.6f}**。
+这是一项有限的设计 Pareto 改善，不是全局最优性证明，也不代表图像质量改善同样百分比。
+
+最终锁定 `{kernel}`、RK4 alpha=.1、E2。局部开发/验证硬门槛：
+**{selection['local_hard_gate_passed']}**。一次新 heldout 的位置状态为
+**{assessment['position_status']}**，P99={fmt(assessment['error']['p99'])}，
+max={fmt(assessment['error']['max'])}（均除以 eps）。没有在 heldout 后改参数。
+1000 次密集/近轴复合仍可有严重恢复误差，不能宣称全域、任意长度守恒或实时加速。
+
+## 1. 继承、环境与协议
+
+首轮 44 项冻结哈希通过，原测试 22 passed。B0/.2/.1 的继承 GPU P99
+分别为 .0699504/.000206179/.0000149922，与首轮报告一致。
+第二轮独立数学与精度测试为 15 passed。环境为 Python 3.10.12、
+RTX A6000、EGL OpenGL 4.3，具体版本及共享负载见 environment.json。
+所有下载走工作站转发到服务器 127.0.0.1:17891 的代理，没有系统安装。
+
+开发/验证各 22528、新 heldout 24640 条，quick 2816；独立种子
+202612041/42/43。按长度、11 个区域和半径报告，不只看 pooled P99。
+参考读取与 GPU 相同的 float32 量化输入；输入量化误差另测。
+先完成 C1/C3 pilot，再冻结数据、参考、标准与场景。候选搜索不超过
+24 组主假设预算；69 配置是有限网格/Dirichlet 筛选，非无界优化。
+
+框架修正全部保留：pilot 的 h 求根括区；正式搜索前补全 manifest v2；
+有限位移积分漏后端 cap 的旧输出废弃；v3 用独立变分参考认定有限差分
+可信域并重测所有晋级方法。C02 结构参考异常耗时后停止该已被设计目标
+淘汰的分支，标为 UNRESOLVED，不把缺失当通过。
+见 [修正记录](../experiments/framework_corrections.md)、
+[独立反例](../experiments/geometry_v2_defect_evidence.json) 和 archive_v2/。
+
+## 2. Guard、稳定算术与尺度
+
+实数算术下 vg=beta v0，beta=R/sqrt(max(R²,g))，g=1e-20/eps²。
+guard 内 div vg=-x/(sqrt(g)*sqrt(1+R²))，外部为零；保留非零点轨道但
+改变计时、不可压缩性及尺度一致性。中心按 Lipschitz/弱散度处理，不指定经典 Jacobian。
+公式通过原始矩阵表达式和独立导数核对。
+
+body 直接求 1-f、世界漂移单独累计能去除数值消减；固定同一 RK4 的
+世界更新实验在平移 1e6 时可产生约 .4–.6 的漂移误差，稳定 body 路径
+约 1e-7。它不能恢复已经丢失的输入低位。GPU 次正规数探针结果为
+`{guard['ftz_probe']}`，仅对该操作/编译路径有效。
+
+F04 在 heldout 前登记三种算术消融。组合方案保留 float32 内核，
+只对坐标变换使用 float64，并补偿累计时间和漂移。已有旋转长笔画压力集
+最大误差：{', '.join(fmt(r['stress']['max']) for r in precision['rows'])}，
+依次对应坐标双精度、仅补偿、组合。仅补偿仍受坐标消减/FMA 差异影响，
+不能单独作为极端域修复。原始日志及 worst input 均保留。
+
+## 3. 数学守恒、独立参考与补偿
+
+psi=yf、h=y(1-f)、v=(-h_y,h_x)，紧支撑单调 f 给出无散度场。
+精确流唯一、可逆且几乎处处面积保持；cusp 的经典导数在中心不适用。
+有限支撑映射的零总位移是保测换元恒等式，不是新定理。
+完整穿越 D(h)=∫(1/V-1)dx，dh=Vdy，故 ∫Ddh=∫∫u_x dxdy=0。
+绝对可积性由有界紧支撑速度保证，轴线是零测集，不错误交换无限极限。
+因此 M+=M-，固定负区宽度 W 时峰值≥M-/W、能量≥M-²/W。
+完整推导与条件见 [derivation.md](derivation.md)。
+
+独立参考是标量 float64 DOP853；cutoff 用不完全 beta 积分，不调用
+候选 C++/GLSL。pilot 收紧容差的最大差异约 1.2e-10；轴线时间求积、
+h 反演+QUADPACK 和解析变分方程独立交叉验证。
+下表为加密到 512 个 h 节点、768 个 x 节点的实测：
+
+{table(values,['model','Mplus','Mminus','zero','negative_peak','negative_energy'])}
+
+正负面积使用同一积分，不把理论零值填作数据。C1 与 Bernstein 的残差随
+加密收敛至约 1e-8；Wendland 的中心是二次停滞，补偿幅度大得多。
+原理想无限漂移数值截到 |x|=1e5，余尾上界约 1.0000000001e-5，
+与官方无限 RDF 的中心补丁不同，不能默认为相同无补丁精确解。
+
+## 4. 求解器、局部误差与结构
+
+扫描 RK4 .05/.1/.2/.4。E0 是精确 capsule 恒等判定；E1 解析跳过外部
+进入前的时间；E2 用 22 次 bracket/refine 定位数值试步的退出事件。
+E2 的内部流与事件仍是数值近似，不能称整条笔画精确。最大 50000 步，
+超限/无法推进返回显式失败。近轴没有与路径长度无关的成本保证。
+固定步隐式 midpoint 只作一轮有界对照，最多 16 次迭代、有失败计数，
+不把有限迭代或状态依赖步长称为严格辛映射。
+
+标准验证集结果（面积仅指可靠子集；reverse 是全部 528 点）：
+
+{table(numerics,['kernel','E','P99','max','area_P99','trusted','reverse_P99','position_status'])}
+
+独立反例显示：即使高精度精确流的变分 det≈1，跨越尖点的粗有限差分
+det 也可接近 0 或大于 6。v3 可信性由独立参考条件数、参考差分与变分
+一致性、初始点与差分半径关系决定，再要求实际算法多尺度差分收敛。
+连续 J 不代替实际离散 J；全部样本、排除样本、负 det 和条件数均保存。
+这些数值证据不能证明全域单射，float32 量化也不可能给出实数域严格双射。
+
+跨 mask 接缝的闭合边界，32768 点加密结果：
+
+{table(mb,['method','relative_area_error','boundary_length'])}
+
+此补充几何实验保持原先核心混合长度门槛不变。mask 的 Jacobian 包含
+I+m J_d+d grad(m)^T，已与独立有限差分核对，未丢弃 mask 梯度项。
+
+## 5. GPU 成本与应用性能
+
+同 EGL context、预编译 shader、持久 buffer、5 次预热、15 次随机交替，
+每次消费输出，测 65536/262144/1048576 样本。下表是 262144 样本：
+
+{table(speed,['workload','C1_naive_ms','C1_E2_ms','C1_speedup','robust_speedup'])}
+
+支持跳跃是否达到 1.5x 必须逐工作负载判断，不能从稀疏域外推近轴。
+还测了 512²/1080p、1/4/16 spp 的持久帧循环（含回读）和冷启动离线
+pipeline（含 context、编译、编码/磁盘）。完整 median/p10/p90 和原始计时
+见 performance.json。跨模型的同任务成本与同模型加速分开。
+共享服务器负载未受本项目控制；occupancy、寄存器、硬件分支发散未测。
+
+## 6. 长序列、颜色质量与图像
+
+六类路径、三组独立种子，20/100/500/1000 次操作，4096 点。
+独立参考按成本使用 4096/1000/100 点，明确超过首轮 32 点；不是全图
+每点都求独立参考。1000 次后的 P99 恢复误差（三个种子的中位数，世界单位）：
+
+{table(seqsummary,['family','official_mask','original_unmasked','quintic','best','best_robust'])}
+
+短/稀疏路径的优势不意味着长期任意复合可靠。密集、交叉、重复近轴
+可能强烈放大舍入和求解误差；精度消融也不能恢复每笔画后丢失的世界坐标位。
+相应独立参考位置差与多尺度序列 Jacobian 见 sequences.json、
+precision_sequences.json、sequence_geometry.json。
+
+固定 padded domain [-5,5]² 中三种封闭颜料区域，1000 次 cluster、
+1024²×16 spp 的最大相对质量误差：
+
+{table(sample,['method','mass_max_relative_error'])}
+
+同时保留 256²/4、512²/4、512²/16 的采样收敛结果。若高频细丝仍未
+采样收敛，质量误差不能全归因求解器，也不能用低 spp 声称守恒。
+原 single/cross/nonpareil/birdwing/random20/random100/zoom 场景保留，
+提供 512² 4/16 spp、典型 1080p/16 和高倍裁剪。
+Birdwing 只替换有限 rdSegment；rdLine1DS 与周期梳理语义保持原样。
+同模型独立参考裁剪使用 16² 像素、64/256/1024 spp，每个样本 DOP853；
+高 spp 不等于高空间分辨率，其他全图不是逐样本独立真值。
+PSNR、global SSIM 与补充的 11×11 Gaussian windowed SSIM 分开命名。
+对原模型的图像差异是行为差异，不能写成新求解器误差。
+
+## 7. 一次新保留集
+
+选择记录先写入 final_selection.json，随后才执行新 heldout；其 SHA
+写入 final_assessment.json。新长度、方向、尺度与种子保持独立。
+位置 P99={fmt(assessment['error']['p99'])}、max={fmt(assessment['error']['max'])}，
+invalid={assessment['error']['invalid']}；状态 {assessment['position_status']}。
+独立 h 样本的核心改善={assessment['design']['gain']*100:.3f}%，
+bootstrap 95% 区间={assessment['design']['bootstrap_gain_95']}。
+另外新种子测试 100/1000 次 sparse/cluster/reversal，每类 100 点独立参考。
+所有失败保留，没有根据 heldout 重新选择算法或放宽阈值。
+
+## 8. 相关工作、局限与下一步判断
+
+Mixwell 已有尖核、流线不变量、插入/移除共轭和逐样本逆向复合；
+Mathematical Marbling/Oseen 已有解析剪切、有限笔画与可逆映射；
+CFR-DFK/DDFKs 已有紧支撑 Wendland 无散度核；Darwin/return-flow 文献
+早已研究漂移与补偿。零矩、Hamiltonian/RK4/midpoint 都不能单独称创新。
+详见 [文献核查](literature.md)，保留主文位置、日期、版本及访问失败。
+
+Kelvinlets 全文链接失效、Lu 2012 出版全文未取得，不能据此排除相关先例。
+CFR-DFK 固定查询 SHA dcbf1923f22fabc087a79d9dc0402e384a97689e，未发现许可证，
+没有引入其代码。官方 Mixwell SHA/许可及源码保持首轮原样。
+
+有希望继续检验的是“同一有限支撑下补偿分布可控的笔刷设计 + 稳定逐点
+求值”的组合；当前改进有限，长期误差和性能代价必须并列。下一轮若继续，
+应首先处理长序列条件数/精度与真正的局部结构保持映射，再判断是否有独立
+图形学贡献；不能以普通截断或 RK4 宣称顶会新方法。当前交付含负结果，
+不承诺实时更快、任意序列守恒或原论文全部图像精确复刻。
+
+## 图与复现
+
+![Kernel design](../outputs/figures/kernel_design.png)
+![Conservation](../outputs/figures/conservation.png)
+![Performance](../outputs/figures/performance.png)
+![Long compositions](../outputs/figures/composition.png)
+![Finite-only scene gallery](../outputs/figures/gallery.png)
+
+入口见 [round2 README](../README.md)。results.tsv、grouped_results.tsv 和
+逐 run NPZ/JSON 记录原始证据，未测项为 NA。大型渲染场与参考缓存保留
+在服务器，artifact_inventory.json 记录哈希。独立干净 worktree 的实测
+复核结果见 clean_verification.json；若缺失该文件，不能声称该步骤已通过。
+'''
+    (ROOT/'docs/research_report.md').write_text(report,encoding='utf-8')
+    limitations='''# 限制与未完成认证
+
+- 连续流守恒与浮点离散守恒分开；中心经典 Jacobian、强拉伸和未收敛有限差分单列。
+- 1000 次密集/近轴操作恢复误差仍可能显著；没有全域单射或无限序列保证。
+- Cubic 高精度变分资格检查异常耗时，C02 结构结果 UNRESOLVED；其设计改善也未过门槛。
+- Wendland 改变中心与混合幅度，不能用其不同图像作为求解器错误或新颖性证据。
+- GPU 为共享 A6000；未测硬件 occupancy/寄存器/分支发散，未保证所有工作负载 1.5x。
+- 全分辨率图像不是逐样本独立参考；独立裁剪仅 16² 空间像素，高 spp 不弥补空间分辨率。
+- Kelvinlets、Lu 2012 全文核查不完整，Darwin 全文的本地下载受限；不宣称穷尽查新。
+- 原 Figure/Demo 精确匹配继承 PARTIAL。Birdwing 的无限 RDF 保持原样，没有重定义完整周期核。
+- 核搜索有限、原始无限漂移有 1e5 截断余尾界；不保证全局 Pareto 最优。
+- 冻结门槛之后的测量修正保留旧清单/旧结果并重评；所有未测 ledger 字段为 NA。
+'''
+    (ROOT/'docs/limitations.md').write_text(limitations,encoding='utf-8')
+
+def inventory():
+    rows=[]
+    for p in sorted(ROOT.rglob('*')):
+        if not p.is_file() or any(x in p.parts for x in ['.repro_check','__pycache__','.pytest_cache','review']) or p.name=='artifact_inventory.json':continue
+        if 'papers' in p.relative_to(ROOT).parts:continue
+        h=hashlib.sha256()
+        with p.open('rb') as f:
+            for block in iter(lambda:f.read(1024*1024),b''):h.update(block)
+        rows.append(dict(path=str(p.relative_to(ROOT)),bytes=p.stat().st_size,sha256=h.hexdigest()))
+    (ROOT/'experiments/artifact_inventory.json').write_text(json.dumps(rows,indent=2))
+
+def main():
+    _,seq=export();plots(seq);report(seq);inventory();print('Reports, ledgers, figures and artifact inventory generated',flush=True)
+
+if __name__=='__main__':main()

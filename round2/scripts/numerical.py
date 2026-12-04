@@ -8,7 +8,10 @@ def main():
     gpu=GPU();results=[]
     for family in ['quintic','wendland','cubic','septic']:
         for alpha in [.05,.1,.2,.4]:
-            results.append(evaluate(spec(family),alpha,gpu=gpu))
+            # C02 models failed the frozen design-improvement screen. Cubic
+            # variational qualification also exceeded the bounded reference
+            # budget; retain position evidence, do not claim structural passage.
+            results.append(evaluate(spec(family),alpha,gpu=gpu,structural=family not in ('cubic','septic')))
     # Bounded solver ablations on C1, same model, same input and independent reference.
     for events in [-1,0,1]:results.append(evaluate(spec(),.1,events,gpu=gpu))
     for alpha in [.05,.1,.2]:results.append(evaluate(spec(),alpha,events=-1,solver=1,gpu=gpu))

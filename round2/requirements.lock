@@ -1,0 +1,8 @@
+numpy==1.26.4
+scipy==1.15.3
+moderngl==5.13.0
+glcontext==3.2.0
+matplotlib==3.10.6
+Pillow==9.0.1
+pytest==9.2.0
+pypdf==7.2.0

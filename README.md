@@ -1,5 +1,43 @@
 # Mixwell round 1
 
+## GitHub publication
+
+Published from the research server to [tobyal/paper_dre](https://github.com/tobyal/paper_dre).
+
+- [Research report (Chinese)](docs/research_report.md)
+- [Replication report](docs/replication_report.md)
+- [Experiment ledger](experiments/results.tsv) and [grouped results](experiments/grouped_results.tsv)
+- [Result figures](docs/figures.md)
+- [Source audit](docs/source_audit.md), [derivation](docs/derivation.md), [literature](docs/literature.md)
+
+The original scientific snapshot remains tagged `round1-results-v1`.
+The publication snapshot is tagged `github-round1-v1`; it adds the figures,
+reproduction archive, and repository navigation without changing the frozen benchmark.
+
+Clone and restore the exact frozen inputs on a compatible Linux GPU machine:
+
+```bash
+git clone https://github.com/tobyal/paper_dre.git
+cd paper_dre
+git switch --detach github-round1-v1
+(cd repro && sha256sum -c SHA256SUMS)
+tar -xzf repro/round1-inputs.tar.gz
+python3 -m venv .venv
+source .venv/bin/activate
+PIP_CONSTRAINT="$PWD/build-constraints.txt" python -m pip install -r requirements.lock
+python -c 'from scripts.research_integrators import verify_frozen; verify_frozen()'
+python -m pytest -q tests candidate_tests
+python -m scripts.run_candidate --method bodyrk4_0.2 --suite standard --backend gpu
+```
+
+For downloads on ubuntuA6000, use the workstation proxy described below.
+The archive contains the pinned official GLSL with its original notices;
+[LICENSE](LICENSE) preserves the upstream MIT license. Large rendered fields,
+paper PDFs, virtual environments, and compiled libraries remain on the server;
+[artifact_inventory.json](experiments/artifact_inventory.json) records the original binary evidence.
+The `deliverables/` bundle workflow below refers to the server's separate archives.
+
+
 权威目录：`ubuntuA6000:/mnt/sda/ubuntu/lkx/papers/paper_dre`。
 Windows 的 `E:/codex_projects/paper_dre` 只是传输和审阅副本。
 先读 `docs/research_report.md`；复现范围见 `docs/replication_report.md`。

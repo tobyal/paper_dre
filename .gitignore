@@ -13,3 +13,9 @@ data/papers/*.txt
 
 .repro_check/
 deliverables/
+
+# Publish compact report figures; retain large render fields outside Git.
+!outputs/figures/round1_pareto.png
+!outputs/figures/round1_performance.png
+!outputs/figures/round1_accuracy_structure.png
+!outputs/figures/round1_gallery.png

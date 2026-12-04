@@ -31,7 +31,7 @@ Smoke（独立数学核查与小规模真实 GPU 求值）：
 .venv/bin/python -m round2.bench.evaluate --family quintic --suite standard --split validation --backend gpu
 ```
 
-复现最终固定方案：
+复现最终锁定的 C1 诊断回退（没有候选通过全部局部硬门槛；命令成功不等于科学验收通过）：
 
 ```bash
 .venv/bin/python -m round2.scripts.reproduce_best --suite standard --split validation
@@ -63,3 +63,10 @@ solvers.runtime 提供 `reverse_drift`。CPU/GLSL 候选共享源代码，独立
 大幅渲染场、完整参考缓存、论文 PDF、编译库与环境保留在服务器；
 artifact_inventory.json 记录它们的大小与 SHA256，脚本可重建这些产物。
 论文图像是基于官方场景的重建，不宣称逐幅精确复刻。
+
+独立参考加密见 `reference_convergence`；修正近轴求积的补充证据见
+`conservation_refine`。`image_metrics`、`field_plots`、`decision_audit`、
+`report` 从已完成的产物生成图表与报告。`experiments/decisions.json`
+分开列出连续物理、模型设计、完整数值精度、速度、未完成认证的结论。
+Bernstein 的约 10.65% 核心漂移指标改善没有消除恢复/支撑门槛失败；
+E2 退出定位在本轮六类吞吐负载上均未加速，长序列也仍有明显误差。

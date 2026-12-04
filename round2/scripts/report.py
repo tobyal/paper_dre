@@ -20,6 +20,11 @@ def export():
     for folder,version in [('runs',3),('archive_v2/runs',2)]:
         for path in sorted((ROOT/'experiments'/folder).glob('*/metrics.json')):
             r=json.loads(path.read_text());s=r['kernel'];g=r.get('geometry',{});row={k:'NA' for k in fields};row.update(run_id=('v2:' if version==2 else '')+r['run_id'],hypothesis=r['hypothesis'],kernel=s['family'],params=s,Rc=s['rc'],R0=s['r0'],solver=f'RK4 alpha={r["alpha"]} E{r["events"]}' if r['solver']==0 else f'implicit midpoint dt={r["alpha"]}',backend=r['backend'],dtype=r['dtype'],suite=r['suite'],split=r['split'],mask=False,reference_id=r['reference']['key'],runtime_seconds=r['runtime_seconds'],E_solver_p99=r['error_solver'].get('p99'),E_solver_max=r['error_solver'].get('max'),area_p99=g.get('area',{}).get('p99'),reverse_p99=g.get('reverse',{}).get('p99'),invariant_p99=g.get('invariant',{}).get('p99'),outside_leakage=r['outside_leakage'].get('max'),invalid=r['error_solver']['invalid'],fallback=r['fallback'],precompute_seconds=r['reference']['seconds'],memory_bytes=(path.parent/'raw.npz').stat().st_size,status=r['status'] if version==3 else 'SUPERSEDED_GEOMETRY_V2',reason='Position gate only; consult final selection for full local gates.' if 'geometry' in r else 'C02 design challenge rejected; structural reference UNRESOLVED.',commit=r['commit'],framework_version=version);rows.append(row)
+            physical={k:v for k,v in s.items() if k not in ('coordinates','compensated')}
+            for sid in [signature(s),signature(physical)]:
+                bp=ROOT/'experiments'/f'behavior-{sid}-{r["suite"]}-{r["split"]}.json'
+                if bp.exists():
+                    bb=json.loads(bp.read_text());row['E_behavior']={'ideal_p99':bb['versus_original_ideal']['p99'],'masked_p99':bb['versus_original_displacement_mask']['p99']};break
             for g in json.loads((path.parent/'grouped.json').read_text()):groups.append(dict(run_id=row['run_id'],framework_version=version,metric='solver_position',group='region_length',radius_bin='all',**g))
             if version==3:
                 raw=np.load(path.parent/'raw.npz');eps=raw['cases'][:,2];err=raw['error']
@@ -47,8 +52,8 @@ def plots(seq):
     rr=np.linspace(0,10,500)
     for s in [spec(),spec('wendland'),best]:
         f,_=radial(rr,s);ax[0].plot(rr,f,label=s['family'],color=colors[s['family']])
-        val=next(v for v in design['validation'] if v['kernel']==s);h=np.array(val['moments']['h']);d=np.array(val['moments']['D']);ax[1].plot(h,d,label=s['family'],color=colors[s['family']])
-    ax[0].set(xlabel='R',ylabel='f(R)',title='Same support, different center behavior');ax[0].legend();ax[1].set(xlabel='h',ylabel='Full-crossing D(h)',xlim=(.05,10),ylim=(-2.3,10),title='Positive drift requires compensation');ax[1].axhline(0,color='gray',lw=.6)
+        val=next(v for v in design['validation'] if v['kernel']==s);h=np.array(val['moments']['h']);d=np.array(val['moments']['D']);take=h>=1e-5;ax[1].plot(h[take],d[take],label=s['family'],color=colors[s['family']])
+    ax[0].set(xlabel='R',ylabel='f(R)',title='Same support, different center behavior');ax[0].legend();ax[1].set(xlabel='h',ylabel='Full-crossing D(h)',xscale='log',xlim=(1e-5,10),title='Positive drift requires compensation');ax[1].set_yscale('symlog',linthresh=.1);ax[1].axhline(0,color='gray',lw=.6)
     for row in design['rows']:
         if row['kernel']['rc']==10 and row['core_error']<.05:ax[2].scatter(row['core_error'],row['negative_energy'],c='#0072B2' if row['feasible'] else '#999999',s=18,alpha=.6)
     for label,val in [('C1',design['validation'][0]),('Selected design',design['validation'][-1])]:ax[2].scatter(val['core_error'],val['moments']['negative_energy'],marker='*',s=150,label=label)
@@ -85,7 +90,7 @@ def plots(seq):
     axes[2].set(xlabel='Padded-domain samples',ylabel='Max relative color-mass error',title='1000 clustered strokes');axes[2].legend(fontsize=7);savefig('conservation.png')
     fig,axes=plt.subplots(1,3,figsize=(14,4));x=np.linspace(-11,11,32);X,Y=np.meshgrid(x,x);q=np.stack([X,Y],axis=-1)
     for ax,s in zip(axes,[spec(),spec('wendland'),best]):
-        u=velocity_world(q,s);speed=np.linalg.norm(u,axis=-1);ax.quiver(X,Y,u[:,:,0],u[:,:,1],speed,cmap='viridis');ax.add_patch(plt.Circle((0,0),10,fill=False,color='gray'));ax.set(aspect='equal',title=s['family'],xlabel='x',ylabel='y')
+        u=velocity_world(q,s);speed=np.linalg.norm(u,axis=-1);ax.quiver(X,Y,u[:,:,0],u[:,:,1],speed,cmap='viridis',angles='xy',scale_units='xy',scale=.3,clim=(0,1));ax.add_patch(plt.Circle((0,0),10,fill=False,color='gray'));ax.set(aspect='equal',title=s['family'],xlabel='x',ylabel='y')
     savefig('velocity_fields.png')
     methods=['official_mask','original_unmasked','quintic','best','best_robust'];fig,axes=plt.subplots(3,len(methods),figsize=(15,9))
     for i,scene in enumerate(['birdwing','random100','zoom']):
@@ -116,6 +121,15 @@ def report(seq):
         seqsummary.append(row)
     mb=[r for r in read('mask_boundary.json') if r['n']==32768];mass=[r for r in read('color_mass.json') if r['count']==1000 and r['res']==1024 and r['spp']==16]
     sample=[dict(method=r['method'],mass_max_relative_error=float(max(abs(np.array(r['relative_error']))))) for r in mass]
+    refined=read('conservation_refined.json');finite=[]
+    for name in ['quintic','wendland','bernstein']:
+        rr=refined[name]['finite_integral'][-1];aa=refined[name]['adaptive_boundary'][-1];finite.append(dict(model=name,finite_zero_x=rr['integral'][0],positive=rr['positive'],negative=rr['negative'],adaptive_stop=aa['stop_reason'],adaptive_length=aa['length'],adaptive_area_error=aa['relative_area_error']))
+    hardgates=[dict(kernel=r['kernel'],passed=r['gate']['passed'],reasons=r['gate']['reasons']) for r in selection['candidate_gates']]
+    convergence=[dict(kernel=r['kernel']['family'],split=r['split'],n=r['n'],max=r['error']['max']) for r in read('reference_convergence.json')]
+    midpoint=[]
+    for p in sorted((ROOT/'experiments/runs').glob('*/metrics.json')):
+        r=json.loads(p.read_text())
+        if r['solver']==1:midpoint.append(dict(alpha=r['alpha'],position_p99=r['error_solver']['p99'],status=r['status'],fallback=r['fallback'],seconds=r['runtime_seconds']))
     report=f'''# 第二轮研究报告：紧支撑与守恒流体笔刷
 
 ## 摘要与结论
@@ -130,12 +144,17 @@ Wendland 是已有 DFK 构造且中心行为显著不同。
 降低 **{selection['design_gate']['core_gain']*100:.3f}%**，负补偿能量降低
 **{(1-newmom['negative_energy']/c1mom['negative_energy'])*100:.3f}%**，
 核心闭合边界长度比为 **{selection['design_gate']['boundary_length_ratio']:.6f}**。
-这是一项有限的设计 Pareto 改善，不是全局最优性证明，也不代表图像质量改善同样百分比。
+这是一项模型设计指标的有限 Pareto 改善，不是全局最优性证明，也不代表图像质量改善同样百分比。
+**完整算法没有通过全部硬门槛**：Bernstein 方案在开发集恢复误差非劣门槛失败，
+所有备选在支撑边界附近有极小的非零泄漏；严格零泄漏要求仍判失败。
+E2 退出定位在六类 262144 点负载均慢于同模型朴素 RK4，1.5x 挑战失败。
 
-最终锁定 `{kernel}`、RK4 alpha=.1、E2。局部开发/验证硬门槛：
+最终仅锁定简单 C1 为诊断回退，并未晋级为通过全部要求的新方法：
+`{kernel}`、RK4 alpha=.1、E2。局部开发/验证硬门槛：
 **{selection['local_hard_gate_passed']}**。一次新 heldout 的位置状态为
 **{assessment['position_status']}**，P99={fmt(assessment['error']['p99'])}，
-max={fmt(assessment['error']['max'])}（均除以 eps）。没有在 heldout 后改参数。
+max={fmt(assessment['error']['max'])}（均除以 eps）。留出集完整局部门槛：
+**{assessment['heldout_local_hard_gate_passed']}**。没有在 heldout 后改参数。
 1000 次密集/近轴复合仍可有严重恢复误差，不能宣称全域、任意长度守恒或实时加速。
 
 ## 1. 继承、环境与协议
@@ -171,6 +190,10 @@ body 直接求 1-f、世界漂移单独累计能去除数值消减；固定同�
 约 1e-7。它不能恢复已经丢失的输入低位。GPU 次正规数探针结果为
 `{guard['ftz_probe']}`，仅对该操作/编译路径有效。
 
+guard_gpu.json 另外保存实际 GPU 的 A0 world midpoint、A1 两档 Body RK4、
+stable guarded/ideal 消融，对相同量化输入分别比较 guarded 与 ideal 参考。
+这不是把 guarded 结果的差异全部算作求解误差。
+
 F04 在 heldout 前登记三种算术消融。组合方案保留 float32 内核，
 只对坐标变换使用 float64，并补偿累计时间和漂移。已有旋转长笔画压力集
 最大误差：{', '.join(fmt(r['stress']['max']) for r in precision['rows'])}，
@@ -190,14 +213,29 @@ psi=yf、h=y(1-f)、v=(-h_y,h_x)，紧支撑单调 f 给出无散度场。
 独立参考是标量 float64 DOP853；cutoff 用不完全 beta 积分，不调用
 候选 C++/GLSL。pilot 收紧容差的最大差异约 1.2e-10；轴线时间求积、
 h 反演+QUADPACK 和解析变分方程独立交叉验证。
+开发/验证的额外收紧检查覆盖每个模型每个 split 的 107 个分层点：
+
+{table(convergence,['kernel','split','n','max'])}
+
 下表为加密到 512 个 h 节点、768 个 x 节点的实测：
 
 {table(values,['model','Mplus','Mminus','zero','negative_peak','negative_energy'])}
 
 正负面积使用同一积分，不把理论零值填作数据。C1 与 Bernstein 的残差随
 加密收敛至约 1e-8；Wendland 的中心是二次停滞，补偿幅度大得多。
+Wendland 参数中的 R0 不起作用，不能将其解释为保留原核的半径。
 原理想无限漂移数值截到 |x|=1e5，余尾上界约 1.0000000001e-5，
 与官方无限 RDF 的中心补丁不同，不能默认为相同无补丁精确解。
+
+有限笔画的普通 512² 高斯网格仍漏掉近轴细丝，C1 的积分残差约 -.64，
+不能称为零矩验证通过。改用 y=±10t^4、分段 x 求积、256 节点和更小
+RK4 .0125 后得到下表；同时保存所有加密层级与独立 DOP853 探针。
+旧的 18 级自适应边界未完全解析尖细结构，新结果明确记录停止原因。
+
+{table(finite,['model','finite_zero_x','positive','negative','adaptive_stop','adaptive_length','adaptive_area_error'])}
+
+有限积分原量纲为 eps³，完整穿越的 M+/M- 原量纲为 eps²；表中都使用
+归一化坐标，不能把两种积分的数值直接比较。
 
 ## 4. 求解器、局部误差与结构
 
@@ -211,6 +249,19 @@ E2 的内部流与事件仍是数值近似，不能称整条笔画精确。最�
 标准验证集结果（面积仅指可靠子集；reverse 是全部 528 点）：
 
 {table(numerics,['kernel','E','P99','max','area_P99','trusted','reverse_P99','position_status'])}
+
+完整门槛逐项判定如下；位置通过不能掩盖恢复误差或支撑失败：
+
+{table(hardgates,['kernel','passed','reasons'])}
+
+组合 Bernstein 验证集边界外最大归一化位移约 1.12e-19，实际量级很小，
+但按严格零标准判失败；没有事后加入容差。它仍在开发集恢复非劣门槛失败，
+所以即使单独解释边界舍入，也不能将其改写成整体通过。
+选定 C1 的验证集 h 不变量 P99={fmt(selected_run['geometry']['invariant']['p99'])}，
+semigroup P99={fmt(selected_run['geometry']['semigroup']['p99'])}。
+固定步隐式 midpoint 的三档 quick 均未通过位置门槛，不据其局部面积值晋级：
+
+{table(midpoint,['alpha','position_p99','status','fallback','seconds'])}
 
 独立反例显示：即使高精度精确流的变分 det≈1，跨越尖点的粗有限差分
 det 也可接近 0 或大于 6。v3 可信性由独立参考条件数、参考差分与变分
@@ -232,11 +283,20 @@ I+m J_d+d grad(m)^T，已与独立有限差分核对，未丢弃 mask 梯度项�
 
 {table(speed,['workload','C1_naive_ms','C1_E2_ms','C1_speedup','robust_speedup'])}
 
-支持跳跃是否达到 1.5x 必须逐工作负载判断，不能从稀疏域外推近轴。
+六类负载的 C1 与 robust E2 均未达到 1.5x，且全都更慢。
+这些实测否定本实现的 E2 加速假设；不再扩展同类参数扫描。
+22 次退出 bracket/refine 的额外运算是实现中的明确成本，但没有硬件计数，
+不能将全部退化归因于某一 GPU 微架构因素。E0/E1 的独立数据也保留。
 还测了 512²/1080p、1/4/16 spp 的持久帧循环（含回读）和冷启动离线
 pipeline（含 context、编译、编码/磁盘）。完整 median/p10/p90 和原始计时
 见 performance.json。跨模型的同任务成本与同模型加速分开。
+1080p/16 spp 单笔画持久帧时间，官方 mask 约 26.25 ms，原 Body RK4 .1
+约 30.00 ms，C1 E2 约 77.03 ms，Bernstein robust E2 约 86.84 ms；
+这些跨模型数据没有显示应用级提速。
 共享服务器负载未受本项目控制；occupancy、寄存器、硬件分支发散未测。
+部分独立参考裁剪远超建议的 quick/standard 时长，已记录实际耗时和
+4/16/32 进程调度；最多 48 个参考进程使用 144 逻辑核中的一部分。
+没有把离线参考/编译成本计作 GPU device 提速，也没有减少参考采样来制造结果。
 
 ## 6. 长序列、颜色质量与图像
 
@@ -272,9 +332,15 @@ PSNR、global SSIM 与补充的 11×11 Gaussian windowed SSIM 分开命名。
 写入 final_assessment.json。新长度、方向、尺度与种子保持独立。
 位置 P99={fmt(assessment['error']['p99'])}、max={fmt(assessment['error']['max'])}，
 invalid={assessment['error']['invalid']}；状态 {assessment['position_status']}。
+结构门槛={assessment['structural_gate_passed']}，运行/支撑门槛=
+{assessment['operational_gate_passed']}，完整局部门槛=
+{assessment['heldout_local_hard_gate_passed']}；收紧参考最大差异=
+{fmt(assessment['reference_convergence']['max'])}。
 独立 h 样本的核心改善={assessment['design']['gain']*100:.3f}%，
-bootstrap 95% 区间={assessment['design']['bootstrap_gain_95']}。
+bootstrap 95% 区间={[float(x*100) for x in assessment['design']['bootstrap_gain_95']]}%。
 另外新种子测试 100/1000 次 sparse/cluster/reversal，每类 100 点独立参考。
+这里测试的是规则选出的 C1 回退，所以该改善相对 C1 为零；
+不把此前 Bernstein 的 10.65% 模型设计改善冒充最终算法通过留出验证。
 所有失败保留，没有根据 heldout 重新选择算法或放宽阈值。
 
 ## 8. 相关工作、局限与下一步判断
@@ -302,6 +368,9 @@ CFR-DFK 固定查询 SHA dcbf1923f22fabc087a79d9dc0402e384a97689e，未发现许
 ![Performance](../outputs/figures/performance.png)
 ![Long compositions](../outputs/figures/composition.png)
 ![Finite-only scene gallery](../outputs/figures/gallery.png)
+![Measured error, area and stretch](../outputs/figures/error_area_stretch.png)
+![Adaptive boundaries](../outputs/figures/adaptive_boundaries.png)
+![Behavior differences](../outputs/figures/behavior_difference_fields.png)
 
 入口见 [round2 README](../README.md)。results.tsv、grouped_results.tsv 和
 逐 run NPZ/JSON 记录原始证据，未测项为 NA。大型渲染场与参考缓存保留
@@ -312,6 +381,8 @@ CFR-DFK 固定查询 SHA dcbf1923f22fabc087a79d9dc0402e384a97689e，未发现许
     limitations='''# 限制与未完成认证
 
 - 连续流守恒与浮点离散守恒分开；中心经典 Jacobian、强拉伸和未收敛有限差分单列。
+- 没有候选通过全部局部硬门槛；简单 C1 仅为诊断回退，不是完整验收成功。
+- E2 在六类 262144 点负载均退化，1.5x 支撑加速挑战失败；应用级也未加速。
 - 1000 次密集/近轴操作恢复误差仍可能显著；没有全域单射或无限序列保证。
 - Cubic 高精度变分资格检查异常耗时，C02 结构结果 UNRESOLVED；其设计改善也未过门槛。
 - Wendland 改变中心与混合幅度，不能用其不同图像作为求解器错误或新颖性证据。

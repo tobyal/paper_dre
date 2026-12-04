@@ -1,11 +1,11 @@
 {
-  "version": 2,
-  "utc": "2026-12-04T12:51:34.428211+00:00",
+  "version": 3,
+  "utc": "2026-12-04T13:11:12.673660+00:00",
   "base_commit": "954716086ee3cae74ec337db8951f688b3f3a9f1",
   "files": {
     "bench/cases.py": "4addf173b0e18b29c1e2bbb7b84e2c27c7a57c61c81eca13e758a35ba91524f8",
     "bench/drift.py": "e0b5f28bdfe4d45c3ec2a134d2e73d16eae6fc6a200186e80cd76d0439474790",
-    "bench/metrics.py": "f77c31babfc3d725c2d73741c646b10a1659c53655f9f79f36b06b6e9f6e31cc",
+    "bench/metrics.py": "0902d7e5b62c09e042455db56404b1c0c9b4109b9686f6929419e5650e11f0a2",
     "bench/reference_cache.py": "4509c71ac16e0e711eaae8eecaa124d3d3e6d14ea0e56967a4514c21d1106401",
     "configs/acceptance.json": "92327498df8629487e225c34664b2bec1a45e4d04a3d55cd8017404a296e30be",
     "configs/benchmark.json": "4588ede269807b705f704e839b73d8a5e7a17d5672036286cd9b1aa146075e8b",
@@ -19,7 +19,8 @@
     "tests/test_math.py": "68705f5f9467837acf1b02da674250082a760048294b2ee91a25fb321890fec5",
     "bench/evaluate.py": "90d5d2d1618e429833485e53802ec96b93db113ce96a356e6f0ba2cfd9da9bc1",
     "render/scenes.py": "1f5c6cf5d0a7ab8a12252d96d56a785c763ba8bd48cd999e680a1c0817978b9e",
-    "configs/scenes.json": "da9e6e4a51d2e0e375d134e2dc28a59e665f624a7336949c8ce3ecaa862bc43a"
+    "configs/scenes.json": "da9e6e4a51d2e0e375d134e2dc28a59e665f624a7336949c8ce3ecaa862bc43a",
+    "reference/geometry.py": "99da9972cf40210f429dad6d383cbe581491bde25022bf8b1527f2bcda992bc9"
   },
-  "reason": "Complete pre-search manifest with the evaluation driver and scene protocol; no formal candidate search has run."
+  "reason": "Independent evidence: finite differences can straddle the cusp; reference-only qualification and absolute convergence test, all affected methods rerun. Acceptance thresholds unchanged."
 }

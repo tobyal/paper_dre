@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "utc": "2026-12-04T12:51:34.428211+00:00",
+  "base_commit": "954716086ee3cae74ec337db8951f688b3f3a9f1",
+  "files": {
+    "bench/cases.py": "4addf173b0e18b29c1e2bbb7b84e2c27c7a57c61c81eca13e758a35ba91524f8",
+    "bench/drift.py": "e0b5f28bdfe4d45c3ec2a134d2e73d16eae6fc6a200186e80cd76d0439474790",
+    "bench/metrics.py": "f77c31babfc3d725c2d73741c646b10a1659c53655f9f79f36b06b6e9f6e31cc",
+    "bench/reference_cache.py": "4509c71ac16e0e711eaae8eecaa124d3d3e6d14ea0e56967a4514c21d1106401",
+    "configs/acceptance.json": "92327498df8629487e225c34664b2bec1a45e4d04a3d55cd8017404a296e30be",
+    "configs/benchmark.json": "4588ede269807b705f704e839b73d8a5e7a17d5672036286cd9b1aa146075e8b",
+    "data/development/cases.npz": "11c0d237c426230cfd95bb3daebb749049dce8ced4f17067b2c2ab90fadbf9ca",
+    "data/heldout/cases.npz": "8871e342a433624853b279dee4732c32de37a94a8e75a5bcaf9cc6e8896b584b",
+    "data/validation/cases.npz": "c2083e5aa80a938af8596912923dbaca55c5fd116d01849c584ccb49c4e20bf5",
+    "experiments/guard.json": "86e7a27bb35a4ed1185e776ab90e3d5f7f4e49b969621d1a3a533a776f59f26d",
+    "experiments/hypotheses.md": "ec5a8493e6f665d8622854ba81af2214822a55f9b01c6cf46d1c22b391bcaa3a",
+    "experiments/pilot.json": "1a49207139f2a0c6e4217fc9876e7d994c18497fd1f55e420a811b917ac001d2",
+    "reference/ode.py": "342a75e72774ba5ca5c97f381d4f2f93eeaa26358bde6c412d325cb6292823db",
+    "tests/test_math.py": "68705f5f9467837acf1b02da674250082a760048294b2ee91a25fb321890fec5",
+    "bench/evaluate.py": "90d5d2d1618e429833485e53802ec96b93db113ce96a356e6f0ba2cfd9da9bc1",
+    "render/scenes.py": "1f5c6cf5d0a7ab8a12252d96d56a785c763ba8bd48cd999e680a1c0817978b9e",
+    "configs/scenes.json": "da9e6e4a51d2e0e375d134e2dc28a59e665f624a7336949c8ce3ecaa862bc43a"
+  },
+  "reason": "Complete pre-search manifest with the evaluation driver and scene protocol; no formal candidate search has run."
+}

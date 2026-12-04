@@ -29,7 +29,9 @@ def geometry(c,run,s,dtype='float64'):
         matrices.append(np.stack(cols,axis=-1))
     mats=np.array(matrices);det=np.linalg.det(mats);sv=np.linalg.svd(mats[1],compute_uv=False);cond=sv[:,0]/np.maximum(sv[:,1],1e-30)
     spread=np.max(np.abs(det-det[1]),axis=0)
-    trusted=np.isfinite(det[1])&(cond<1e8)&(spread<np.maximum(.02,5*np.abs(det[1]-1)))
+    from round2.reference.geometry import qualify
+    reference_geometry=qualify(c,s,dtype)
+    trusted=(reference_geometry[:,0]>0)&np.isfinite(det[1])&(cond<1e8)&(spread<.02)
     q,l,e,n=body(c);dn=d/eps[:,None];dq=np.c_[np.sum(dn*e,axis=1),np.sum(dn*n,axis=1)];q1=q+dq;q1[:,0]-=l
     def H(points):return np.array([p[1]*radial(np.linalg.norm(p),s)[3] for p in points])
     invariant=np.abs(H(q1)-H(q))
@@ -37,5 +39,5 @@ def geometry(c,run,s,dtype='float64'):
     first=c.copy();second=c.copy();mid=(c[:,4:6]+c[:,6:8])/2;first[:,4:6]=mid
     d1=run(first)[:,:2];second[:,:2]+=d1;second[:,6:8]=mid
     semigroup=np.linalg.norm(d1+run(second)[:,:2]-d,axis=1)/eps
-    summary=dict(reverse=distribution(reverse),area=distribution(np.abs(det[1,trusted]-1)),area_all=distribution(np.abs(det[1]-1)),trusted_count=int(trusted.sum()),n=len(c),folds_all=int(np.sum(det[1]<=0)),folds_trusted=int(np.sum(det[1,trusted]<=0)),invariant=distribution(invariant),semigroup=distribution(semigroup),condition=distribution(cond),fd_scales=hs)
-    return summary,dict(reverse=reverse,det=det,condition=cond,trusted=trusted,invariant=invariant,semigroup=semigroup,singular_values=sv)
+    summary=dict(reverse=distribution(reverse),area=distribution(np.abs(det[1,trusted]-1)),area_all=distribution(np.abs(det[1]-1)),trusted_count=int(trusted.sum()),reference_qualified_count=int(np.sum(reference_geometry[:,0]>0)),n=len(c),folds_all=int(np.sum(det[1]<=0)),folds_trusted=int(np.sum(det[1,trusted]<=0)),invariant=distribution(invariant),semigroup=distribution(semigroup),condition=distribution(cond),fd_scales=hs)
+    return summary,dict(reverse=reverse,det=det,condition=cond,trusted=trusted,reference_geometry=reference_geometry,invariant=invariant,semigroup=semigroup,singular_values=sv)

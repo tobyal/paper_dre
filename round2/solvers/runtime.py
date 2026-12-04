@@ -18,6 +18,25 @@ def source(s,g=1e-20):
     code=(ROOT/'solvers/core.glsl').read_text().replace('RADIAL_BODY',body)
     for k,v in dict(COMPACT='true' if fam not in ('ideal','guarded') else 'false',GUARDED='true' if fam=='guarded' else 'false',GUARD_G=repr(float(g)),RC=repr(float(s['rc'])),R0=repr(float(s['r0']))).items():
         code=re.sub(r'\b'+k+r'\b',v,code)
+    if s.get('compensated',False):
+        code=code.replace('vec2 drift=vec2(0.0);diag=vec4(0.0);','precise vec2 drift=vec2(0.0);precise vec2 correction=vec2(0.0);diag=vec4(0.0);')
+        code=code.replace('for(int i=0;i<50000;i++) {','float duration=left;precise float elapsed=0.0;precise float time_correction=0.0;\n    for(int i=0;i<50000;i++) {')
+        add='precise vec2 increment=d-correction;precise vec2 summed=drift+increment;correction=(summed-drift)-increment;drift=summed;'
+        code=code.replace('drift+=d;',add)
+        code=code.replace('float remaining=left-dt;', 'precise float increment_t=dt-time_correction;precise float next_t=elapsed+increment_t;time_correction=(next_t-elapsed)-increment_t;elapsed=next_t;float remaining=max(0.0,duration-elapsed);')
+    if s.get('coordinates')=='float64':
+        code=code[:code.index('vec2 reverse_core(')]+r'''
+vec2 reverse_core(vec2 p,float eps,vec2 a,vec2 b,float alpha,int events,int solver,out vec4 diag) {
+    diag=vec4(0.0);
+    double dx=double(a.x)-double(b.x),dy=double(a.y)-double(b.y);
+    double L=sqrt(dx*dx+dy*dy);if(L==0.0)return vec2(0.0);
+    double ex=dx/L,ey=dy/L;
+    double rx=(double(p.x)-double(b.x))/double(eps),ry=(double(p.y)-double(b.y))/double(eps);
+    vec2 q=vec2(float(rx*ex+ry*ey),float(-rx*ey+ry*ex));
+    vec2 d=integrate(q,float(L/double(eps)),alpha,events,solver,diag);
+    return vec2(float(double(eps)*(double(d.x)*ex-double(d.y)*ey)),float(double(eps)*(double(d.x)*ey+double(d.y)*ex)));
+}
+'''
     return code
 
 CPP=r'''
@@ -48,7 +67,7 @@ Scalar* o=out+i*6;o[0]=d.x;o[1]=d.y;o[2]=diag.x;o[3]=diag.y;o[4]=diag.z;o[5]=dia
 class CPU:
     def __init__(self,s,dtype='float64',g=1e-20):
         self.s=s; self.dtype=np.dtype(dtype); self.scalar=ctypes.c_double if dtype=='float64' else ctypes.c_float
-        code=source(s,g);code=re.sub(r'out (vec[24]) (\w+)',r'\1& \2',code);code=re.sub(r'\bfloat\b','Scalar',code)
+        code=source(s,g);code=re.sub(r'out (vec[24]) (\w+)',r'\1& \2',code);code=re.sub(r'\bfloat\b','Scalar',code);code=code.replace('precise ','')
         if dtype=='float32': code=re.sub(r'(?<![\w.])(\d*\.\d+(?:e[+-]?\d+)?)(?![\w.])',r'\1f',code)
         code=CPP.replace('SCALAR','double' if dtype=='float64' else 'float')+code+FOOT
         key=hashlib.sha256(code.encode()).hexdigest()[:16]; build=ROOT/'build';build.mkdir(exist_ok=True)

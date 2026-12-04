@@ -1,0 +1,25 @@
+quintic {'reference': {'key': 'ba1880573a9ae9d24e59830ff5d092f6bdabbc766205f9376fa9672b6c6e25d7', 'seconds': 3.3582290038466454, 'invalid': 0, 'nfev': 300848, 'n': 352, 'tight': False, 'g': 0.0}, 'tight_reference': {'key': '1557c2b0ab2b40560fde2c907d0a3b9e41c256a04547b1d683d98288c27f6e8c', 'seconds': 1.698942106217146, 'invalid': 0, 'nfev': 80764, 'n': 32, 'tight': True, 'g': 0.0}, 'tight_max': 1.052581822207103e-10, 'solver_p99': 1.5052909300745901e-05, 'solver_max': 2.4260551811039477e-05, 'steps_mean': 23.68465909090909, 'invalid': 0}
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round2/scripts/pilot.py", line 28, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round2/scripts/pilot.py", line 15, in main
+    h=np.geomspace(1e-5,9.999,80);dr=np.array([drift_integral(x,s) for x in h])
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round2/scripts/pilot.py", line 15, in <listcomp>
+    h=np.geomspace(1e-5,9.999,80);dr=np.array([drift_integral(x,s) for x in h])
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round2/reference/ode.py", line 87, in drift_integral
+    value,error=quad(fun,0,umax,epsabs=tol,epsrel=tol,limit=180)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/lib/python3.10/site-packages/scipy/integrate/_quadpack_py.py", line 459, in quad
+    retval = _quad(func, a, b, args, full_output, epsabs, epsrel, limit,
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/lib/python3.10/site-packages/scipy/integrate/_quadpack_py.py", line 606, in _quad
+    return _quadpack._qagse(func,a,b,args,full_output,epsabs,epsrel,limit)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round2/reference/ode.py", line 83, in fun
+    x=scale*math.sinh(z); y=recover_y(x,h,s); v,u,_=field((x,y),s)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round2/reference/ode.py", line 74, in recover_y
+    return sign*brentq(residual,h,hi,xtol=1e-14,rtol=1e-14)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/lib/python3.10/site-packages/scipy/optimize/_zeros_py.py", line 798, in brentq
+    r = _zeros._brentq(f, a, b, xtol, rtol, maxiter, args, full_output, disp)
+ValueError: f(a) and f(b) must have different signs

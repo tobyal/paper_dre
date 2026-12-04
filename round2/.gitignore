@@ -1,0 +1,7 @@
+data/papers/
+data/cache/
+review/
+build/
+__pycache__/
+*.so
+*.pyc

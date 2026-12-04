@@ -1,0 +1,40 @@
+[
+  {
+    "id": "cfr_dfk",
+    "url": "https://arxiv.org/pdf/2504.01913v1",
+    "success": true,
+    "bytes": 22996380,
+    "sha256": "e02b155ad7dea57be8b7236b7f71a855c20d1ea051806f7b8bb7a707c35529ca",
+    "seconds": 14.954172849655151
+  },
+  {
+    "id": "ddfk",
+    "url": "https://arxiv.org/pdf/2601.17693v1",
+    "success": true,
+    "bytes": 4114092,
+    "sha256": "dc05a6229b715eac0421c42932d59502b53d9b48bc28af5f4a593892532ad2fe",
+    "seconds": 2.9982080459594727
+  },
+  {
+    "id": "oseen",
+    "url": "https://arxiv.org/pdf/1702.02106v4",
+    "success": true,
+    "bytes": 3813932,
+    "sha256": "7e8a503ff07a9d15316c1119fe78ebd04d3288d91f0af94fd4553cf5df53e4bc",
+    "seconds": 2.90187668800354
+  },
+  {
+    "id": "kelvinlets",
+    "url": "https://graphics.pixar.com/library/Kelvinlets/paper.pdf",
+    "success": false,
+    "error": "",
+    "seconds": 1.7305951118469238
+  },
+  {
+    "id": "darwin_return",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/131401/1/download10.pdf",
+    "success": false,
+    "error": "HTTP Error 403: Forbidden",
+    "seconds": 0.6572253704071045
+  }
+]

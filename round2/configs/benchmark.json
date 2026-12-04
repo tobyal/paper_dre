@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "seeds": {
+    "development": 202612041,
+    "validation": 202612042,
+    "heldout": 202612043
+  },
+  "lengths": {
+    "development": [
+      0.1,
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100
+    ],
+    "validation": [
+      0.3,
+      3,
+      7,
+      15,
+      35,
+      75
+    ],
+    "heldout": [
+      0.17,
+      0.7,
+      4,
+      12,
+      28,
+      63,
+      120
+    ]
+  },
+  "regions": [
+    "core",
+    "near_axis",
+    "R0_seam",
+    "Rc_seam",
+    "capsule_end",
+    "outside",
+    "exit",
+    "tangent",
+    "stagnation",
+    "far",
+    "scale_rotation"
+  ],
+  "sizes": {
+    "smoke": 352,
+    "quick": 2816,
+    "standard": 22528,
+    "heldout": 24640
+  },
+  "geometry": "first 528 stratified rows",
+  "reference": {
+    "method": "scalar independent DOP853",
+    "rtol": 1e-10,
+    "atol": 1e-22,
+    "max_step": 0.5
+  },
+  "input": "float32 quantized world inputs shared by all methods",
+  "gpu_sizes": [
+    65536,
+    262144,
+    1048576
+  ]
+}

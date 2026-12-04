@@ -1,0 +1,1 @@
+{"input_bits": 1, "times_1_5_bits": 0, "times_2_bits": 0, "meaning": "Smallest positive float32 subnormal; zero result indicates flushing for this operation/compiler, not a universal hardware claim."}

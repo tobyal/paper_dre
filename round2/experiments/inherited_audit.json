@@ -1,0 +1,33 @@
+{
+  "head": "954716086ee3cae74ec337db8951f688b3f3a9f1",
+  "files": {
+    "AGENTS.md": "e48ec8bb25d7e34c4ed8c3771fa7c5e325f31d57ddaa45aec6742d3101985fb1",
+    "README.md": "370983c671322cb396a5f1acbe574bfb75ee73d719f46b8824069bffbc9df1f7",
+    "program.md": "725de282a40b9832e7d87077c63da122014792ecf398e500a69794bcd9e7bcbd",
+    "docs/source_audit.md": "fcccac247d0885cac30b66b40f9aaaf3bf561e99144a278a46643b46df5b0078",
+    "docs/derivation.md": "8d8403f7f5d7fb67bf3dda797deb522724cc4f63d403595fe376695a341c31d9",
+    "docs/literature.md": "801e8044e547ed53c0df52d0d7cd3ef172629aaa0e37765ef5b7d1888554ecb6",
+    "docs/replication_report.md": "b580eeef735df0ec20d6dcfe32884b200f04dc7cf8685dd42b98a6e52cdcb7f4",
+    "docs/research_report.md": "4f8b1ba5cc252653b237a7b0412931716d72dd6cbac3b599f4c315795c851c42",
+    "experiments/final_assessment.json": "52a4d4426cb38f5775f4f4964ada79f27bcc4ae12dc27c0ecba8553088cef46a",
+    "experiments/final_selection.json": "d067bbdadbd7a834e927aa078c79a4362b2e25141febb6547fcd66c88c7da7b1",
+    "experiments/failures.md": "7814165476763902842b2ead06209d6abf3bdbbece6f4a76b1cf37c84281fd76",
+    "experiments/framework_corrections.md": "fb5395873ffc948cb31ce887dcb3ddd9876eb7019f37228ba62f6a19c1789ebc",
+    "experiments/stress_composition.json": "e4d3643bf3fa8d7e18dacad45fc02e572665fc92ddb643a8a28856907fd5ef0e",
+    "experiments/gpu_workloads.json": "0c5a36a9a9d1b67c9457f7458209a0c2ac7b20a5f237b7d2ff3d82c2f449dc85",
+    "experiments/scene_performance.json": "5cbcb0f329ea39007d0e30d9d4e878aed93bcb68391955698f858bc95b7cb45f",
+    "experiments/heldout_geometry.json": "480e01bf655d0828c6debcf34e1ff9f6dcb2f190390a820b149db0c7ab6f8783",
+    "mixwell/baseline/official.cpp": "df49ce1f39b4a273b8b1be00dd3958c44df15759ff25eec36db61fcf4322dc02",
+    "mixwell/candidates/integrators.glsl": "a14251b805aee0c1a84cc1178bcc226e1e8a6bc64a3db94c6dc824fd11c9b307",
+    "mixwell/candidates/integrators.cpp": "7c7c5f811b96546cc9409ee9f797a3f52c2c81d7fc1b7d05d9eceddf553f94d1",
+    "mixwell/reference/ode.py": "458a7ac86c3e9d171172ae27edf44e797109eaa2d21783ed297b8648768ba8ac",
+    "mixwell/reference/coordinates.py": "7b9c9091d9817478e79674f0ccbd97271f64894246c82f2791f5a65896f996e9",
+    "mixwell/bench/acceptance.py": "70bbc3c2351e6d1646ed1fbddc0f2ad630b32c2a4537c638c010a0beefa651f7",
+    "mixwell/bench/metrics.py": "79988082fd762e0ba56a1455f31fdae99058c6e5f6cde2b7c40c072c49a0b93a",
+    "mixwell/bench/data.py": "175cd8be35aba2c2210224a637ec0045c944e901a943c2f6985fa90527c2da00",
+    "mixwell/gpu/runner.py": "8f0aadb22b3a797fc56ea875a45f2e2f4b9216c61e1e0383694c2cc7fab7d736",
+    "mixwell/render/__main__.py": "4ffefee426a851b121d39e97e458aa52aecd49f1c94272b39c4bc8205cf16f56"
+  },
+  "frozen_manifest": "98df654b1857ee8984bb56ec4255b58bace8e989adf138a3b9e282472614a7d5",
+  "gpu_load": "name, uuid, utilization.gpu [%], clocks.current.sm [MHz], memory.used [MiB]\nNVIDIA RTX A6000, GPU-7064a7eb-1e6c-4b23-7ed0-b00c8bf32b26, 100 %, 1875 MHz, 32539 MiB\nNVIDIA RTX A6000, GPU-5a65a6c0-9ca5-1743-4ced-c878cf037289, 31 %, 285 MHz, 4930 MiB\nNVIDIA RTX A6000, GPU-90abf0b0-aeca-7ad6-d660-84b5e92f163f, 100 %, 1875 MHz, 15119 MiB\nNVIDIA RTX A6000, GPU-9a6c31c5-07b4-7d08-35f6-29a00f1b26ec, 0 %, 210 MHz, 5029 MiB\n"
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source": "Pre-search C1/C3 pilot plus strong same-model RK4 .1 comparison",
+  "position": {
+    "group_p99": 0.0002,
+    "group_max": 0.002,
+    "invalid": 0,
+    "reference_tight_max": 1e-06
+  },
+  "structure": {
+    "area_p99_factor_vs_rk4_01": 1.1,
+    "area_abs_floor_float64": 0.0001,
+    "area_abs_floor_float32": 0.01,
+    "reverse_p99_factor": 1.1,
+    "reverse_abs_floor": 0.0002,
+    "folds_trusted": 0
+  },
+  "behavior": {
+    "primary_Rc": 10,
+    "primary_R0": 5,
+    "Mplus_min_ratio_C1": 0.9,
+    "core_error_max_ratio_C1": 1.05,
+    "negative_energy_max_ratio_C1": 1.05,
+    "improvement_fraction": 0.1,
+    "boundary_length_min_ratio_C1": 0.9,
+    "h_core": [
+      0.0001,
+      1.0
+    ],
+    "h_weight": "1/h, normalized log interval"
+  },
+  "timing": {
+    "warmups": 5,
+    "repeats": 15,
+    "order_seed": 202612044,
+    "speed_challenge": 1.5
+  },
+  "budget_groups": 24,
+  "solver_steps": [
+    0.05,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "events": [
+    -1,
+    0,
+    1,
+    2
+  ],
+  "midpoint_steps": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "design_m": [
+    2,
+    3,
+    4
+  ],
+  "screen_Rc": [
+    3,
+    5,
+    7.5,
+    10,
+    15
+  ],
+  "screen_R0_ratio": [
+    0.25,
+    0.5,
+    0.75
+  ]
+}

@@ -1,0 +1,382 @@
+[
+  {
+    "method": "ideal",
+    "kernel": {
+      "family": "ideal",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 512,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": 3.82019971212344e-10,
+    "boundary_length": 18.849769450159883,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "ideal",
+    "kernel": {
+      "family": "ideal",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 2048,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": 2.0696333535852318e-11,
+    "boundary_length": 18.849880346298367,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "ideal",
+    "kernel": {
+      "family": "ideal",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 8192,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -1.8820500713445654e-12,
+    "boundary_length": 18.849887277320022,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "ideal",
+    "kernel": {
+      "family": "ideal",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 32768,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -3.2890357104520263e-12,
+    "boundary_length": 18.84988771050892,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "ideal_mask",
+    "kernel": {
+      "family": "ideal",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 512,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -5.51359300349219e-06,
+    "boundary_length": 18.85054297628983,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "ideal_mask",
+    "kernel": {
+      "family": "ideal",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 2048,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -5.51347220734133e-06,
+    "boundary_length": 18.85065390350602,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "ideal_mask",
+    "kernel": {
+      "family": "ideal",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 8192,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -5.513464627626696e-06,
+    "boundary_length": 18.850660836470084,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "ideal_mask",
+    "kernel": {
+      "family": "ideal",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 32768,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -5.5134641607779145e-06,
+    "boundary_length": 18.850661269780268,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 512,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -3.3177306457687905e-09,
+    "boundary_length": 18.864122822928984,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 2048,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -1.3680097055157603e-09,
+    "boundary_length": 18.864235410692224,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 8192,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -1.3055829750641124e-09,
+    "boundary_length": 18.864242446910147,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 32768,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -1.300205498822038e-09,
+    "boundary_length": 18.864242886687833,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "wendland",
+    "kernel": {
+      "family": "wendland",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 512,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -6.026692478400264e-10,
+    "boundary_length": 19.61011862825169,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "wendland",
+    "kernel": {
+      "family": "wendland",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 2048,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -3.5380365304149564e-10,
+    "boundary_length": 19.61025375138945,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "wendland",
+    "kernel": {
+      "family": "wendland",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 8192,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -3.3835001467252823e-10,
+    "boundary_length": 19.61026219664204,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "wendland",
+    "kernel": {
+      "family": "wendland",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "n": 32768,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -3.3734470772373015e-10,
+    "boundary_length": 19.610262724470665,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "bernstein",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "n": 512,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -1.2782368496999652e-09,
+    "boundary_length": 18.858104958334238,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "bernstein",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "n": 2048,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -1.2511194302788908e-09,
+    "boundary_length": 18.858216610314752,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "bernstein",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "n": 8192,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -1.2606007349091897e-09,
+    "boundary_length": 18.85822358847528,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  },
+  {
+    "method": "bernstein",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "n": 32768,
+    "initial_center": [
+      10,
+      6
+    ],
+    "initial_radius": 3,
+    "length": 20,
+    "relative_area_error": -1.2616991895697538e-09,
+    "boundary_length": 18.85822402460603,
+    "meaning": "independent of the frozen core-mixing floor; this boundary intersects the mask transition"
+  }
+]

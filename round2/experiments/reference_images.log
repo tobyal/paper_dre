@@ -1,0 +1,8 @@
+quintic 64 {'mse': 1.9073486328125e-06, 'psnr': 57.19569917615643, 'global_ssim': 0.9999857637455297}
+quintic 256 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+quintic 64 {'mse': 1.9073486328125e-06, 'psnr': 57.19569917615643, 'global_ssim': 0.9999857637455297}
+quintic 256 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+quintic 1024 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+best 64 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+best 256 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+best 1024 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}

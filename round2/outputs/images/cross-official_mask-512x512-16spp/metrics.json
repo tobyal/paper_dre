@@ -1,0 +1,17 @@
+{
+  "scene": "cross",
+  "method": "official_mask",
+  "kernel": null,
+  "width": 512,
+  "height": 512,
+  "spp": 16,
+  "prepare_seconds": 0.002612439915537834,
+  "compile_seconds": 0.0001507345587015152,
+  "device_ms": 0.872544,
+  "compute_wall_seconds": 0.002820925787091255,
+  "read_seconds": 0.0039685629308223724,
+  "encode_disk_seconds": 0.504409546032548,
+  "offline_seconds": 0.5138114746659994,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

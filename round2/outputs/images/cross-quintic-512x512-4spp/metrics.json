@@ -1,0 +1,21 @@
+{
+  "scene": "cross",
+  "method": "quintic",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.0037293732166290283,
+  "compile_seconds": 0.00016408786177635193,
+  "device_ms": 9.078304,
+  "compute_wall_seconds": 0.009861648082733154,
+  "read_seconds": 0.0043319351971149445,
+  "encode_disk_seconds": 0.5099867340177298,
+  "offline_seconds": 0.5279096905142069,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

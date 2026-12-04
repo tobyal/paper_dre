@@ -1,0 +1,75 @@
+{
+  "source_commit": "24a6b655f2dddab9857e1f723a3a1af8a7f968e3",
+  "worktree": "/mnt/sda/ubuntu/lkx/papers/paper_dre/round2/.repro_check",
+  "environment": "Reused project virtual environment, independent checked-out source and restored inputs; no claim of an independent binary environment.",
+  "records": [
+    {
+      "command": "(cd repro && sha256sum -c SHA256SUMS)",
+      "returncode": 0,
+      "stdout": "round1-inputs.tar.gz: OK\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/bin/python",
+        "-c",
+        "from scripts.research_integrators import verify_frozen; verify_frozen(); from round2.bench.evaluate import verify; verify(); import round2,mixwell; print(round2.__file__,mixwell.__file__)"
+      ],
+      "returncode": 0,
+      "stdout": "/mnt/sda/ubuntu/lkx/papers/paper_dre/round2/.repro_check/round2/__init__.py /mnt/sda/ubuntu/lkx/papers/paper_dre/round2/.repro_check/mixwell/__init__.py\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests",
+        "candidate_tests",
+        "round2/tests"
+      ],
+      "returncode": 0,
+      "stdout": ".....................................                                    [100%]\n=============================== warnings summary ===============================\ntests/test_coordinates.py::test_axis_long\n  /mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/lib/python3.10/site-packages/scipy/integrate/_ivp/rk.py:528: RuntimeWarning: invalid value encountered in scalar divide\n    return np.abs(h) * err5_norm_2 / np.sqrt(denom * len(scale))\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n37 passed, 1 warning in 30.33s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/bin/python",
+        "-m",
+        "round2.bench.evaluate",
+        "--family",
+        "quintic",
+        "--suite",
+        "smoke",
+        "--backend",
+        "gpu"
+      ],
+      "returncode": 0,
+      "stdout": "{\"run_id\": \"2d0cb614b2ca0c26-a0.1-e2-s0-gpu-smoke-development\", \"status\": \"KEEP_ACCURACY_POSITION\", \"p99\": 2.1353128252314968e-05, \"max\": 4.0765507531403955e-05, \"bad_groups\": 0}\n",
+      "stderr": ""
+    }
+  ],
+  "passed": true,
+  "final_reproduction": {
+    "source_commit": "95b675477de2b0140772e2c0d32e39312a4d6b19",
+    "selection_sha256": "2176425ae52b0a856d1ead256da586d3b6b4f2af4486fbad545d43cabc1fb538",
+    "candidate_hashes": {
+      "solvers/core.glsl": "f882b22b3fa382f973c1f702e849d98e1e196b6f27707ebed18a81f46201a5be",
+      "solvers/runtime.py": "fa9c7fa19d3f14550955a93f6f5555fe2077c7dc8d6374397bb1605e53191b86",
+      "gpu/runner.py": "aeef1b2d66e0428cc55c11b1644ddb477e70794208b73527940cfdf1f0a9cee6"
+    },
+    "command": [
+      "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/bin/python",
+      "-m",
+      "round2.scripts.reproduce_best",
+      "--suite",
+      "smoke",
+      "--split",
+      "validation"
+    ],
+    "returncode": 0,
+    "stdout": "{\"run_id\": \"2d0cb614b2ca0c26-a0.1-e2-s0-gpu-smoke-validation\", \"status\": \"KEEP_ACCURACY_POSITION\", \"p99\": 3.6514001934477904e-05, \"max\": 8.105546611147929e-05, \"bad_groups\": 0}\n{\n  \"run_id\": \"2d0cb614b2ca0c26-a0.1-e2-s0-gpu-smoke-validation\",\n  \"position_status\": \"KEEP_ACCURACY_POSITION\",\n  \"error\": {\n    \"n\": 352,\n    \"invalid\": 0,\n    \"mean\": 2.9421351119287324e-06,\n    \"rmse\": 9.09592689276645e-06,\n    \"p50\": 2.6111215231827884e-07,\n    \"p95\": 1.4761556542290533e-05,\n    \"p99\": 3.6514001934477904e-05,\n    \"max\": 8.105546611147929e-05,\n    \"worst_index\": 119\n  }\n}\n",
+    "stderr": ""
+  }
+}

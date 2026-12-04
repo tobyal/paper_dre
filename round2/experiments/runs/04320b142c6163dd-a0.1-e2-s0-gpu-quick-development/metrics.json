@@ -1,0 +1,90 @@
+{
+  "run_id": "04320b142c6163dd-a0.1-e2-s0-gpu-quick-development",
+  "hypothesis": "C02",
+  "kernel": {
+    "family": "septic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "alpha": 0.1,
+  "events": 2,
+  "solver": 0,
+  "backend": "gpu",
+  "dtype": "float32",
+  "suite": "quick",
+  "split": "development",
+  "mask": false,
+  "reference": {
+    "key": "059c1bff55e0aacc0f3b8d17c3b0e055dc3386ff27d4f7c2e029e41d51f56866",
+    "seconds": 19.148295333608985,
+    "invalid": 0,
+    "nfev": 2337412,
+    "n": 2816,
+    "tight": false,
+    "g": 0.0
+  },
+  "input_signature": "49176f94dde784be31a0b8dc3a490c24b9fdb4adfa7c18568b5f1bb307f7b30c",
+  "runtime_seconds": 0.0014403164386749268,
+  "error_solver": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 2.0233073723192296e-06,
+    "rmse": 5.85457123741181e-06,
+    "p50": 9.442479596905781e-08,
+    "p95": 8.268569196690765e-06,
+    "p99": 2.8015908446476934e-05,
+    "max": 7.358079012220742e-05,
+    "worst_index": 1302
+  },
+  "violations": [],
+  "status": "KEEP_ACCURACY_POSITION",
+  "steps": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 24.939985275268555,
+    "rmse": 58.85300064086914,
+    "p50": 4.0,
+    "p95": 159.25,
+    "p99": 272.8499999999999,
+    "max": 357.0,
+    "worst_index": 2007
+  },
+  "skipped_distance": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 18.0634708404541,
+    "rmse": 34.78931427001953,
+    "p50": 1.545922338962555,
+    "p95": 94.1709976196289,
+    "p99": 100.0,
+    "max": 100.0,
+    "worst_index": 39
+  },
+  "refinement_count": 16038,
+  "fallback": 0,
+  "step_failure": 0,
+  "source_signature": "f882b22b3fa382f973c1f702e849d98e1e196b6f27707ebed18a81f46201a5be",
+  "commit": "2e60edb72432dd1c739938394620447c2b299fe1",
+  "outside_leakage": {
+    "n": 845,
+    "invalid": 0,
+    "mean": 0.0,
+    "rmse": 0.0,
+    "p50": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "max": 0.0,
+    "worst_index": 0
+  },
+  "worst_input": [
+    1.1581270342730932e-07,
+    1.2610859452782518e-14,
+    1.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "worst_region": "stagnation"
+}

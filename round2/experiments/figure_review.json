@@ -1,0 +1,42 @@
+{
+  "figures": [
+    {
+      "path": "outputs/figures/adaptive_boundaries.png",
+      "sha256": "262c5fad417c32c96d890cf7d4eb4682c6cdb4b83c3ff528443e906573d504a3"
+    },
+    {
+      "path": "outputs/figures/behavior_difference_fields.png",
+      "sha256": "4c066b68cb2036b79cdc4d7f59df5b8c65ac083fbc4acc69a28ba7e6d637ee3c"
+    },
+    {
+      "path": "outputs/figures/composition.png",
+      "sha256": "454c10d402f2d3a7f71ce926e40c3fcc6f61e2ade5f0f8579334627851164cff"
+    },
+    {
+      "path": "outputs/figures/conservation.png",
+      "sha256": "ab52030f5d646c3a5d7cbbf8f5042b73773bd21024b002f3ef2d55e57dc762a3"
+    },
+    {
+      "path": "outputs/figures/error_area_stretch.png",
+      "sha256": "0086346bc1eb4f726e7ef9daf07e0072de5207208e52c71ceec804346fe3b329"
+    },
+    {
+      "path": "outputs/figures/gallery.png",
+      "sha256": "2d88edc4d6835556d47e3b6357755610330aed01e34cac3614432d48ef781654"
+    },
+    {
+      "path": "outputs/figures/kernel_design.png",
+      "sha256": "68b35c3e4e19756e4a90242b94e75ef8dbbcaa088050994572943b12fa006faa"
+    },
+    {
+      "path": "outputs/figures/performance.png",
+      "sha256": "1e008591aa24d3d022ff142a0a1d8d133adbcb3a1b1f81b47ff6d7160fc98170"
+    },
+    {
+      "path": "outputs/figures/velocity_fields.png",
+      "sha256": "4693a1d6f1f5a07b6dece07388a806dca7c6dd13545047c7f9b6db8c38d70fd5"
+    }
+  ],
+  "inspection": "Nine scientific figure files visually inspected; legible legends/axes, gallery populated, failure curves and excluded geometry marked. Error-area plot label corrected to trusted subset and re-inspected.",
+  "count": 9
+}

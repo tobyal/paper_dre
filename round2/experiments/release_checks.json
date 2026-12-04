@@ -1,0 +1,15 @@
+{
+  "first_round_base": "954716086ee3cae74ec337db8951f688b3f3a9f1",
+  "original_frozen_44": "PASS",
+  "round2_manifest": "PASS",
+  "tracked_changes_outside_round2": [],
+  "selection_hash_matches": true,
+  "selection_source_hashes_match": true,
+  "heldout_retuned": false,
+  "internal_report_links": "PASS",
+  "clean_worktree_check": true,
+  "upstream_sha": "33d1a1c305628511510e1b7340652b8919c93e34",
+  "upstream_license": "MIT",
+  "publication_authorized": "User explicitly requested direct server push to GitHub research/round2; earlier no-push default is overridden.",
+  "scientific_acceptance": "REJECT full optimized-method acceptance; bounded research completed with failures retained"
+}

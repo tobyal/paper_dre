@@ -1,0 +1,21 @@
+{
+  "scene": "birdwing",
+  "method": "quintic",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "width": 1920,
+  "height": 1080,
+  "spp": 16,
+  "prepare_seconds": 0.0022618286311626434,
+  "compile_seconds": 0.00013020820915699005,
+  "device_ms": 491.795232,
+  "compute_wall_seconds": 0.49369144067168236,
+  "read_seconds": 0.013218728825449944,
+  "encode_disk_seconds": 3.1255775801837444,
+  "offline_seconds": 3.6347495783120394,
+  "finite": false,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

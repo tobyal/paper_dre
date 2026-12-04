@@ -39,10 +39,10 @@ def export():
     for i,r in enumerate(seq):
         row={k:'NA' for k in fields};row.update(run_id=f'sequence-{i:03}',hypothesis='F01',kernel=r['method'],params=r.get('kernel'),backend='GPU',dtype='float32 world state',suite=r['family'],split=f'seed={r["seed"]}, count={r["count"]}',reverse_p99=r['reverse']['p99'],E_solver_p99=(r.get('reference') or {}).get('error',{}).get('p99'),status='MEASURED_LONG_SEQUENCE',reason='World units. Same-model reference subset is explicitly recorded; not all points independently referenced.',framework_version=3);rows.append(row)
     with (ROOT/'experiments/results.tsv').open('w',newline='') as f:
-        w=csv.DictWriter(f,fields,delimiter='\t');w.writeheader();w.writerows({k:cell(v) for k,v in r.items()} for r in rows)
+        w=csv.DictWriter(f,fields,delimiter='\t',lineterminator='\n',restval='NA');w.writeheader();w.writerows({k:cell(v) for k,v in r.items()} for r in rows)
     keys=['run_id','framework_version','metric','group','region','length','radius_bin','n','invalid','mean','rmse','p50','p95','p99','max','worst_index']
     with (ROOT/'experiments/grouped_results.tsv').open('w',newline='') as f:
-        w=csv.DictWriter(f,keys,delimiter='\t',extrasaction='ignore');w.writeheader();w.writerows(groups)
+        w=csv.DictWriter(f,keys,delimiter='\t',lineterminator='\n',restval='NA',extrasaction='ignore');w.writeheader();w.writerows(groups)
     return rows,seq
 
 def plots(seq):
@@ -126,6 +126,8 @@ def report(seq):
         rr=refined[name]['finite_integral'][-1];aa=refined[name]['adaptive_boundary'][-1];finite.append(dict(model=name,finite_zero_x=rr['integral'][0],positive=rr['positive'],negative=rr['negative'],adaptive_stop=aa['stop_reason'],adaptive_length=aa['length'],adaptive_area_error=aa['relative_area_error']))
     hardgates=[dict(kernel=r['kernel'],passed=r['gate']['passed'],reasons=r['gate']['reasons']) for r in selection['candidate_gates']]
     convergence=[dict(kernel=r['kernel']['family'],split=r['split'],n=r['n'],max=r['error']['max']) for r in read('reference_convergence.json')]
+    imagecheck=[dict(spp=r['spp'],n=r['position_error']['n'],PSNR=r['solver_image_comparison']['psnr'],global_SSIM=r['solver_image_comparison']['global_ssim'],position_p99=r['position_error']['p99'],position_max=r['position_error']['max']) for r in read('precision_artifacts.json')['images']]
+    hr=read(f'runs/{assessment["position_run"]}/metrics.json');failurediag=read('heldout_failure_diagnostics.json')
     midpoint=[]
     for p in sorted((ROOT/'experiments/runs').glob('*/metrics.json')):
         r=json.loads(p.read_text())
@@ -148,6 +150,8 @@ Wendland 是已有 DFK 构造且中心行为显著不同。
 **完整算法没有通过全部硬门槛**：Bernstein 方案在开发集恢复误差非劣门槛失败，
 所有备选在支撑边界附近有极小的非零泄漏；严格零泄漏要求仍判失败。
 E2 退出定位在六类 262144 点负载均慢于同模型朴素 RK4，1.5x 挑战失败。
+各项接受/拒绝状态见 [决策审计](../experiments/decisions.json) 和
+[失败记录](../experiments/failures.md)。
 
 最终仅锁定简单 C1 为诊断回退，并未晋级为通过全部要求的新方法：
 `{kernel}`、RK4 alpha=.1、E2。局部开发/验证硬门槛：
@@ -155,6 +159,8 @@ E2 退出定位在六类 262144 点负载均慢于同模型朴素 RK4，1.5x 挑
 **{assessment['position_status']}**，P99={fmt(assessment['error']['p99'])}，
 max={fmt(assessment['error']['max'])}（均除以 eps）。留出集完整局部门槛：
 **{assessment['heldout_local_hard_gate_passed']}**。没有在 heldout 后改参数。
+新方向下的近轴和停滞区域出现数量级更大的误差，故本轮不能交付一个
+已验证可泛化的新求解器；下面的设计改善、连续证明均不抵消这个失败。
 1000 次密集/近轴复合仍可有严重恢复误差，不能宣称全域、任意长度守恒或实时加速。
 
 ## 1. 继承、环境与协议
@@ -325,6 +331,13 @@ Birdwing 只替换有限 rdSegment；rdLine1DS 与周期梳理语义保持原样
 高 spp 不等于高空间分辨率，其他全图不是逐样本独立真值。
 PSNR、global SSIM 与补充的 11×11 Gaussian windowed SSIM 分开命名。
 对原模型的图像差异是行为差异，不能写成新求解器误差。
+实际 GPU Bernstein robust 对相同独立参考裁剪的结果如下；颜色恰好相同
+使 PSNR 为无穷，坐标仍有非零误差，不能据此声称精确求解。
+
+{table(imagecheck,['spp','n','PSNR','global_SSIM','position_p99','position_max'])}
+
+补充的 windowed_ssim.json 保存全部可比全图与独立裁剪的窗口 SSIM；
+首个子像素的坐标场用于行为差异图，不冒充所有 spp 的误差分布。
 
 ## 7. 一次新保留集
 
@@ -336,6 +349,17 @@ invalid={assessment['error']['invalid']}；状态 {assessment['position_status']
 {assessment['operational_gate_passed']}，完整局部门槛=
 {assessment['heldout_local_hard_gate_passed']}；收紧参考最大差异=
 {fmt(assessment['reference_convergence']['max'])}。
+失败分组如下：
+
+{table(hr['violations'],['region','length','p99','max'])}
+
+最坏输入为 `{hr['worst_input']}`，区域 `{hr['worst_region']}`。
+锁定后仅做失败诊断：12 个最坏样本的默认/收紧参考最大差异为
+{fmt(failurediag['reference_convergence']['max'])}，CPU float64 RK4 .025
+与收紧参考的最大差异为 {fmt(failurediag['cpu64_check']['max'])}。
+最坏点横向 body64 坐标约 -4.6566e-10，而一次 NumPy float32 坐标变换
+将其舍入为零。这与旋转后的近轴消减机制一致；该探针不等同于逐指令 GPU
+复刻，不能据此唯一分解所有误差。没有改候选或再次选择留出方案。
 独立 h 样本的核心改善={assessment['design']['gain']*100:.3f}%，
 bootstrap 95% 区间={[float(x*100) for x in assessment['design']['bootstrap_gain_95']]}%。
 另外新种子测试 100/1000 次 sparse/cluster/reversal，每类 100 点独立参考。
@@ -382,6 +406,7 @@ CFR-DFK 固定查询 SHA dcbf1923f22fabc087a79d9dc0402e384a97689e，未发现许
 
 - 连续流守恒与浮点离散守恒分开；中心经典 Jacobian、强拉伸和未收敛有限差分单列。
 - 没有候选通过全部局部硬门槛；简单 C1 仅为诊断回退，不是完整验收成功。
+- 新 heldout 近轴/停滞位置误差严重，P99 约 .578 eps、max 约 5.714 eps；不能泛化开发/验证的良好 pooled 位置结果。
 - E2 在六类 262144 点负载均退化，1.5x 支撑加速挑战失败；应用级也未加速。
 - 1000 次密集/近轴操作恢复误差仍可能显著；没有全域单射或无限序列保证。
 - Cubic 高精度变分资格检查异常耗时，C02 结构结果 UNRESOLVED；其设计改善也未过门槛。

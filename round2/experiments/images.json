@@ -1,0 +1,4002 @@
+[
+  {
+    "scene": "single",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.0052470676600933075,
+    "compile_seconds": 0.0025536399334669113,
+    "device_ms": 0.063648,
+    "compute_wall_seconds": 0.005426976829767227,
+    "read_seconds": 0.0082809217274189,
+    "encode_disk_seconds": 0.14741592481732368,
+    "offline_seconds": 0.16637089103460312,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.00768280029296875,
+      "psnr": 21.144804557340624,
+      "global_ssim": 0.9587312352184797
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "single",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.15876278467476368,
+    "compile_seconds": 0.15625788643956184,
+    "device_ms": 0.106464,
+    "compute_wall_seconds": 0.0005687512457370758,
+    "read_seconds": 0.0013602450489997864,
+    "encode_disk_seconds": 0.13525996915996075,
+    "offline_seconds": 0.2959517501294613,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.00768280029296875,
+      "psnr": 21.144804557340624,
+      "global_ssim": 0.9587312352184797
+    }
+  },
+  {
+    "scene": "single",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.008170440793037415,
+    "compile_seconds": 0.004246581345796585,
+    "device_ms": 4.605984,
+    "compute_wall_seconds": 0.005849577486515045,
+    "read_seconds": 0.0019913166761398315,
+    "encode_disk_seconds": 0.12747271172702312,
+    "offline_seconds": 0.14348404668271542,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.030641555786132812,
+      "psnr": 15.136891877281059,
+      "global_ssim": 0.8345038685043308
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.028341293334960938,
+      "psnr": 15.475803349135242,
+      "global_ssim": 0.8447908738602649
+    }
+  },
+  {
+    "scene": "single",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.012242328375577927,
+    "compile_seconds": 0.004896508529782295,
+    "device_ms": 4.401856,
+    "compute_wall_seconds": 0.007453657686710358,
+    "read_seconds": 0.0026398487389087677,
+    "encode_disk_seconds": 0.124671196565032,
+    "offline_seconds": 0.14700703136622906,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.029619216918945312,
+      "psnr": 15.284264276607441,
+      "global_ssim": 0.8404299668616334
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.028459548950195312,
+      "psnr": 15.457719872451825,
+      "global_ssim": 0.8445183497161659
+    }
+  },
+  {
+    "scene": "single",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.009026631712913513,
+    "compile_seconds": 0.0043376050889492035,
+    "device_ms": 4.586272,
+    "compute_wall_seconds": 0.007409950718283653,
+    "read_seconds": 0.001977156847715378,
+    "encode_disk_seconds": 0.12484479509294033,
+    "offline_seconds": 0.14325853437185287,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.029619216918945312,
+      "psnr": 15.284264276607441,
+      "global_ssim": 0.8404299668616334
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.028459548950195312,
+      "psnr": 15.457719872451825,
+      "global_ssim": 0.8445183497161659
+    }
+  },
+  {
+    "scene": "single",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0026790928095579147,
+    "compile_seconds": 0.00015640445053577423,
+    "device_ms": 0.10768,
+    "compute_wall_seconds": 0.0016022492200136185,
+    "read_seconds": 0.016849182546138763,
+    "encode_disk_seconds": 0.46305955946445465,
+    "offline_seconds": 0.48419008404016495,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.012705802917480469,
+      "psnr": 18.959978853862857,
+      "global_ssim": 0.9396656849422425
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "single",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.002602996304631233,
+    "compile_seconds": 0.00013404525816440582,
+    "device_ms": 0.37456,
+    "compute_wall_seconds": 0.0011872313916683197,
+    "read_seconds": 0.008409462869167328,
+    "encode_disk_seconds": 0.4586625900119543,
+    "offline_seconds": 0.4708622805774212,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.012705802917480469,
+      "psnr": 18.959978853862857,
+      "global_ssim": 0.9396656849422425
+    }
+  },
+  {
+    "scene": "single",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.00230957567691803,
+    "compile_seconds": 0.00023857317864894867,
+    "device_ms": 4.246752,
+    "compute_wall_seconds": 0.0044725202023983,
+    "read_seconds": 0.0037725288420915604,
+    "encode_disk_seconds": 0.3236835338175297,
+    "offline_seconds": 0.33423815853893757,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04106760025024414,
+      "psnr": 13.86500674027923,
+      "global_ssim": 0.8056943593237729
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.03400850296020508,
+      "psnr": 14.68412485104376,
+      "global_ssim": 0.8396982806167484
+    }
+  },
+  {
+    "scene": "single",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0036274120211601257,
+    "compile_seconds": 0.00011174194514751434,
+    "device_ms": 2.524736,
+    "compute_wall_seconds": 0.0037002936005592346,
+    "read_seconds": 0.004287248477339745,
+    "encode_disk_seconds": 0.3535664323717356,
+    "offline_seconds": 0.3651813864707947,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03979015350341797,
+      "psnr": 14.002243854186084,
+      "global_ssim": 0.8119335678382108
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.034511566162109375,
+      "psnr": 14.62035331634964,
+      "global_ssim": 0.8374960218804676
+    }
+  },
+  {
+    "scene": "single",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0062325093895196915,
+    "compile_seconds": 0.00012801960110664368,
+    "device_ms": 4.364768,
+    "compute_wall_seconds": 0.00521370954811573,
+    "read_seconds": 0.004163628444075584,
+    "encode_disk_seconds": 0.4695311039686203,
+    "offline_seconds": 0.4851409513503313,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03979158401489258,
+      "psnr": 14.002087722073576,
+      "global_ssim": 0.811925172465026
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.034512996673583984,
+      "psnr": 14.620173304129558,
+      "global_ssim": 0.8374878675348478
+    }
+  },
+  {
+    "scene": "single",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.002178838476538658,
+    "compile_seconds": 0.00012632645666599274,
+    "device_ms": 0.392064,
+    "compute_wall_seconds": 0.0021160654723644257,
+    "read_seconds": 0.002131495624780655,
+    "encode_disk_seconds": 0.4958587493747473,
+    "offline_seconds": 0.502285148948431,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.00902828574180603,
+      "psnr": 20.44394704121769,
+      "global_ssim": 0.9557141844880548
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "single",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0031342171132564545,
+    "compile_seconds": 0.0001593511551618576,
+    "device_ms": 0.576672,
+    "compute_wall_seconds": 0.002458197996020317,
+    "read_seconds": 0.00573001429438591,
+    "encode_disk_seconds": 0.5484033450484276,
+    "offline_seconds": 0.5597257744520903,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.00902828574180603,
+      "psnr": 20.44394704121769,
+      "global_ssim": 0.9557141844880548
+    }
+  },
+  {
+    "scene": "single",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0037710946053266525,
+    "compile_seconds": 0.00030700303614139557,
+    "device_ms": 13.876928,
+    "compute_wall_seconds": 0.01514437049627304,
+    "read_seconds": 0.002373702824115753,
+    "encode_disk_seconds": 0.4684178978204727,
+    "offline_seconds": 0.48970706574618816,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03526341915130615,
+      "psnr": 14.526755806766952,
+      "global_ssim": 0.8273084696772962
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.031722575426101685,
+      "psnr": 14.986315613310941,
+      "global_ssim": 0.8437165957471096
+    }
+  },
+  {
+    "scene": "single",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.005169529467821121,
+    "compile_seconds": 0.00016938336193561554,
+    "device_ms": 14.872832,
+    "compute_wall_seconds": 0.017186928540468216,
+    "read_seconds": 0.0030691642314195633,
+    "encode_disk_seconds": 0.47250466980040073,
+    "offline_seconds": 0.49793029204010963,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03428921103477478,
+      "psnr": 14.648425075122258,
+      "global_ssim": 0.8323528126088761
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.032099902629852295,
+      "psnr": 14.934962849590526,
+      "global_ssim": 0.8421170260091849
+    }
+  },
+  {
+    "scene": "single",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.00634390115737915,
+    "compile_seconds": 0.000166354700922966,
+    "device_ms": 12.205664,
+    "compute_wall_seconds": 0.014011165127158165,
+    "read_seconds": 0.006083406507968903,
+    "encode_disk_seconds": 0.4654913507401943,
+    "offline_seconds": 0.49192982353270054,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03428921103477478,
+      "psnr": 14.648425075122258,
+      "global_ssim": 0.8323528126088761
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.032099902629852295,
+      "psnr": 14.934962849590526,
+      "global_ssim": 0.8421170260091849
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.10051761753857136,
+    "compile_seconds": 0.09829621203243732,
+    "device_ms": 0.110496,
+    "compute_wall_seconds": 0.003252759575843811,
+    "read_seconds": 0.006645325571298599,
+    "encode_disk_seconds": 0.14488395303487778,
+    "offline_seconds": 0.25529965572059155,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0030608174856752157,
+      "psnr": 25.141625662952922,
+      "global_ssim": 0.983093120841967
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.10721936635673046,
+    "compile_seconds": 0.10448832996189594,
+    "device_ms": 0.16208,
+    "compute_wall_seconds": 0.0007835496217012405,
+    "read_seconds": 0.0007287859916687012,
+    "encode_disk_seconds": 0.135322205722332,
+    "offline_seconds": 0.2440539076924324,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0030608174856752157,
+      "psnr": 25.141625662952922,
+      "global_ssim": 0.983093120841967
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 1.336579056456685,
+    "compile_seconds": 1.3331522960215807,
+    "device_ms": 5.15664,
+    "compute_wall_seconds": 0.005543585866689682,
+    "read_seconds": 0.000926092267036438,
+    "encode_disk_seconds": 0.12540563009679317,
+    "offline_seconds": 1.4684543646872044,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0124480240046978,
+      "psnr": 19.048995828626012,
+      "global_ssim": 0.9312609554318177
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.012780707329511642,
+      "psnr": 18.93445110121033,
+      "global_ssim": 0.9294264468678872
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 1.3580191154032946,
+    "compile_seconds": 1.3527417182922363,
+    "device_ms": 5.434272,
+    "compute_wall_seconds": 0.007204750552773476,
+    "read_seconds": 0.0006836000829935074,
+    "encode_disk_seconds": 0.13337254710495472,
+    "offline_seconds": 1.4992800131440163,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.011722658760845661,
+      "psnr": 19.309738768665863,
+      "global_ssim": 0.9352483240846413
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.012852132320404053,
+      "psnr": 18.91024811775554,
+      "global_ssim": 0.9290121300294346
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 1.6415536627173424,
+    "compile_seconds": 1.6367510221898556,
+    "device_ms": 5.532256,
+    "compute_wall_seconds": 0.007688969373703003,
+    "read_seconds": 0.0009477045387029648,
+    "encode_disk_seconds": 0.12872728891670704,
+    "offline_seconds": 1.7789176255464554,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.011722658760845661,
+      "psnr": 19.309738768665863,
+      "global_ssim": 0.9352483240846413
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.012852132320404053,
+      "psnr": 18.91024811775554,
+      "global_ssim": 0.9290121300294346
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0027014445513486862,
+    "compile_seconds": 0.00016245804727077484,
+    "device_ms": 0.219936,
+    "compute_wall_seconds": 0.0010445378720760345,
+    "read_seconds": 0.0155218206346035,
+    "encode_disk_seconds": 0.514481671154499,
+    "offline_seconds": 0.5337494742125273,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.00446591479703784,
+      "psnr": 23.500895668734678,
+      "global_ssim": 0.9760956802387137
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0027108266949653625,
+    "compile_seconds": 0.00015548430383205414,
+    "device_ms": 0.36624,
+    "compute_wall_seconds": 0.0025106873363256454,
+    "read_seconds": 0.004528060555458069,
+    "encode_disk_seconds": 0.5309004057198763,
+    "offline_seconds": 0.5406499803066254,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.00446591479703784,
+      "psnr": 23.500895668734678,
+      "global_ssim": 0.9760956802387137
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0037293732166290283,
+    "compile_seconds": 0.00016408786177635193,
+    "device_ms": 9.078304,
+    "compute_wall_seconds": 0.009861648082733154,
+    "read_seconds": 0.0043319351971149445,
+    "encode_disk_seconds": 0.5099867340177298,
+    "offline_seconds": 0.5279096905142069,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.015334091149270535,
+      "psnr": 18.143419595284886,
+      "global_ssim": 0.9179150504193646
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.015508129261434078,
+      "psnr": 18.094405877722824,
+      "global_ssim": 0.9169761155025558
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.005207352340221405,
+    "compile_seconds": 0.00015728548169136047,
+    "device_ms": 9.252704,
+    "compute_wall_seconds": 0.009753955528140068,
+    "read_seconds": 0.004964934661984444,
+    "encode_disk_seconds": 0.5117313601076603,
+    "offline_seconds": 0.5316576026380062,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.014651731587946415,
+      "psnr": 18.341110459822055,
+      "global_ssim": 0.921559075051487
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.015655258670449257,
+      "psnr": 18.053397521786117,
+      "global_ssim": 0.9161791399472298
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.00514049269258976,
+    "compile_seconds": 0.0001696031540632248,
+    "device_ms": 10.132352,
+    "compute_wall_seconds": 0.010501496493816376,
+    "read_seconds": 0.005180157721042633,
+    "encode_disk_seconds": 0.510000953450799,
+    "offline_seconds": 0.5308231003582478,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.014651731587946415,
+      "psnr": 18.341110459822055,
+      "global_ssim": 0.921559075051487
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.015655258670449257,
+      "psnr": 18.053397521786117,
+      "global_ssim": 0.9161791399472298
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.002612439915537834,
+    "compile_seconds": 0.0001507345587015152,
+    "device_ms": 0.872544,
+    "compute_wall_seconds": 0.002820925787091255,
+    "read_seconds": 0.0039685629308223724,
+    "encode_disk_seconds": 0.504409546032548,
+    "offline_seconds": 0.5138114746659994,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.003976917359977961,
+      "psnr": 24.00453433524568,
+      "global_ssim": 0.978595024373201
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0026563014835119247,
+    "compile_seconds": 0.0001509934663772583,
+    "device_ms": 1.511904,
+    "compute_wall_seconds": 0.0017265714704990387,
+    "read_seconds": 0.0027392078191041946,
+    "encode_disk_seconds": 0.519014498218894,
+    "offline_seconds": 0.5261365789920092,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.003976917359977961,
+      "psnr": 24.00453433524568,
+      "global_ssim": 0.978595024373201
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.00376172736287117,
+    "compile_seconds": 0.00016522035002708435,
+    "device_ms": 28.08352,
+    "compute_wall_seconds": 0.02869594469666481,
+    "read_seconds": 0.0021104980260133743,
+    "encode_disk_seconds": 0.5071413386613131,
+    "offline_seconds": 0.5417095087468624,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.014590010046958923,
+      "psnr": 18.3594440904299,
+      "global_ssim": 0.9214645531556759
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.014812059700489044,
+      "psnr": 18.293845461810136,
+      "global_ssim": 0.9202650250530074
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.006147643551230431,
+    "compile_seconds": 0.0001525525003671646,
+    "device_ms": 29.087808,
+    "compute_wall_seconds": 0.029454305768013,
+    "read_seconds": 0.001991625875234604,
+    "encode_disk_seconds": 0.5076153744012117,
+    "offline_seconds": 0.5452089495956898,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.013922028243541718,
+      "psnr": 18.56297489523523,
+      "global_ssim": 0.9250568105949545
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.014965207315981388,
+      "psnr": 18.249172624146297,
+      "global_ssim": 0.9194369621367717
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.005524167791008949,
+    "compile_seconds": 0.00017583370208740234,
+    "device_ms": 30.81792,
+    "compute_wall_seconds": 0.03151717595756054,
+    "read_seconds": 0.004225252196192741,
+    "encode_disk_seconds": 0.5174083430320024,
+    "offline_seconds": 0.5586749389767647,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.013922028243541718,
+      "psnr": 18.56297489523523,
+      "global_ssim": 0.9250568105949545
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.014965207315981388,
+      "psnr": 18.249172624146297,
+      "global_ssim": 0.9194369621367717
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.11780953407287598,
+    "compile_seconds": 0.11560270003974438,
+    "device_ms": 0.030592,
+    "compute_wall_seconds": 0.003141520544886589,
+    "read_seconds": 0.005748134106397629,
+    "encode_disk_seconds": 0.14974000491201878,
+    "offline_seconds": 0.27643919363617897,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.06937947310507298,
+    "compile_seconds": 0.06702010706067085,
+    "device_ms": 0.105888,
+    "compute_wall_seconds": 0.0005647875368595123,
+    "read_seconds": 0.0006636790931224823,
+    "encode_disk_seconds": 0.14939365349709988,
+    "offline_seconds": 0.22000159323215485,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.06933644600212574,
+    "compile_seconds": 0.06590592488646507,
+    "device_ms": 0.109632,
+    "compute_wall_seconds": 0.0003116913139820099,
+    "read_seconds": 0.0007519200444221497,
+    "encode_disk_seconds": 0.1482916995882988,
+    "offline_seconds": 0.2186917569488287,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.06920691207051277,
+    "compile_seconds": 0.06427016854286194,
+    "device_ms": 0.113792,
+    "compute_wall_seconds": 0.0012444648891687393,
+    "read_seconds": 0.0010337382555007935,
+    "encode_disk_seconds": 0.15375052019953728,
+    "offline_seconds": 0.22523563541471958,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.07017873413860798,
+    "compile_seconds": 0.06523914448916912,
+    "device_ms": 0.109984,
+    "compute_wall_seconds": 0.002375941723585129,
+    "read_seconds": 0.000701000913977623,
+    "encode_disk_seconds": 0.1514610629528761,
+    "offline_seconds": 0.22471673972904682,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.002616187557578087,
+    "compile_seconds": 0.00014757178723812103,
+    "device_ms": 0.075488,
+    "compute_wall_seconds": 0.0018908064812421799,
+    "read_seconds": 0.016722623258829117,
+    "encode_disk_seconds": 0.5503510814160109,
+    "offline_seconds": 0.5715806987136602,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0029164403676986694,
+    "compile_seconds": 0.00016303546726703644,
+    "device_ms": 0.47392,
+    "compute_wall_seconds": 0.002355903387069702,
+    "read_seconds": 0.004481429234147072,
+    "encode_disk_seconds": 0.5547498259693384,
+    "offline_seconds": 0.5645035989582539,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0036820247769355774,
+    "compile_seconds": 0.00016297399997711182,
+    "device_ms": 0.398208,
+    "compute_wall_seconds": 0.001293489709496498,
+    "read_seconds": 0.004914024844765663,
+    "encode_disk_seconds": 0.5620283838361502,
+    "offline_seconds": 0.5719179231673479,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.005638625472784042,
+    "compile_seconds": 0.0001676846295595169,
+    "device_ms": 0.357088,
+    "compute_wall_seconds": 0.0008898880332708359,
+    "read_seconds": 0.0046734921634197235,
+    "encode_disk_seconds": 0.5593109764158726,
+    "offline_seconds": 0.5705129820853472,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.004857795313000679,
+    "compile_seconds": 0.00015658512711524963,
+    "device_ms": 0.340192,
+    "compute_wall_seconds": 0.001042081043124199,
+    "read_seconds": 0.004113717004656792,
+    "encode_disk_seconds": 0.5576005727052689,
+    "offline_seconds": 0.5676141660660505,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.002267245203256607,
+    "compile_seconds": 0.00011793896555900574,
+    "device_ms": 0.41424,
+    "compute_wall_seconds": 0.0015399288386106491,
+    "read_seconds": 0.0023602116852998734,
+    "encode_disk_seconds": 0.5586443487554789,
+    "offline_seconds": 0.564811734482646,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0025444552302360535,
+    "compile_seconds": 0.00012054666876792908,
+    "device_ms": 0.434176,
+    "compute_wall_seconds": 0.0009505152702331543,
+    "read_seconds": 0.002102043479681015,
+    "encode_disk_seconds": 0.5675991289317608,
+    "offline_seconds": 0.573196142911911,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.003421582281589508,
+    "compile_seconds": 0.00011588633060455322,
+    "device_ms": 0.37168,
+    "compute_wall_seconds": 0.0006669163703918457,
+    "read_seconds": 0.001825699582695961,
+    "encode_disk_seconds": 0.5618746243417263,
+    "offline_seconds": 0.5677888225764036,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.004872964695096016,
+    "compile_seconds": 0.00012135691940784454,
+    "device_ms": 0.434848,
+    "compute_wall_seconds": 0.0007220152765512466,
+    "read_seconds": 0.002037191763520241,
+    "encode_disk_seconds": 0.5766990818083286,
+    "offline_seconds": 0.5843312535434961,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "nonpareil",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.005034206435084343,
+    "compile_seconds": 0.0001269616186618805,
+    "device_ms": 0.442816,
+    "compute_wall_seconds": 0.000999167561531067,
+    "read_seconds": 0.004204755648970604,
+    "encode_disk_seconds": 0.5617677494883537,
+    "offline_seconds": 0.5720058791339397,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.2473930586129427,
+    "compile_seconds": 0.24483340233564377,
+    "device_ms": 0.392192,
+    "compute_wall_seconds": 0.0042229313403368,
+    "read_seconds": 0.0055434126406908035,
+    "encode_disk_seconds": 0.15522540733218193,
+    "offline_seconds": 0.41238480992615223,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0035233900416642427,
+      "psnr": 24.53039277464176,
+      "global_ssim": 0.9743281729691122
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.2741047013550997,
+    "compile_seconds": 0.27157261595129967,
+    "device_ms": 0.806432,
+    "compute_wall_seconds": 0.0028918664902448654,
+    "read_seconds": 0.0006554368883371353,
+    "encode_disk_seconds": 0.15370489656925201,
+    "offline_seconds": 0.4313569013029337,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0035233900416642427,
+      "psnr": 24.53039277464176,
+      "global_ssim": 0.9743281729691122
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 4.154758425429463,
+    "compile_seconds": 4.151183979585767,
+    "device_ms": 12.058208,
+    "compute_wall_seconds": 0.012692799791693687,
+    "read_seconds": 0.0009143799543380737,
+    "encode_disk_seconds": 0.15728162974119186,
+    "offline_seconds": 4.325647234916687,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.018483372405171394,
+      "psnr": 17.332187861822348,
+      "global_ssim": 0.8653697613434691
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.017280777916312218,
+      "psnr": 17.624367110957017,
+      "global_ssim": 0.8741299890127479
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 3.9692170340567827,
+    "compile_seconds": 3.964131074026227,
+    "device_ms": 9.826176,
+    "compute_wall_seconds": 0.010197626426815987,
+    "read_seconds": 0.0011041238903999329,
+    "encode_disk_seconds": 0.15790095552802086,
+    "offline_seconds": 4.1384197399020195,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.018657183274626732,
+      "psnr": 17.291539222520896,
+      "global_ssim": 0.8639268477810512
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.017799681052565575,
+      "psnr": 17.495877796209825,
+      "global_ssim": 0.8701816261776247
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 5.314980391412973,
+    "compile_seconds": 5.309551183134317,
+    "device_ms": 12.777568,
+    "compute_wall_seconds": 0.015541870146989822,
+    "read_seconds": 0.000861363485455513,
+    "encode_disk_seconds": 0.1560874618589878,
+    "offline_seconds": 5.4874710869044065,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.01865711249411106,
+      "psnr": 17.2915556985587,
+      "global_ssim": 0.8639273856655284
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.017799608409404755,
+      "psnr": 17.49589552045341,
+      "global_ssim": 0.8701821501715237
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.002303747460246086,
+    "compile_seconds": 0.0001563597470521927,
+    "device_ms": 3.385184,
+    "compute_wall_seconds": 0.004516664892435074,
+    "read_seconds": 0.017094118520617485,
+    "encode_disk_seconds": 0.5924828499555588,
+    "offline_seconds": 0.6163973808288574,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.004108123946934938,
+      "psnr": 23.863564617013818,
+      "global_ssim": 0.9730721087954473
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.002696193754673004,
+    "compile_seconds": 0.00016261637210845947,
+    "device_ms": 2.610656,
+    "compute_wall_seconds": 0.002871587872505188,
+    "read_seconds": 0.0019523929804563522,
+    "encode_disk_seconds": 0.5848989877849817,
+    "offline_seconds": 0.5924191623926163,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.004108123946934938,
+      "psnr": 23.863564617013818,
+      "global_ssim": 0.9730721087954473
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.003589548170566559,
+    "compile_seconds": 0.00017341412603855133,
+    "device_ms": 40.677088,
+    "compute_wall_seconds": 0.04320727661252022,
+    "read_seconds": 0.00451943464577198,
+    "encode_disk_seconds": 0.5858607571572065,
+    "offline_seconds": 0.6371770165860653,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.02652001939713955,
+      "psnr": 15.76426162617657,
+      "global_ssim": 0.8260257987884017
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.02486075460910797,
+      "psnr": 16.044856931683167,
+      "global_ssim": 0.8369743888956317
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.004712507128715515,
+    "compile_seconds": 0.00016058050096035004,
+    "device_ms": 42.394336,
+    "compute_wall_seconds": 0.04420618154108524,
+    "read_seconds": 0.005124712362885475,
+    "encode_disk_seconds": 0.5888908468186855,
+    "offline_seconds": 0.6429342478513718,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.026955554261803627,
+      "psnr": 15.693517337530578,
+      "global_ssim": 0.8232216964942748
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.026057152077555656,
+      "psnr": 15.840730523452375,
+      "global_ssim": 0.8291802173286945
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.004876960068941116,
+    "compile_seconds": 0.00012263469398021698,
+    "device_ms": 43.566912,
+    "compute_wall_seconds": 0.04508362524211407,
+    "read_seconds": 0.004575531929731369,
+    "encode_disk_seconds": 0.5959047637879848,
+    "offline_seconds": 0.6504408810287714,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.026955274865031242,
+      "psnr": 15.693562352782049,
+      "global_ssim": 0.8232233680244545
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.026056751608848572,
+      "psnr": 15.840797270073665,
+      "global_ssim": 0.8291826130962523
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.002955116331577301,
+    "compile_seconds": 0.0001614801585674286,
+    "device_ms": 7.254976,
+    "compute_wall_seconds": 0.00900314562022686,
+    "read_seconds": 0.002356218174099922,
+    "encode_disk_seconds": 0.6072388961911201,
+    "offline_seconds": 0.6215533763170242,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0021210836712270975,
+      "psnr": 26.734421993592072,
+      "global_ssim": 0.9857018111770627
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0026321355253458023,
+    "compile_seconds": 0.0001614149659872055,
+    "device_ms": 17.132736,
+    "compute_wall_seconds": 0.017572520300745964,
+    "read_seconds": 0.0022152699530124664,
+    "encode_disk_seconds": 0.5973489284515381,
+    "offline_seconds": 0.6197688542306423,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0021210836712270975,
+      "psnr": 26.734421993592072,
+      "global_ssim": 0.9857018111770627
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.003800041973590851,
+    "compile_seconds": 0.00016332603991031647,
+    "device_ms": 130.891616,
+    "compute_wall_seconds": 0.13288752920925617,
+    "read_seconds": 0.0033903177827596664,
+    "encode_disk_seconds": 0.604533800855279,
+    "offline_seconds": 0.7446116898208857,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.02309616096317768,
+      "psnr": 16.364602024051216,
+      "global_ssim": 0.8442870629500399
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.02151620201766491,
+      "psnr": 16.672343867388985,
+      "global_ssim": 0.85491457850672
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0052298326045274734,
+    "compile_seconds": 0.0001588873565196991,
+    "device_ms": 133.729664,
+    "compute_wall_seconds": 0.13594276271760464,
+    "read_seconds": 0.002056324854493141,
+    "encode_disk_seconds": 0.5980927143245935,
+    "offline_seconds": 0.7413216345012188,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.023456567898392677,
+      "psnr": 16.29735532366703,
+      "global_ssim": 0.841822694130229
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.022598443552851677,
+      "psnr": 16.45921471458143,
+      "global_ssim": 0.8475836784559224
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0050563085824251175,
+    "compile_seconds": 0.00017109140753746033,
+    "device_ms": 134.923328,
+    "compute_wall_seconds": 0.13606546074151993,
+    "read_seconds": 0.005122827365994453,
+    "encode_disk_seconds": 0.6166915744543076,
+    "offline_seconds": 0.762936171144247,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.02345661260187626,
+      "psnr": 16.29734704689874,
+      "global_ssim": 0.8418222232731263
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.02259846031665802,
+      "psnr": 16.459211492932173,
+      "global_ssim": 0.8475834047942368
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.5021590888500214,
+    "compile_seconds": 0.4998486824333668,
+    "device_ms": 0.553504,
+    "compute_wall_seconds": 0.004040740430355072,
+    "read_seconds": 0.004048977047204971,
+    "encode_disk_seconds": 0.1500706896185875,
+    "offline_seconds": 0.6603194959461689,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.013579864986240864,
+      "psnr": 18.67104547877465,
+      "global_ssim": 0.9109780482294126
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.6635111197829247,
+    "compile_seconds": 0.6608694139868021,
+    "device_ms": 0.88064,
+    "compute_wall_seconds": 0.0020912382751703262,
+    "read_seconds": 0.0008262302726507187,
+    "encode_disk_seconds": 0.1502008531242609,
+    "offline_seconds": 0.8166294414550066,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.013579864986240864,
+      "psnr": 18.67104547877465,
+      "global_ssim": 0.9109780482294126
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 19.66094545647502,
+    "compile_seconds": 19.657189371064305,
+    "device_ms": 51.806944,
+    "compute_wall_seconds": 0.05325942672789097,
+    "read_seconds": 0.0008897408843040466,
+    "encode_disk_seconds": 0.1524401567876339,
+    "offline_seconds": 19.86753478087485,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04315987601876259,
+      "psnr": 13.649198115434505,
+      "global_ssim": 0.7171573780641604
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.040272172540426254,
+      "psnr": 13.949949411184551,
+      "global_ssim": 0.7361918557790736
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 21.35969236306846,
+    "compile_seconds": 21.353076983243227,
+    "device_ms": 61.234688,
+    "compute_wall_seconds": 0.06333957053720951,
+    "read_seconds": 0.0008413679897785187,
+    "encode_disk_seconds": 0.1118662841618061,
+    "offline_seconds": 21.535739585757256,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04209914803504944,
+      "psnr": 13.757266929391697,
+      "global_ssim": 0.7240883352242509
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.04004868119955063,
+      "psnr": 13.974117806331282,
+      "global_ssim": 0.7376364080350353
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 53.551176181063056,
+    "compile_seconds": 53.547904063016176,
+    "device_ms": 66.223328,
+    "compute_wall_seconds": 0.06749087385833263,
+    "read_seconds": 0.0007757600396871567,
+    "encode_disk_seconds": 0.1120940763503313,
+    "offline_seconds": 53.73153689131141,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04209938645362854,
+      "psnr": 13.757242334219367,
+      "global_ssim": 0.7240866059540867
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.04004894569516182,
+      "psnr": 13.974089124087158,
+      "global_ssim": 0.7376345561689998
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0017338376492261887,
+    "compile_seconds": 0.00011578947305679321,
+    "device_ms": 3.64848,
+    "compute_wall_seconds": 0.006879759952425957,
+    "read_seconds": 0.0119166299700737,
+    "encode_disk_seconds": 0.4168688263744116,
+    "offline_seconds": 0.43739905394613743,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.018095215782523155,
+      "psnr": 17.424362336334088,
+      "global_ssim": 0.889270148389005
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0019368622452020645,
+    "compile_seconds": 0.00012575648725032806,
+    "device_ms": 5.054944,
+    "compute_wall_seconds": 0.007084907963871956,
+    "read_seconds": 0.00195901095867157,
+    "encode_disk_seconds": 0.4154005292803049,
+    "offline_seconds": 0.4263813104480505,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.018095215782523155,
+      "psnr": 17.424362336334088,
+      "global_ssim": 0.889270148389005
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.002435768023133278,
+    "compile_seconds": 9.32496041059494e-05,
+    "device_ms": 134.890464,
+    "compute_wall_seconds": 0.1373019739985466,
+    "read_seconds": 0.0018477700650691986,
+    "encode_disk_seconds": 0.41504942253232,
+    "offline_seconds": 0.5566349346190691,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.05129420384764671,
+      "psnr": 12.899317066074733,
+      "global_ssim": 0.6861577761822167
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.04778897389769554,
+      "psnr": 13.206722943453464,
+      "global_ssim": 0.7076012368152513
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0032942630350589752,
+    "compile_seconds": 0.0001235082745552063,
+    "device_ms": 129.174016,
+    "compute_wall_seconds": 0.1341442260891199,
+    "read_seconds": 0.0019006617367267609,
+    "encode_disk_seconds": 0.4067671559751034,
+    "offline_seconds": 0.546106306836009,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.05009907856583595,
+      "psnr": 13.001702617066647,
+      "global_ssim": 0.6935794159178538
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.04753265157341957,
+      "psnr": 13.230079582366043,
+      "global_ssim": 0.7092732124903862
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.003339586779475212,
+    "compile_seconds": 9.856745600700378e-05,
+    "device_ms": 156.26832,
+    "compute_wall_seconds": 0.15856315754354,
+    "read_seconds": 0.0022546350955963135,
+    "encode_disk_seconds": 0.4271478094160557,
+    "offline_seconds": 0.5913051888346672,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.05009919032454491,
+      "psnr": 13.001692929036874,
+      "global_ssim": 0.6935781066881965
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.04753255471587181,
+      "psnr": 13.230088432017805,
+      "global_ssim": 0.7092732535273787
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0016978718340396881,
+    "compile_seconds": 9.203888475894928e-05,
+    "device_ms": 11.429472,
+    "compute_wall_seconds": 0.012617075815796852,
+    "read_seconds": 0.001855628564953804,
+    "encode_disk_seconds": 0.4211642164736986,
+    "offline_seconds": 0.43733479268848896,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.016789527609944344,
+      "psnr": 17.74961522997186,
+      "global_ssim": 0.8960267773167195
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.001897573471069336,
+    "compile_seconds": 9.410083293914795e-05,
+    "device_ms": 18.11216,
+    "compute_wall_seconds": 0.01852872595191002,
+    "read_seconds": 0.0018128827214241028,
+    "encode_disk_seconds": 0.43181065283715725,
+    "offline_seconds": 0.4540498349815607,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.016789527609944344,
+      "psnr": 17.74961522997186,
+      "global_ssim": 0.8960267773167195
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.002487601712346077,
+    "compile_seconds": 9.43262130022049e-05,
+    "device_ms": 460.480288,
+    "compute_wall_seconds": 0.46146758645772934,
+    "read_seconds": 0.002452922984957695,
+    "encode_disk_seconds": 0.4276834260672331,
+    "offline_seconds": 0.8940915372222662,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.049625515937805176,
+      "psnr": 13.042949650091407,
+      "global_ssim": 0.6927196091501938
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.046199243515729904,
+      "psnr": 13.35365135691362,
+      "global_ssim": 0.7140092260771955
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.003968469798564911,
+    "compile_seconds": 9.858421981334686e-05,
+    "device_ms": 500.958976,
+    "compute_wall_seconds": 0.5024554170668125,
+    "read_seconds": 0.0019758492708206177,
+    "encode_disk_seconds": 0.41599516198039055,
+    "offline_seconds": 0.9243948981165886,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04841265082359314,
+      "psnr": 13.150411370133028,
+      "global_ssim": 0.7002995761946462
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.045927613973617554,
+      "psnr": 13.379261164154832,
+      "global_ssim": 0.7157569878724804
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0033328980207443237,
+    "compile_seconds": 9.778887033462524e-05,
+    "device_ms": 598.255968,
+    "compute_wall_seconds": 0.6003591977059841,
+    "read_seconds": 0.0023170728236436844,
+    "encode_disk_seconds": 0.4301962461322546,
+    "offline_seconds": 1.0362054146826267,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.048412397503852844,
+      "psnr": 13.150434094700126,
+      "global_ssim": 0.7003012248133897
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.04592740163207054,
+      "psnr": 13.379281243354981,
+      "global_ssim": 0.7157583984000565
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 2.397868750616908,
+    "compile_seconds": 2.396026162430644,
+    "device_ms": 4.382752,
+    "compute_wall_seconds": 0.006157711148262024,
+    "read_seconds": 0.0024486221373081207,
+    "encode_disk_seconds": 0.13945923000574112,
+    "offline_seconds": 2.5459343139082193,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03427618369460106,
+      "psnr": 14.650075383427705,
+      "global_ssim": 0.7354483933302298
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.3481956236064434,
+    "compile_seconds": 0.34495712630450726,
+    "device_ms": 8.825024,
+    "compute_wall_seconds": 0.009297296404838562,
+    "read_seconds": 0.0007554162293672562,
+    "encode_disk_seconds": 0.1572829019278288,
+    "offline_seconds": 0.515531238168478,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.03427618369460106,
+      "psnr": 14.650075383427705,
+      "global_ssim": 0.7354483933302298
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.34026508033275604,
+    "compile_seconds": 0.3358895517885685,
+    "device_ms": 149.4048,
+    "compute_wall_seconds": 0.14992290921509266,
+    "read_seconds": 0.0008967090398073196,
+    "encode_disk_seconds": 0.1708246674388647,
+    "offline_seconds": 0.6619093660265207,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0699634775519371,
+      "psnr": 11.55128611942336,
+      "global_ssim": 0.4607894182134784
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.06537851691246033,
+      "psnr": 11.845649354540308,
+      "global_ssim": 0.49584839240978434
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.34391689486801624,
+    "compile_seconds": 0.3384803347289562,
+    "device_ms": 150.157216,
+    "compute_wall_seconds": 0.15179459750652313,
+    "read_seconds": 0.0009289663285017014,
+    "encode_disk_seconds": 0.15560121648013592,
+    "offline_seconds": 0.652241675183177,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.06901783496141434,
+      "psnr": 11.610386683284846,
+      "global_ssim": 0.46868770050731573
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.06553445756435394,
+      "psnr": 11.835302909212967,
+      "global_ssim": 0.495226321095069
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.4000330027192831,
+    "compile_seconds": 0.39482840709388256,
+    "device_ms": 150.639104,
+    "compute_wall_seconds": 0.15291614830493927,
+    "read_seconds": 0.0008292067795991898,
+    "encode_disk_seconds": 0.113174082711339,
+    "offline_seconds": 0.6669524405151606,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.06901413947343826,
+      "psnr": 11.610619227960512,
+      "global_ssim": 0.46870302344595943
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.06552521884441376,
+      "psnr": 11.835915199004374,
+      "global_ssim": 0.4952851648486597
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0017850957810878754,
+    "compile_seconds": 9.823404252529144e-05,
+    "device_ms": 12.68512,
+    "compute_wall_seconds": 0.014958089217543602,
+    "read_seconds": 0.014021012932062149,
+    "encode_disk_seconds": 0.4222973007708788,
+    "offline_seconds": 0.4530614987015724,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04358029365539551,
+      "psnr": 13.607098476903099,
+      "global_ssim": 0.695985485206633
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0021290909498929977,
+    "compile_seconds": 0.00010771490633487701,
+    "device_ms": 26.853408,
+    "compute_wall_seconds": 0.028834544122219086,
+    "read_seconds": 0.001761212944984436,
+    "encode_disk_seconds": 0.41839779168367386,
+    "offline_seconds": 0.4511226397007704,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.04358029365539551,
+      "psnr": 13.607098476903099,
+      "global_ssim": 0.695985485206633
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0026256758719682693,
+    "compile_seconds": 0.00010277517139911652,
+    "device_ms": 396.64432,
+    "compute_wall_seconds": 0.39756572060287,
+    "read_seconds": 0.001905122771859169,
+    "encode_disk_seconds": 0.4127400703728199,
+    "offline_seconds": 0.8148365896195173,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.08235184103250504,
+      "psnr": 10.843266874314386,
+      "global_ssim": 0.4258958056403346
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07759664207696915,
+      "psnr": 11.101570720278476,
+      "global_ssim": 0.45928160384396854
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.003926776349544525,
+    "compile_seconds": 0.00011198222637176514,
+    "device_ms": 404.080032,
+    "compute_wall_seconds": 0.4050884582102299,
+    "read_seconds": 0.002015860751271248,
+    "encode_disk_seconds": 0.43061945401132107,
+    "offline_seconds": 0.8416505493223667,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.08119042962789536,
+      "psnr": 10.904951604725184,
+      "global_ssim": 0.4336297289104622
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07739515602588654,
+      "psnr": 11.112862198992737,
+      "global_ssim": 0.46034025569174186
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0034427158534526825,
+    "compile_seconds": 0.00010544620454311371,
+    "device_ms": 424.32512,
+    "compute_wall_seconds": 0.4246206283569336,
+    "read_seconds": 0.002120828256011009,
+    "encode_disk_seconds": 0.41761202178895473,
+    "offline_seconds": 0.847796194255352,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.08118297904729843,
+      "psnr": 10.905350160876575,
+      "global_ssim": 0.4336665979408021
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07739216834306717,
+      "psnr": 11.113029852793535,
+      "global_ssim": 0.46034674326454544
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0017404071986675262,
+    "compile_seconds": 9.645149111747742e-05,
+    "device_ms": 36.174592,
+    "compute_wall_seconds": 0.03637783043086529,
+    "read_seconds": 0.0016851536929607391,
+    "encode_disk_seconds": 0.4430282413959503,
+    "offline_seconds": 0.48283163271844387,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03801732137799263,
+      "psnr": 14.200184858855724,
+      "global_ssim": 0.7232650812648023
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.002167852595448494,
+    "compile_seconds": 0.00010672956705093384,
+    "device_ms": 86.978848,
+    "compute_wall_seconds": 0.08717758767306805,
+    "read_seconds": 0.0018630605190992355,
+    "encode_disk_seconds": 0.429100152105093,
+    "offline_seconds": 0.5203086528927088,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.03801732137799263,
+      "psnr": 14.200184858855724,
+      "global_ssim": 0.7232650812648023
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0027092136442661285,
+    "compile_seconds": 0.00010830909013748169,
+    "device_ms": 1548.294816,
+    "compute_wall_seconds": 1.5495975855737925,
+    "read_seconds": 0.0019262786954641342,
+    "encode_disk_seconds": 0.43335169553756714,
+    "offline_seconds": 1.9875847734510899,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0765145793557167,
+      "psnr": 11.162558049710388,
+      "global_ssim": 0.4433722844600483
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07168032974004745,
+      "psnr": 11.446000055229167,
+      "global_ssim": 0.47841867779370933
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.00446728803217411,
+    "compile_seconds": 0.00010676309466362,
+    "device_ms": 1574.547552,
+    "compute_wall_seconds": 1.5749175623059273,
+    "read_seconds": 0.0023083891719579697,
+    "encode_disk_seconds": 0.43406328558921814,
+    "offline_seconds": 2.0157565250992775,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0754275992512703,
+      "psnr": 11.224697150139814,
+      "global_ssim": 0.4514572905558535
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07153196632862091,
+      "psnr": 11.45499836553049,
+      "global_ssim": 0.47966651559678136
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.003595137968659401,
+    "compile_seconds": 0.00010596774518489838,
+    "device_ms": 1648.717824,
+    "compute_wall_seconds": 1.6492614969611168,
+    "read_seconds": 0.0018445439636707306,
+    "encode_disk_seconds": 0.4311940595507622,
+    "offline_seconds": 2.085895238444209,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.07542978227138519,
+      "psnr": 11.224571458764254,
+      "global_ssim": 0.45144320798494175
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07153413444757462,
+      "psnr": 11.454866733775283,
+      "global_ssim": 0.47965252657748214
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.12996754609048367,
+    "compile_seconds": 0.128539664670825,
+    "device_ms": 0.307104,
+    "compute_wall_seconds": 0.007259257137775421,
+    "read_seconds": 0.0059011951088905334,
+    "encode_disk_seconds": 0.08751619793474674,
+    "offline_seconds": 0.23064419627189636,
+    "finite": false,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.008636443875730038,
+      "psnr": 20.636650449128094,
+      "global_ssim": 0.9514807782225116
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 0.1517301294952631,
+    "compile_seconds": 0.15008199959993362,
+    "device_ms": 0.60352,
+    "compute_wall_seconds": 0.0009887553751468658,
+    "read_seconds": 0.0009229518473148346,
+    "encode_disk_seconds": 0.08272871002554893,
+    "offline_seconds": 0.23637054674327374,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.008636443875730038,
+      "psnr": 20.636650449128094,
+      "global_ssim": 0.9514807782225116
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 2.483995011076331,
+    "compile_seconds": 2.481906281784177,
+    "device_ms": 6.803328,
+    "compute_wall_seconds": 0.008966827765107155,
+    "read_seconds": 0.0006329361349344254,
+    "encode_disk_seconds": 0.08385754004120827,
+    "offline_seconds": 2.577452315017581,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.02648264355957508,
+      "psnr": 15.77038664774938,
+      "global_ssim": 0.8512922954036178
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.027565138414502144,
+      "psnr": 15.596398224300025,
+      "global_ssim": 0.84518385553334
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 2.451955206692219,
+    "compile_seconds": 2.448450192809105,
+    "device_ms": 6.739712,
+    "compute_wall_seconds": 0.008176382631063461,
+    "read_seconds": 0.0008707158267498016,
+    "encode_disk_seconds": 0.0834715012460947,
+    "offline_seconds": 2.5444738063961267,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.02502715401351452,
+      "psnr": 16.015885337916885,
+      "global_ssim": 0.8594231038980653
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.027636559680104256,
+      "psnr": 15.585160208108508,
+      "global_ssim": 0.8447360096858593
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 256,
+    "height": 256,
+    "spp": 4,
+    "prepare_seconds": 3.5852349810302258,
+    "compile_seconds": 3.5818561129271984,
+    "device_ms": 7.663584,
+    "compute_wall_seconds": 0.008624807000160217,
+    "read_seconds": 0.0008664168417453766,
+    "encode_disk_seconds": 0.0825431514531374,
+    "offline_seconds": 3.6772693563252687,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.025026835501194,
+      "psnr": 16.015940609492464,
+      "global_ssim": 0.8594248467323659
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.02763560600578785,
+      "psnr": 15.585310075763612,
+      "global_ssim": 0.8447413106453607
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0016744304448366165,
+    "compile_seconds": 0.0001263730227947235,
+    "device_ms": 0.85568,
+    "compute_wall_seconds": 0.0035537593066692352,
+    "read_seconds": 0.014245385304093361,
+    "encode_disk_seconds": 0.35270603001117706,
+    "offline_seconds": 0.3721796050667763,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.011070545762777328,
+      "psnr": 19.55830968469055,
+      "global_ssim": 0.9390737431412297
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0018339361995458603,
+    "compile_seconds": 0.0001265890896320343,
+    "device_ms": 3.713792,
+    "compute_wall_seconds": 0.004313671961426735,
+    "read_seconds": 0.001717984676361084,
+    "encode_disk_seconds": 0.3135623410344124,
+    "offline_seconds": 0.32142793387174606,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.011070545762777328,
+      "psnr": 19.55830968469055,
+      "global_ssim": 0.9390737431412297
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0023975633084774017,
+    "compile_seconds": 0.00011670216917991638,
+    "device_ms": 24.381408,
+    "compute_wall_seconds": 0.026197116822004318,
+    "read_seconds": 0.0018699243664741516,
+    "encode_disk_seconds": 0.3175989557057619,
+    "offline_seconds": 0.3480635602027178,
+    "finite": false,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.02968631498515606,
+      "psnr": 15.274437088013094,
+      "global_ssim": 0.8366987927477245
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.030970469117164612,
+      "psnr": 15.090522162301381,
+      "global_ssim": 0.8295296323736502
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.003299970179796219,
+    "compile_seconds": 0.00012957677245140076,
+    "device_ms": 24.910048,
+    "compute_wall_seconds": 0.02709084562957287,
+    "read_seconds": 0.0019522327929735184,
+    "encode_disk_seconds": 0.31748715974390507,
+    "offline_seconds": 0.3498302083462477,
+    "finite": false,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.028448505327105522,
+      "psnr": 15.45940546324885,
+      "global_ssim": 0.8435281775844222
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.03095514513552189,
+      "psnr": 15.092671554240201,
+      "global_ssim": 0.8296360892345856
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.003175731748342514,
+    "compile_seconds": 8.987635374069214e-05,
+    "device_ms": 26.858816,
+    "compute_wall_seconds": 0.027496173977851868,
+    "read_seconds": 0.0020717084407806396,
+    "encode_disk_seconds": 0.32078625448048115,
+    "offline_seconds": 0.35352986864745617,
+    "finite": false,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.028448982164263725,
+      "psnr": 15.459332669965454,
+      "global_ssim": 0.8435258100674865
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.030955621972680092,
+      "psnr": 15.09260465545789,
+      "global_ssim": 0.8296337401799018
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0014305785298347473,
+    "compile_seconds": 8.410029113292694e-05,
+    "device_ms": 4.234624,
+    "compute_wall_seconds": 0.004765661433339119,
+    "read_seconds": 0.002181602641940117,
+    "encode_disk_seconds": 0.3283536285161972,
+    "offline_seconds": 0.3367314711213112,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.01023961417376995,
+      "psnr": 19.897164071648263,
+      "global_ssim": 0.9433595355316238
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0017817355692386627,
+    "compile_seconds": 8.700042963027954e-05,
+    "device_ms": 15.481216,
+    "compute_wall_seconds": 0.015732938423752785,
+    "read_seconds": 0.001950995996594429,
+    "encode_disk_seconds": 0.3134331125766039,
+    "offline_seconds": 0.33289878256618977,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.01023961417376995,
+      "psnr": 19.897164071648263,
+      "global_ssim": 0.9433595355316238
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0024261977523565292,
+    "compile_seconds": 9.626150131225586e-05,
+    "device_ms": 69.097632,
+    "compute_wall_seconds": 0.07100910320878029,
+    "read_seconds": 0.00209784135222435,
+    "encode_disk_seconds": 0.3140887562185526,
+    "offline_seconds": 0.38962189853191376,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.028865305706858635,
+      "psnr": 15.396238386123022,
+      "global_ssim": 0.840441641290751
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.030095748603343964,
+      "psnr": 15.214948495394596,
+      "global_ssim": 0.833545117416106
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0032028332352638245,
+    "compile_seconds": 0.00010291486978530884,
+    "device_ms": 70.419264,
+    "compute_wall_seconds": 0.07231640815734863,
+    "read_seconds": 0.002070453017950058,
+    "encode_disk_seconds": 0.31819737516343594,
+    "offline_seconds": 0.39578706957399845,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.027572935447096825,
+      "psnr": 15.59516995932212,
+      "global_ssim": 0.8475587140845691
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.030072981491684914,
+      "psnr": 15.218235129969957,
+      "global_ssim": 0.833641619579412
+    }
+  },
+  {
+    "scene": "zoom",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.003087969496846199,
+    "compile_seconds": 8.910521864891052e-05,
+    "device_ms": 78.62416,
+    "compute_wall_seconds": 0.0805372204631567,
+    "read_seconds": 0.0019358005374670029,
+    "encode_disk_seconds": 0.33460461534559727,
+    "offline_seconds": 0.42016560584306717,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.02757296897470951,
+      "psnr": 15.59516467847404,
+      "global_ssim": 0.8475584651474994
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.030072888359427452,
+      "psnr": 15.218248579546994,
+      "global_ssim": 0.833642078381116
+    }
+  },
+  {
+    "scene": "birdwing",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.0016151852905750275,
+    "compile_seconds": 0.0001240130513906479,
+    "device_ms": 57.957152,
+    "compute_wall_seconds": 0.06371721252799034,
+    "read_seconds": 0.10200378112494946,
+    "encode_disk_seconds": 3.552624560892582,
+    "offline_seconds": 3.7199607398360968,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "birdwing",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.002801341935992241,
+    "compile_seconds": 0.00015506334602832794,
+    "device_ms": 112.461184,
+    "compute_wall_seconds": 0.11311413161456585,
+    "read_seconds": 0.03162069246172905,
+    "encode_disk_seconds": 3.175487579777837,
+    "offline_seconds": 3.323023745790124,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "birdwing",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.0022618286311626434,
+    "compile_seconds": 0.00013020820915699005,
+    "device_ms": 491.795232,
+    "compute_wall_seconds": 0.49369144067168236,
+    "read_seconds": 0.013218728825449944,
+    "encode_disk_seconds": 3.1255775801837444,
+    "offline_seconds": 3.6347495783120394,
+    "finite": false,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "birdwing",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.0030729807913303375,
+    "compile_seconds": 0.00012425892055034637,
+    "device_ms": 501.05616,
+    "compute_wall_seconds": 0.5018396303057671,
+    "read_seconds": 0.015135081484913826,
+    "encode_disk_seconds": 3.1674490869045258,
+    "offline_seconds": 3.687496779486537,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "birdwing",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.003181600943207741,
+    "compile_seconds": 0.00012733414769172668,
+    "device_ms": 601.95728,
+    "compute_wall_seconds": 0.6037962827831507,
+    "read_seconds": 0.01773977093398571,
+    "encode_disk_seconds": 3.1636301800608635,
+    "offline_seconds": 3.7883478347212076,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "single",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.002510443329811096,
+    "compile_seconds": 0.00015219859778881073,
+    "device_ms": 7.927296,
+    "compute_wall_seconds": 0.008644238114356995,
+    "read_seconds": 0.01922665722668171,
+    "encode_disk_seconds": 2.821666518226266,
+    "offline_seconds": 2.8520478568971157,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "single",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.0018069203943014145,
+    "compile_seconds": 0.00012263469398021698,
+    "device_ms": 11.05184,
+    "compute_wall_seconds": 0.011831892654299736,
+    "read_seconds": 0.01354759931564331,
+    "encode_disk_seconds": 3.1097350735217333,
+    "offline_seconds": 3.1369214858859777,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "single",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.0022716689854860306,
+    "compile_seconds": 0.00014662928879261017,
+    "device_ms": 54.631584,
+    "compute_wall_seconds": 0.05507174693048,
+    "read_seconds": 0.016085121780633926,
+    "encode_disk_seconds": 2.731642631813884,
+    "offline_seconds": 2.8050711695104837,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "single",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.004833921790122986,
+    "compile_seconds": 0.00016880035400390625,
+    "device_ms": 56.399904,
+    "compute_wall_seconds": 0.05790221504867077,
+    "read_seconds": 0.016635578125715256,
+    "encode_disk_seconds": 3.5891235563904047,
+    "offline_seconds": 3.6684952713549137,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "single",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.005505433306097984,
+    "compile_seconds": 0.00015444494783878326,
+    "device_ms": 65.96144,
+    "compute_wall_seconds": 0.0672414768487215,
+    "read_seconds": 0.024712802842259407,
+    "encode_disk_seconds": 3.6045469995588064,
+    "offline_seconds": 3.7020067125558853,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "zoom",
+    "method": "official_mask",
+    "kernel": null,
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.002562219277024269,
+    "compile_seconds": 0.00017706863582134247,
+    "device_ms": 59.049856,
+    "compute_wall_seconds": 0.0605554673820734,
+    "read_seconds": 0.018452277407050133,
+    "encode_disk_seconds": 3.333462182432413,
+    "offline_seconds": 3.415032146498561,
+    "finite": false,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "zoom",
+    "method": "original_unmasked",
+    "kernel": null,
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.0026288367807865143,
+    "compile_seconds": 0.0001472271978855133,
+    "device_ms": 100.910144,
+    "compute_wall_seconds": 0.10139313340187073,
+    "read_seconds": 0.016195720061659813,
+    "encode_disk_seconds": 3.3344884160906076,
+    "offline_seconds": 3.4547061063349247,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "zoom",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.004187699407339096,
+    "compile_seconds": 0.00020016171038150787,
+    "device_ms": 373.152992,
+    "compute_wall_seconds": 0.3733924236148596,
+    "read_seconds": 0.015008274465799332,
+    "encode_disk_seconds": 3.3276487961411476,
+    "offline_seconds": 3.7202371936291456,
+    "finite": false,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "zoom",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.006102409213781357,
+    "compile_seconds": 0.00017139874398708344,
+    "device_ms": 396.947424,
+    "compute_wall_seconds": 0.39775413274765015,
+    "read_seconds": 0.016725797206163406,
+    "encode_disk_seconds": 3.304058399051428,
+    "offline_seconds": 3.7246407382190228,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "zoom",
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "width": 1920,
+    "height": 1080,
+    "spp": 16,
+    "prepare_seconds": 0.004949484020471573,
+    "compile_seconds": 0.00011024065315723419,
+    "device_ms": 531.092704,
+    "compute_wall_seconds": 0.5325114373117685,
+    "read_seconds": 0.013692127540707588,
+    "encode_disk_seconds": 3.3060568682849407,
+    "offline_seconds": 3.8572099171578884,
+    "finite": false,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+  },
+  {
+    "scene": "single_crop",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 64,
+    "prepare_seconds": 0.0037061087787151337,
+    "compile_seconds": 0.00016393139958381653,
+    "device_ms": 9.533024,
+    "compute_wall_seconds": 0.01379426009953022,
+    "read_seconds": 0.007283136248588562,
+    "encode_disk_seconds": 0.014363415539264679,
+    "offline_seconds": 0.039146920666098595,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "single_crop",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 256,
+    "prepare_seconds": 0.0033413786441087723,
+    "compile_seconds": 0.0001050606369972229,
+    "device_ms": 23.579296,
+    "compute_wall_seconds": 0.027873946353793144,
+    "read_seconds": 0.00014239177107810974,
+    "encode_disk_seconds": 0.01356041431427002,
+    "offline_seconds": 0.044918131083250046,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "sampling_difference_previous": {
+      "mse": 0.00024030357599258423,
+      "psnr": 36.19239766348446,
+      "global_ssim": 0.9989165347933264
+    },
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "single_crop",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 1024,
+    "prepare_seconds": 0.003419233486056328,
+    "compile_seconds": 0.0001092366874217987,
+    "device_ms": 77.860864,
+    "compute_wall_seconds": 0.0817184280604124,
+    "read_seconds": 0.00013153627514839172,
+    "encode_disk_seconds": 0.015178536996245384,
+    "offline_seconds": 0.10044773481786251,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "sampling_difference_previous": {
+      "mse": 4.8166606575250626e-05,
+      "psnr": 43.17253949441352,
+      "global_ssim": 0.9997822569186929
+    },
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "single_crop",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 64,
+    "prepare_seconds": 0.005685066804289818,
+    "compile_seconds": 0.00017147697508335114,
+    "device_ms": 7.70128,
+    "compute_wall_seconds": 0.01120547391474247,
+    "read_seconds": 0.000100674107670784,
+    "encode_disk_seconds": 0.012619869783520699,
+    "offline_seconds": 0.02961108461022377,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "single_crop",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 256,
+    "prepare_seconds": 0.004719169810414314,
+    "compile_seconds": 0.00011043809354305267,
+    "device_ms": 23.261312,
+    "compute_wall_seconds": 0.025598306208848953,
+    "read_seconds": 0.00016379356384277344,
+    "encode_disk_seconds": 0.014923274517059326,
+    "offline_seconds": 0.04540454410016537,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "sampling_difference_previous": {
+      "mse": 0.0002476423978805542,
+      "psnr": 36.0617499943683,
+      "global_ssim": 0.9988833066339772
+    },
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "single_crop",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 1024,
+    "prepare_seconds": 0.004788445308804512,
+    "compile_seconds": 0.00011313706636428833,
+    "device_ms": 79.366624,
+    "compute_wall_seconds": 0.08072113804519176,
+    "read_seconds": 0.00013562478125095367,
+    "encode_disk_seconds": 0.013554159551858902,
+    "offline_seconds": 0.09919936768710613,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "sampling_difference_previous": {
+      "mse": 4.913564771413803e-05,
+      "psnr": 43.08603314633389,
+      "global_ssim": 0.9997780957197527
+    },
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "birdwing_crop",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 64,
+    "prepare_seconds": 0.00337769091129303,
+    "compile_seconds": 0.00014556944370269775,
+    "device_ms": 57.260032,
+    "compute_wall_seconds": 0.05761098861694336,
+    "read_seconds": 0.00014931149780750275,
+    "encode_disk_seconds": 0.014500180259346962,
+    "offline_seconds": 0.07563817128539085,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "birdwing_crop",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 256,
+    "prepare_seconds": 0.004345685243606567,
+    "compile_seconds": 0.00013001449406147003,
+    "device_ms": 220.811168,
+    "compute_wall_seconds": 0.2226763777434826,
+    "read_seconds": 0.00013273395597934723,
+    "encode_disk_seconds": 0.014422938227653503,
+    "offline_seconds": 0.241577735170722,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "sampling_difference_previous": {
+      "mse": 4.650274058803916e-05,
+      "psnr": 43.325214516866126,
+      "global_ssim": 0.9996743582565013
+    },
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "birdwing_crop",
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 1024,
+    "prepare_seconds": 0.0034397728741168976,
+    "compile_seconds": 0.00012369081377983093,
+    "device_ms": 879.42752,
+    "compute_wall_seconds": 0.8809512127190828,
+    "read_seconds": 0.00015896931290626526,
+    "encode_disk_seconds": 0.01653462089598179,
+    "offline_seconds": 0.9010845758020878,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "sampling_difference_previous": {
+      "mse": 7.183645266195526e-06,
+      "psnr": 51.43655121599318,
+      "global_ssim": 0.999949647954932
+    },
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "birdwing_crop",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 64,
+    "prepare_seconds": 0.004838462918996811,
+    "compile_seconds": 0.00016284361481666565,
+    "device_ms": 60.86128,
+    "compute_wall_seconds": 0.06459055468440056,
+    "read_seconds": 0.0001285560429096222,
+    "encode_disk_seconds": 0.015734028071165085,
+    "offline_seconds": 0.08529160171747208,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "birdwing_crop",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 256,
+    "prepare_seconds": 0.004772678017616272,
+    "compile_seconds": 0.00012127123773097992,
+    "device_ms": 229.828512,
+    "compute_wall_seconds": 0.23092461936175823,
+    "read_seconds": 0.0001436341553926468,
+    "encode_disk_seconds": 0.014681844040751457,
+    "offline_seconds": 0.2505227755755186,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "sampling_difference_previous": {
+      "mse": 4.989116860087961e-05,
+      "psnr": 43.01976323461706,
+      "global_ssim": 0.9996468600061907
+    },
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  },
+  {
+    "scene": "birdwing_crop",
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "width": 64,
+    "height": 64,
+    "spp": 1024,
+    "prepare_seconds": 0.00461108423769474,
+    "compile_seconds": 0.00010712258517742157,
+    "device_ms": 905.6576,
+    "compute_wall_seconds": 0.9071977604180574,
+    "read_seconds": 0.0001308489590883255,
+    "encode_disk_seconds": 0.014255955815315247,
+    "offline_seconds": 0.9261956494301558,
+    "finite": true,
+    "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced",
+    "sampling_difference_previous": {
+      "mse": 6.701799520669738e-06,
+      "psnr": 51.73808567901692,
+      "global_ssim": 0.9999525141282685
+    },
+    "reference_kind": "sampling convergence only; not independent solver truth"
+  }
+]

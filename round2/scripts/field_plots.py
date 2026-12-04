@@ -21,7 +21,8 @@ def main():
         (axes[1],q[:n],np.log10(np.maximum(abs(geo['det'][1]-1),1e-9)),'Discrete area error, log10'),
         (axes[2],q[:n],np.log10(np.maximum(geo['singular_values'][:,0],1e-9)),'Discrete maximum stretch, log10')]:
         sc=ax.scatter(points[:,0],points[:,1],c=values,s=8,cmap='viridis');fig.colorbar(sc,ax=ax);ax.set(xlabel='Initial body x / eps',ylabel='Initial body y / eps',title=title,xlim=(-12,32),ylim=(-12,12))
-    axes[1].scatter(q[:n][~geo['trusted'],0],q[:n][~geo['trusted'],1],marker='x',c='red',s=12,label='Excluded by independent qualification');axes[1].legend(fontsize=6)
+    axes[1].scatter(q[:n][~geo['trusted'],0],q[:n][~geo['trusted'],1],marker='x',c='red',s=12,label='Excluded from trusted subset');axes[1].legend(fontsize=6)
+    fig.suptitle(f'{selected["family"]}, fixed diagnostic selection, validation')
     save('error_area_stretch.png')
     fig,axes=plt.subplots(1,3,figsize=(15,4))
     refined=json.loads((ROOT/'experiments/conservation_refined.json').read_text())

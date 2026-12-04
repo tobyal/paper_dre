@@ -1,0 +1,17 @@
+{
+  "scene": "single",
+  "method": "body01",
+  "kernel": null,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.0039466433227062225,
+  "compile_seconds": 0.0014642905443906784,
+  "device_ms": 0.153376,
+  "compute_wall_seconds": 0.006703734397888184,
+  "read_seconds": 0.0049193259328603745,
+  "encode_disk_seconds": 0.4711099024862051,
+  "offline_seconds": 0.4866796061396599,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

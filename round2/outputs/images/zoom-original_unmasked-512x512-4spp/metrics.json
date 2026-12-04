@@ -1,0 +1,17 @@
+{
+  "scene": "zoom",
+  "method": "original_unmasked",
+  "kernel": null,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.0018339361995458603,
+  "compile_seconds": 0.0001265890896320343,
+  "device_ms": 3.713792,
+  "compute_wall_seconds": 0.004313671961426735,
+  "read_seconds": 0.001717984676361084,
+  "encode_disk_seconds": 0.3135623410344124,
+  "offline_seconds": 0.32142793387174606,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

@@ -1,0 +1,2232 @@
+{
+  "protocol": "Wang et al. 2004 SSIM formula; 11x11 Gaussian sigma=1.5, population covariance, L=1, K1=.01, K2=.03; mean over RGB channels and valid interior. Linear RGB, no additional downsampling.",
+  "source": "https://ece.uwaterloo.ca/~z70wang/publications/ssim.html",
+  "rows": [
+    {
+      "scene": "nonpareil",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "cross",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9327776749824324
+    },
+    {
+      "scene": "cross",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "birdwing",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9529224385880956
+    },
+    {
+      "scene": "birdwing",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "zoom",
+      "method": "best",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8463449545226296
+    },
+    {
+      "scene": "zoom",
+      "method": "best",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8487052808292812
+    },
+    {
+      "scene": "single",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9376982326998748
+    },
+    {
+      "scene": "single",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random20",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5373862417591494
+    },
+    {
+      "scene": "random20",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.49617355916174455
+    },
+    {
+      "scene": "cross",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "cross",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9327776749824324
+    },
+    {
+      "scene": "single",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9508670758225389
+    },
+    {
+      "scene": "single",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random100",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.2897861172882153
+    },
+    {
+      "scene": "random100",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.26396993146254644
+    },
+    {
+      "scene": "single",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9235820053388366
+    },
+    {
+      "scene": "birdwing",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "birdwing",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9307553587618003
+    },
+    {
+      "scene": "birdwing",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7529078049727314
+    },
+    {
+      "scene": "birdwing",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7426922305793406
+    },
+    {
+      "scene": "zoom",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7726465334738384
+    },
+    {
+      "scene": "zoom",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7801447971041622
+    },
+    {
+      "scene": "single",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8421228351276664
+    },
+    {
+      "scene": "single",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8035609091421457
+    },
+    {
+      "scene": "zoom",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "zoom",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8671276645785775
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "birdwing",
+      "method": "best_robust",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.6333374786442046
+    },
+    {
+      "scene": "birdwing",
+      "method": "best_robust",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.6330856227938054
+    },
+    {
+      "scene": "random20",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5805299838072135
+    },
+    {
+      "scene": "random20",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.546292356324619
+    },
+    {
+      "scene": "single",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8293998341266486
+    },
+    {
+      "scene": "single",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8131001709961106
+    },
+    {
+      "scene": "cross",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8411040150877536
+    },
+    {
+      "scene": "cross",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.852947791282018
+    },
+    {
+      "scene": "birdwing",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "birdwing",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9529224385880956
+    },
+    {
+      "scene": "random100",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.29282500541761275
+    },
+    {
+      "scene": "random100",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.2616626829809252
+    },
+    {
+      "scene": "cross",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "cross",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9577313962646489
+    },
+    {
+      "scene": "single",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8494034787706035
+    },
+    {
+      "scene": "single",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8236029631393359
+    },
+    {
+      "scene": "random100",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.29654609030733214
+    },
+    {
+      "scene": "random100",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.26754752226055195
+    },
+    {
+      "scene": "random100",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.29569686370869785
+    },
+    {
+      "scene": "random100",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.26553668088796467
+    },
+    {
+      "scene": "birdwing",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.685310770146213
+    },
+    {
+      "scene": "birdwing",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.676965987952364
+    },
+    {
+      "scene": "random100",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random100",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.5600524668240788
+    },
+    {
+      "scene": "zoom",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8743802395588037
+    },
+    {
+      "scene": "zoom",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "cross",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8231308646439589
+    },
+    {
+      "scene": "cross",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.827458166693783
+    },
+    {
+      "scene": "random20",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5460285648588602
+    },
+    {
+      "scene": "random20",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.5056429094054156
+    },
+    {
+      "scene": "nonpareil",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random100",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.2828369929056904
+    },
+    {
+      "scene": "random100",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.2545163112846121
+    },
+    {
+      "scene": "random20",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random20",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.761614428078012
+    },
+    {
+      "scene": "single",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9235820053388366
+    },
+    {
+      "scene": "single",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random20",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5805205388796305
+    },
+    {
+      "scene": "random20",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.5462826286781142
+    },
+    {
+      "scene": "single",
+      "method": "quintic",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8802406823104689
+    },
+    {
+      "scene": "single",
+      "method": "quintic",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8257326641521495
+    },
+    {
+      "scene": "nonpareil",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random100",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random100",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.4736772252497604
+    },
+    {
+      "scene": "random100",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5600524668240788
+    },
+    {
+      "scene": "random100",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "zoom",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7765231611324063
+    },
+    {
+      "scene": "zoom",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7836784820321389
+    },
+    {
+      "scene": "single",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9376982326998748
+    },
+    {
+      "scene": "cross",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8295826691093634
+    },
+    {
+      "scene": "cross",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8344520621101664
+    },
+    {
+      "scene": "birdwing",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.6494411343212568
+    },
+    {
+      "scene": "birdwing",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.6403346022363908
+    },
+    {
+      "scene": "zoom",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7731779802361992
+    },
+    {
+      "scene": "zoom",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7818924948180821
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "cross",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8231308646439589
+    },
+    {
+      "scene": "cross",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.827458166693783
+    },
+    {
+      "scene": "zoom",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7225269291995151
+    },
+    {
+      "scene": "zoom",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7385243822399365
+    },
+    {
+      "scene": "random20",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5373845297620674
+    },
+    {
+      "scene": "random20",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.49617347014351637
+    },
+    {
+      "scene": "single",
+      "method": "body01",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9999082953815667
+    },
+    {
+      "scene": "single",
+      "method": "body01",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9140902612263925
+    },
+    {
+      "scene": "nonpareil",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random100",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random100",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.5126771542712969
+    },
+    {
+      "scene": "zoom",
+      "method": "best_robust",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8463426170533372
+    },
+    {
+      "scene": "zoom",
+      "method": "best_robust",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8487029031356947
+    },
+    {
+      "scene": "single",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8518201520798709
+    },
+    {
+      "scene": "single",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8173061072842966
+    },
+    {
+      "scene": "birdwing",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7529064016181823
+    },
+    {
+      "scene": "birdwing",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7426914179109848
+    },
+    {
+      "scene": "zoom",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "zoom",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8743802395588037
+    },
+    {
+      "scene": "zoom",
+      "method": "quintic",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8439774484518845
+    },
+    {
+      "scene": "zoom",
+      "method": "quintic",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8485771201848628
+    },
+    {
+      "scene": "birdwing",
+      "method": "official_mask",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "birdwing",
+      "method": "official_mask",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9206157307755312
+    },
+    {
+      "scene": "nonpareil",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random100",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.28265189766869914
+    },
+    {
+      "scene": "random100",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.2571338335345275
+    },
+    {
+      "scene": "zoom",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7765183137042262
+    },
+    {
+      "scene": "zoom",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.783670191210692
+    },
+    {
+      "scene": "birdwing",
+      "method": "original_unmasked",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9206157307755312
+    },
+    {
+      "scene": "birdwing",
+      "method": "original_unmasked",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "birdwing",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "birdwing",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.911905081121878
+    },
+    {
+      "scene": "nonpareil",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8421260539709973
+    },
+    {
+      "scene": "single",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8035641278652839
+    },
+    {
+      "scene": "random100",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5126771542712969
+    },
+    {
+      "scene": "random100",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random20",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random20",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8242633778434082
+    },
+    {
+      "scene": "single",
+      "method": "best",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8728518829994988
+    },
+    {
+      "scene": "single",
+      "method": "best",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8317018949629053
+    },
+    {
+      "scene": "single",
+      "method": "original_unmasked",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9140179602576256
+    },
+    {
+      "scene": "single",
+      "method": "original_unmasked",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "body01",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9998102654935251
+    },
+    {
+      "scene": "single",
+      "method": "body01",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9237742491440819
+    },
+    {
+      "scene": "birdwing",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7576906647240909
+    },
+    {
+      "scene": "birdwing",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7445639477861249
+    },
+    {
+      "scene": "birdwing",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.6494535088159341
+    },
+    {
+      "scene": "birdwing",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.6403409434406975
+    },
+    {
+      "scene": "birdwing",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.697544228749172
+    },
+    {
+      "scene": "birdwing",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.6803640838531646
+    },
+    {
+      "scene": "cross",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8411040150877536
+    },
+    {
+      "scene": "cross",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.852947791282018
+    },
+    {
+      "scene": "nonpareil",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "best_robust",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8728530185371564
+    },
+    {
+      "scene": "single",
+      "method": "best_robust",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8317032104526153
+    },
+    {
+      "scene": "single",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8448486268620604
+    },
+    {
+      "scene": "single",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7963543528102173
+    },
+    {
+      "scene": "random20",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5441586430913437
+    },
+    {
+      "scene": "random20",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.49699938652405823
+    },
+    {
+      "scene": "cross",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9392256907283201
+    },
+    {
+      "scene": "cross",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "cross",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.828620119094154
+    },
+    {
+      "scene": "cross",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8261500924998894
+    },
+    {
+      "scene": "random100",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.2965793837493014
+    },
+    {
+      "scene": "random100",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.2675521635024946
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "official_mask",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "official_mask",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9140179602576256
+    },
+    {
+      "scene": "zoom",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "zoom",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8712582766386537
+    },
+    {
+      "scene": "birdwing",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.6611490509947431
+    },
+    {
+      "scene": "birdwing",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.64421832259734
+    },
+    {
+      "scene": "cross",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "cross",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9392256907283201
+    },
+    {
+      "scene": "random20",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random20",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7464592169027291
+    },
+    {
+      "scene": "single",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8308051697539148
+    },
+    {
+      "scene": "single",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8181051672076161
+    },
+    {
+      "scene": "random20",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8242633778434082
+    },
+    {
+      "scene": "random20",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random100",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.4736772252497604
+    },
+    {
+      "scene": "random100",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "zoom",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.721600315863015
+    },
+    {
+      "scene": "zoom",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7310576072902969
+    },
+    {
+      "scene": "birdwing",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.911905081121878
+    },
+    {
+      "scene": "birdwing",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random20",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.761614428078012
+    },
+    {
+      "scene": "random20",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "zoom",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7225155139567164
+    },
+    {
+      "scene": "zoom",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7385172346181245
+    },
+    {
+      "scene": "nonpareil",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "zoom",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7698173058411178
+    },
+    {
+      "scene": "zoom",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7785542117231657
+    },
+    {
+      "scene": "zoom",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7726478260100187
+    },
+    {
+      "scene": "zoom",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.7801452230273686
+    },
+    {
+      "scene": "zoom",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8712582766386537
+    },
+    {
+      "scene": "zoom",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "birdwing",
+      "method": "quintic",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.6444820586317436
+    },
+    {
+      "scene": "birdwing",
+      "method": "quintic",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.6388987259370491
+    },
+    {
+      "scene": "nonpareil",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "official_mask",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random20",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5460218469436948
+    },
+    {
+      "scene": "random20",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.5056379619784166
+    },
+    {
+      "scene": "zoom",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8671276645785775
+    },
+    {
+      "scene": "zoom",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8308051697539148
+    },
+    {
+      "scene": "single",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8181051672076161
+    },
+    {
+      "scene": "random20",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5779302797548763
+    },
+    {
+      "scene": "random20",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.5378474316990717
+    },
+    {
+      "scene": "random20",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.5357013640256019
+    },
+    {
+      "scene": "random20",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.4883089232329405
+    },
+    {
+      "scene": "zoom",
+      "method": "original_unmasked",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.894784469870762
+    },
+    {
+      "scene": "zoom",
+      "method": "original_unmasked",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "random20",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.7464592169027291
+    },
+    {
+      "scene": "random20",
+      "method": "original_unmasked",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "birdwing",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.6853028779479174
+    },
+    {
+      "scene": "birdwing",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.6769603180279133
+    },
+    {
+      "scene": "cross",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8454257413707147
+    },
+    {
+      "scene": "cross",
+      "method": "quintic",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8483699742302767
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8494034787706035
+    },
+    {
+      "scene": "single",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8236029631393359
+    },
+    {
+      "scene": "random100",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.282676579880448
+    },
+    {
+      "scene": "random100",
+      "method": "best",
+      "width": 512,
+      "height": 512,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.25708162145985014
+    },
+    {
+      "scene": "single",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "single",
+      "method": "official_mask",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.9508670758225389
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "nonpareil",
+      "method": "best",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "cross",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8295826691093634
+    },
+    {
+      "scene": "cross",
+      "method": "best_robust",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.8344520621101664
+    },
+    {
+      "scene": "random100",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.2898944943175441
+    },
+    {
+      "scene": "random100",
+      "method": "best_robust",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.2639269348044383
+    },
+    {
+      "scene": "birdwing",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9307553587618003
+    },
+    {
+      "scene": "birdwing",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "cross",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.8351598909767284
+    },
+    {
+      "scene": "cross",
+      "method": "quintic",
+      "width": 512,
+      "height": 512,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.833115834876792
+    },
+    {
+      "scene": "zoom",
+      "method": "official_mask",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 1.0
+    },
+    {
+      "scene": "zoom",
+      "method": "official_mask",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.894784469870762
+    },
+    {
+      "scene": "birdwing",
+      "method": "best",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.6333346762120649
+    },
+    {
+      "scene": "birdwing",
+      "method": "best",
+      "width": 1920,
+      "height": 1080,
+      "spp": 16,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 0.6330803252151861
+    },
+    {
+      "scene": "cross",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus official_mask",
+      "windowed_ssim": 0.9577313962646489
+    },
+    {
+      "scene": "cross",
+      "method": "original_unmasked",
+      "width": 256,
+      "height": 256,
+      "spp": 4,
+      "comparison": "behavior versus original_unmasked",
+      "windowed_ssim": 1.0
+    },
+    {
+      "artifact": "outputs/images/independent-best-16-256/raw.npz",
+      "comparison": "solver versus independent DOP853",
+      "windowed_ssim": 1.0
+    },
+    {
+      "artifact": "outputs/images/independent-best-16-64/raw.npz",
+      "comparison": "solver versus independent DOP853",
+      "windowed_ssim": 1.0
+    },
+    {
+      "artifact": "outputs/images/independent-best-16-1024/raw.npz",
+      "comparison": "solver versus independent DOP853",
+      "windowed_ssim": 1.0
+    },
+    {
+      "artifact": "outputs/images/independent-quintic-16-1024/raw.npz",
+      "comparison": "solver versus independent DOP853",
+      "windowed_ssim": 1.0
+    },
+    {
+      "artifact": "outputs/images/independent-quintic-16-256/raw.npz",
+      "comparison": "solver versus independent DOP853",
+      "windowed_ssim": 1.0
+    },
+    {
+      "artifact": "outputs/images/independent-quintic-16-64/raw.npz",
+      "comparison": "solver versus independent DOP853",
+      "windowed_ssim": 0.9999999928856927
+    }
+  ]
+}

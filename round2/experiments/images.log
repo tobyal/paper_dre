@@ -1,0 +1,120 @@
+single 256 4 official_mask 0.063648
+single 256 4 original_unmasked 0.106464
+single 256 4 quintic 4.605984
+single 256 4 best 4.401856
+single 256 4 best_robust 4.586272
+single 512 4 official_mask 0.10768
+single 512 4 original_unmasked 0.37456
+single 512 4 quintic 4.246752
+single 512 4 best 2.524736
+single 512 4 best_robust 4.364768
+single 512 16 official_mask 0.392064
+single 512 16 original_unmasked 0.576672
+single 512 16 quintic 13.876928
+single 512 16 best 14.872832
+single 512 16 best_robust 12.205664
+cross 256 4 official_mask 0.110496
+cross 256 4 original_unmasked 0.16208
+cross 256 4 quintic 5.15664
+cross 256 4 best 5.434272
+cross 256 4 best_robust 5.532256
+cross 512 4 official_mask 0.219936
+cross 512 4 original_unmasked 0.36624
+cross 512 4 quintic 9.078304
+cross 512 4 best 9.252704
+cross 512 4 best_robust 10.132352
+cross 512 16 official_mask 0.872544
+cross 512 16 original_unmasked 1.511904
+cross 512 16 quintic 28.08352
+cross 512 16 best 29.087808
+cross 512 16 best_robust 30.81792
+nonpareil 256 4 official_mask 0.030592
+nonpareil 256 4 original_unmasked 0.105888
+nonpareil 256 4 quintic 0.109632
+nonpareil 256 4 best 0.113792
+nonpareil 256 4 best_robust 0.109984
+nonpareil 512 4 official_mask 0.075488
+nonpareil 512 4 original_unmasked 0.47392
+nonpareil 512 4 quintic 0.398208
+nonpareil 512 4 best 0.357088
+nonpareil 512 4 best_robust 0.340192
+nonpareil 512 16 official_mask 0.41424
+nonpareil 512 16 original_unmasked 0.434176
+nonpareil 512 16 quintic 0.37168
+nonpareil 512 16 best 0.434848
+nonpareil 512 16 best_robust 0.442816
+birdwing 256 4 official_mask 0.392192
+birdwing 256 4 original_unmasked 0.806432
+birdwing 256 4 quintic 12.058208
+birdwing 256 4 best 9.826176
+birdwing 256 4 best_robust 12.777568
+birdwing 512 4 official_mask 3.385184
+birdwing 512 4 original_unmasked 2.610656
+birdwing 512 4 quintic 40.677088
+birdwing 512 4 best 42.394336
+birdwing 512 4 best_robust 43.566912
+birdwing 512 16 official_mask 7.254976
+birdwing 512 16 original_unmasked 17.132736
+birdwing 512 16 quintic 130.891616
+birdwing 512 16 best 133.729664
+birdwing 512 16 best_robust 134.923328
+random20 256 4 official_mask 0.553504
+random20 256 4 original_unmasked 0.88064
+random20 256 4 quintic 51.806944
+random20 256 4 best 61.234688
+random20 256 4 best_robust 66.223328
+random20 512 4 official_mask 3.64848
+random20 512 4 original_unmasked 5.054944
+random20 512 4 quintic 134.890464
+random20 512 4 best 129.174016
+random20 512 4 best_robust 156.26832
+random20 512 16 official_mask 11.429472
+random20 512 16 original_unmasked 18.11216
+random20 512 16 quintic 460.480288
+random20 512 16 best 500.958976
+random20 512 16 best_robust 598.255968
+random100 256 4 official_mask 4.382752
+random100 256 4 original_unmasked 8.825024
+random100 256 4 quintic 149.4048
+random100 256 4 best 150.157216
+random100 256 4 best_robust 150.639104
+random100 512 4 official_mask 12.68512
+random100 512 4 original_unmasked 26.853408
+random100 512 4 quintic 396.64432
+random100 512 4 best 404.080032
+random100 512 4 best_robust 424.32512
+random100 512 16 official_mask 36.174592
+random100 512 16 original_unmasked 86.978848
+random100 512 16 quintic 1548.294816
+random100 512 16 best 1574.547552
+random100 512 16 best_robust 1648.717824
+zoom 256 4 official_mask 0.307104
+zoom 256 4 original_unmasked 0.60352
+zoom 256 4 quintic 6.803328
+zoom 256 4 best 6.739712
+zoom 256 4 best_robust 7.663584
+zoom 512 4 official_mask 0.85568
+zoom 512 4 original_unmasked 3.713792
+zoom 512 4 quintic 24.381408
+zoom 512 4 best 24.910048
+zoom 512 4 best_robust 26.858816
+zoom 512 16 official_mask 4.234624
+zoom 512 16 original_unmasked 15.481216
+zoom 512 16 quintic 69.097632
+zoom 512 16 best 70.419264
+zoom 512 16 best_robust 78.62416
+final birdwing official_mask 57.957152
+final birdwing original_unmasked 112.461184
+final birdwing quintic 491.795232
+final birdwing best 501.05616
+final birdwing best_robust 601.95728
+final single official_mask 7.927296
+final single original_unmasked 11.05184
+final single quintic 54.631584
+final single best 56.399904
+final single best_robust 65.96144
+final zoom official_mask 59.049856
+final zoom original_unmasked 100.910144
+final zoom quintic 373.152992
+final zoom best 396.947424
+final zoom best_robust 531.092704

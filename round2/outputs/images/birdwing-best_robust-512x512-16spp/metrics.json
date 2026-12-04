@@ -1,0 +1,28 @@
+{
+  "scene": "birdwing",
+  "method": "best_robust",
+  "kernel": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ],
+    "coordinates": "float64",
+    "compensated": true
+  },
+  "width": 512,
+  "height": 512,
+  "spp": 16,
+  "prepare_seconds": 0.0050563085824251175,
+  "compile_seconds": 0.00017109140753746033,
+  "device_ms": 134.923328,
+  "compute_wall_seconds": 0.13606546074151993,
+  "read_seconds": 0.005122827365994453,
+  "encode_disk_seconds": 0.6166915744543076,
+  "offline_seconds": 0.762936171144247,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

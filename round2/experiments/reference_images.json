@@ -1,0 +1,199 @@
+[
+  {
+    "model": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "scene": "single_crop",
+    "res": 16,
+    "spp": 64,
+    "reference": {
+      "key": "9e3d3a49f0317539d053c7cebfb29331892ae2fb799fa7e0e62ee1dc0e0696e8",
+      "seconds": 154.65330248884857,
+      "invalid": 0,
+      "nfev": 16250000,
+      "n": 16384,
+      "tight": false,
+      "g": 0.0
+    },
+    "solver_image_comparison": {
+      "mse": 1.9073486328125e-06,
+      "psnr": 57.19569917615643,
+      "global_ssim": 0.9999857637455297
+    },
+    "reference_kind": "independent scalar DOP853 for EVERY sample; float32 candidate is CPU compiled counterpart, GPU equivalence tested separately",
+    "position_error_p99": 7.752909430005904e-06
+  },
+  {
+    "model": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "scene": "single_crop",
+    "res": 16,
+    "spp": 256,
+    "reference": {
+      "key": "54a96a4c4c5a25c813308ed592fe1946c5fb48a76358c74132377bd2cbb2c451",
+      "seconds": 559.996492549777,
+      "invalid": 0,
+      "nfev": 65011616,
+      "n": 65536,
+      "tight": false,
+      "g": 0.0
+    },
+    "solver_image_comparison": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "reference_kind": "independent scalar DOP853 for EVERY sample; float32 candidate is CPU compiled counterpart, GPU equivalence tested separately",
+    "position_error_p99": 7.84792493105004e-06,
+    "sampling_convergence": {
+      "mse": 0.0006792545318603516,
+      "psnr": 31.679674553681096,
+      "global_ssim": 0.9949788807529925
+    }
+  },
+  {
+    "model": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "scene": "single_crop",
+    "res": 16,
+    "spp": 1024,
+    "reference": {
+      "key": "ba534efa2253a987f5387bbfaa7bd309b454f0f6bb948690095f1c41e73855b2",
+      "seconds": 374.24112604372203,
+      "invalid": 0,
+      "nfev": 260098136,
+      "n": 262144,
+      "tight": false,
+      "g": 0.0
+    },
+    "solver_image_comparison": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "reference_kind": "independent scalar DOP853 for EVERY sample; float32 candidate is CPU compiled counterpart, GPU equivalence tested separately",
+    "position_error_p99": 7.859062195016556e-06,
+    "sampling_convergence": {
+      "mse": 0.00011312216520309448,
+      "psnr": 39.46452290899042,
+      "global_ssim": 0.9991576179955316
+    }
+  },
+  {
+    "model": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "scene": "single_crop",
+    "res": 16,
+    "spp": 64,
+    "reference": {
+      "key": "4f48d37f0e8ec24532155369804046cced0ccdc77d29c5086867933376489641",
+      "seconds": 31.3886084202677,
+      "invalid": 0,
+      "nfev": 16102856,
+      "n": 16384,
+      "tight": false,
+      "g": 0.0
+    },
+    "solver_image_comparison": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "reference_kind": "independent scalar DOP853 for EVERY sample; float32 candidate is CPU compiled counterpart, GPU equivalence tested separately",
+    "position_error_p99": 4.417126106692877e-06
+  },
+  {
+    "model": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "scene": "single_crop",
+    "res": 16,
+    "spp": 256,
+    "reference": {
+      "key": "667d021e2a25bcea6b68569467c697a0aa7307bd9ff053b290db36cd2809020e",
+      "seconds": 119.21700993552804,
+      "invalid": 0,
+      "nfev": 64396232,
+      "n": 65536,
+      "tight": false,
+      "g": 0.0
+    },
+    "solver_image_comparison": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "reference_kind": "independent scalar DOP853 for EVERY sample; float32 candidate is CPU compiled counterpart, GPU equivalence tested separately",
+    "position_error_p99": 4.439204419260628e-06,
+    "sampling_convergence": {
+      "mse": 0.0006694793701171875,
+      "psnr": 31.742628011498187,
+      "global_ssim": 0.9950592428969288
+    }
+  },
+  {
+    "model": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "scene": "single_crop",
+    "res": 16,
+    "spp": 1024,
+    "reference": {
+      "key": "1810cc3edf73f02efda3cfbbc85d69b155383712e2f32a60336b4d50d68bab9a",
+      "seconds": 894.526717344299,
+      "invalid": 0,
+      "nfev": 257542064,
+      "n": 262144,
+      "tight": false,
+      "g": 0.0
+    },
+    "solver_image_comparison": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "reference_kind": "independent scalar DOP853 for EVERY sample; float32 candidate is CPU compiled counterpart, GPU equivalence tested separately",
+    "position_error_p99": 4.45764659706536e-06,
+    "sampling_convergence": {
+      "mse": 0.00011742860078811646,
+      "psnr": 39.30226113891715,
+      "global_ssim": 0.9991277553570176
+    }
+  }
+]

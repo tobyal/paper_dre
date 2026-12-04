@@ -1,0 +1,8 @@
+screen 0 69
+screen 10 69
+screen 20 69
+screen 30 69
+screen 40 69
+screen 50 69
+screen 60 69
+selected {'kernel': {'family': 'bernstein', 'rc': 10.0, 'r0': 5.0, 'a': [0.13437948281744821, 0.04548825115246455, 0.8201322660300873]}, 'signature': '85cf3c2d283ba332', 'core_error': 0.016397824584071474, 'Mplus': 2.332468779374712, 'Mminus': 2.332473887644194, 'zero_moment': -5.108269482139707e-06, 'negative_peak': 0.2502283381880664, 'negative_energy': 0.42631561145716995, 'feasible': True, 'improves': True}

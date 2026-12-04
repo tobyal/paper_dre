@@ -1,0 +1,17 @@
+{
+  "scene": "nonpareil",
+  "method": "original_unmasked",
+  "kernel": null,
+  "width": 512,
+  "height": 512,
+  "spp": 16,
+  "prepare_seconds": 0.0025444552302360535,
+  "compile_seconds": 0.00012054666876792908,
+  "device_ms": 0.434176,
+  "compute_wall_seconds": 0.0009505152702331543,
+  "read_seconds": 0.002102043479681015,
+  "encode_disk_seconds": 0.5675991289317608,
+  "offline_seconds": 0.573196142911911,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

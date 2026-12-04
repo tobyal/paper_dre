@@ -1,0 +1,21 @@
+{
+  "scene": "zoom",
+  "method": "quintic",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.0023975633084774017,
+  "compile_seconds": 0.00011670216917991638,
+  "device_ms": 24.381408,
+  "compute_wall_seconds": 0.026197116822004318,
+  "read_seconds": 0.0018699243664741516,
+  "encode_disk_seconds": 0.3175989557057619,
+  "offline_seconds": 0.3480635602027178,
+  "finite": false,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

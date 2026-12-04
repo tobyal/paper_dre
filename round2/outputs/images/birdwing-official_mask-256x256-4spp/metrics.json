@@ -1,0 +1,17 @@
+{
+  "scene": "birdwing",
+  "method": "official_mask",
+  "kernel": null,
+  "width": 256,
+  "height": 256,
+  "spp": 4,
+  "prepare_seconds": 0.2473930586129427,
+  "compile_seconds": 0.24483340233564377,
+  "device_ms": 0.392192,
+  "compute_wall_seconds": 0.0042229313403368,
+  "read_seconds": 0.0055434126406908035,
+  "encode_disk_seconds": 0.15522540733218193,
+  "offline_seconds": 0.41238480992615223,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

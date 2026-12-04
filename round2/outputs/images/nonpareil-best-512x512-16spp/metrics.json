@@ -1,0 +1,26 @@
+{
+  "scene": "nonpareil",
+  "method": "best",
+  "kernel": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ]
+  },
+  "width": 512,
+  "height": 512,
+  "spp": 16,
+  "prepare_seconds": 0.004872964695096016,
+  "compile_seconds": 0.00012135691940784454,
+  "device_ms": 0.434848,
+  "compute_wall_seconds": 0.0007220152765512466,
+  "read_seconds": 0.002037191763520241,
+  "encode_disk_seconds": 0.5766990818083286,
+  "offline_seconds": 0.5843312535434961,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

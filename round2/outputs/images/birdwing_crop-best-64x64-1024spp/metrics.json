@@ -1,0 +1,26 @@
+{
+  "scene": "birdwing_crop",
+  "method": "best",
+  "kernel": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ]
+  },
+  "width": 64,
+  "height": 64,
+  "spp": 1024,
+  "prepare_seconds": 0.00461108423769474,
+  "compile_seconds": 0.00010712258517742157,
+  "device_ms": 905.6576,
+  "compute_wall_seconds": 0.9071977604180574,
+  "read_seconds": 0.0001308489590883255,
+  "encode_disk_seconds": 0.014255955815315247,
+  "offline_seconds": 0.9261956494301558,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

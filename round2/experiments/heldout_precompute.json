@@ -1,0 +1,53 @@
+[
+  {
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "workers": 16,
+    "reference": {
+      "key": "9b3a41aa4d0f66a8e433d2987c3c927f3fe4635dfd9939434692a179944e170d",
+      "seconds": 64.16893982328475,
+      "invalid": 0,
+      "nfev": 27405548,
+      "n": 24640,
+      "tight": false,
+      "g": 0.0
+    }
+  },
+  {
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "workers": 16,
+    "reference": {
+      "key": "9b3a41aa4d0f66a8e433d2987c3c927f3fe4635dfd9939434692a179944e170d",
+      "seconds": 64.16893982328475,
+      "invalid": 0,
+      "nfev": 27405548,
+      "n": 24640,
+      "tight": false,
+      "g": 0.0
+    }
+  },
+  {
+    "kernel": {
+      "family": "ideal",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "workers": 16,
+    "reference": {
+      "key": "0da2d8f21b43aad56636b2ddc59ddd244ad0f5e80c0870a917e713c76e3da19b",
+      "seconds": 49.019853323698044,
+      "invalid": 0,
+      "nfev": 24880484,
+      "n": 24640,
+      "tight": false,
+      "g": 0.0
+    }
+  }
+]

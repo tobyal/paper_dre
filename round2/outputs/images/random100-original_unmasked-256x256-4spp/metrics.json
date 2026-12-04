@@ -1,0 +1,17 @@
+{
+  "scene": "random100",
+  "method": "original_unmasked",
+  "kernel": null,
+  "width": 256,
+  "height": 256,
+  "spp": 4,
+  "prepare_seconds": 0.3481956236064434,
+  "compile_seconds": 0.34495712630450726,
+  "device_ms": 8.825024,
+  "compute_wall_seconds": 0.009297296404838562,
+  "read_seconds": 0.0007554162293672562,
+  "encode_disk_seconds": 0.1572829019278288,
+  "offline_seconds": 0.515531238168478,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

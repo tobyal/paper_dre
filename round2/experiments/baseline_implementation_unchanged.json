@@ -1,0 +1,38 @@
+{
+  "baseline_commit": "807b9b4",
+  "core_unchanged": true,
+  "models": [
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0
+      },
+      "unchanged": true,
+      "generated_glsl_sha256": "b28588f0d9189828f14602a87af6db55926fa952c4faf265ef4cbd974a5a36de"
+    },
+    {
+      "kernel": {
+        "family": "wendland",
+        "rc": 10.0,
+        "r0": 5.0
+      },
+      "unchanged": true,
+      "generated_glsl_sha256": "66f7017993cb6a60a53e41d291a94ac51bb4fc762bd7b96d2cb1bed84815fc09"
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ]
+      },
+      "unchanged": true,
+      "generated_glsl_sha256": "9334ea5b87615ac19e79904777d081ea82660342932036f9ac8fc74db46562b9"
+    }
+  ]
+}

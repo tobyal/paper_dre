@@ -1,0 +1,17 @@
+{
+  "scene": "single",
+  "method": "official_mask",
+  "kernel": null,
+  "width": 1920,
+  "height": 1080,
+  "spp": 16,
+  "prepare_seconds": 0.002510443329811096,
+  "compile_seconds": 0.00015219859778881073,
+  "device_ms": 7.927296,
+  "compute_wall_seconds": 0.008644238114356995,
+  "read_seconds": 0.01922665722668171,
+  "encode_disk_seconds": 2.821666518226266,
+  "offline_seconds": 2.8520478568971157,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

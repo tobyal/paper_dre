@@ -1,0 +1,28 @@
+{
+  "scene": "single",
+  "method": "best_robust",
+  "kernel": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ],
+    "coordinates": "float64",
+    "compensated": true
+  },
+  "width": 512,
+  "height": 512,
+  "spp": 16,
+  "prepare_seconds": 0.00634390115737915,
+  "compile_seconds": 0.000166354700922966,
+  "device_ms": 12.205664,
+  "compute_wall_seconds": 0.014011165127158165,
+  "read_seconds": 0.006083406507968903,
+  "encode_disk_seconds": 0.4654913507401943,
+  "offline_seconds": 0.49192982353270054,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

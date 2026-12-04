@@ -1,0 +1,90 @@
+{
+  "run_id": "d013dd1ab218a5bf-a0.1-e2-s0-gpu-quick-development",
+  "hypothesis": "C02",
+  "kernel": {
+    "family": "cubic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "alpha": 0.1,
+  "events": 2,
+  "solver": 0,
+  "backend": "gpu",
+  "dtype": "float32",
+  "suite": "quick",
+  "split": "development",
+  "mask": false,
+  "reference": {
+    "key": "0c02c70709807cfc636d13048e2ab35e682cd2b77aacf4ede399f7e299e1e644",
+    "seconds": 22.498318310827017,
+    "invalid": 0,
+    "nfev": 2837224,
+    "n": 2816,
+    "tight": false,
+    "g": 0.0
+  },
+  "input_signature": "49176f94dde784be31a0b8dc3a490c24b9fdb4adfa7c18568b5f1bb307f7b30c",
+  "runtime_seconds": 0.0019209478050470352,
+  "error_solver": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 5.7762307163619786e-06,
+    "rmse": 1.527153546828575e-05,
+    "p50": 5.6534958822051116e-08,
+    "p95": 3.4063401903180646e-05,
+    "p99": 6.874439741147728e-05,
+    "max": 0.00012134879257576982,
+    "worst_index": 2604
+  },
+  "violations": [],
+  "status": "KEEP_ACCURACY_POSITION",
+  "steps": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 24.938566207885742,
+    "rmse": 58.85253143310547,
+    "p50": 4.0,
+    "p95": 159.25,
+    "p99": 272.8499999999999,
+    "max": 357.0,
+    "worst_index": 2007
+  },
+  "skipped_distance": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 18.06385040283203,
+    "rmse": 34.78975296020508,
+    "p50": 1.5464218258857727,
+    "p95": 94.17774963378906,
+    "p99": 100.0,
+    "max": 100.0,
+    "worst_index": 39
+  },
+  "refinement_count": 16038,
+  "fallback": 0,
+  "step_failure": 0,
+  "source_signature": "f882b22b3fa382f973c1f702e849d98e1e196b6f27707ebed18a81f46201a5be",
+  "commit": "2e60edb72432dd1c739938394620447c2b299fe1",
+  "outside_leakage": {
+    "n": 845,
+    "invalid": 0,
+    "mean": 2.1773097714457548e-17,
+    "rmse": 3.84532046927567e-16,
+    "p50": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "max": 8.502974969363131e-15,
+    "worst_index": 610
+  },
+  "worst_input": [
+    9.597676277160645,
+    3.0114259719848633,
+    1.0,
+    0.0,
+    10.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "worst_region": "exit"
+}

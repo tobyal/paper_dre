@@ -1,0 +1,21 @@
+{
+  "scene": "random100",
+  "method": "quintic",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "width": 256,
+  "height": 256,
+  "spp": 4,
+  "prepare_seconds": 0.34026508033275604,
+  "compile_seconds": 0.3358895517885685,
+  "device_ms": 149.4048,
+  "compute_wall_seconds": 0.14992290921509266,
+  "read_seconds": 0.0008967090398073196,
+  "encode_disk_seconds": 0.1708246674388647,
+  "offline_seconds": 0.6619093660265207,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

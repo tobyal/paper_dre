@@ -1,0 +1,17 @@
+{
+  "python": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "moderngl": "5.13.0",
+    "glcontext": "3.2.0",
+    "matplotlib": "3.10.6",
+    "Pillow": "9.0.1",
+    "pytest": "9.2.0",
+    "pypdf": "7.2.0"
+  },
+  "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "gpu": "index, name, driver_version, utilization.gpu [%], clocks.current.sm [MHz], memory.used [MiB]\n0, NVIDIA RTX A6000, 595.84, 100 %, 1800 MHz, 13204 MiB\n1, NVIDIA RTX A6000, 595.84, 34 %, 285 MHz, 4930 MiB\n2, NVIDIA RTX A6000, 595.84, 0 %, 210 MHz, 3462 MiB\n3, NVIDIA RTX A6000, 595.84, 0 %, 210 MHz, 5029 MiB\n",
+  "cpu_count": 144
+}

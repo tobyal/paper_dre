@@ -1,0 +1,90 @@
+{
+  "run_id": "04320b142c6163dd-a0.05-e2-s0-gpu-quick-development",
+  "hypothesis": "C02",
+  "kernel": {
+    "family": "septic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "alpha": 0.05,
+  "events": 2,
+  "solver": 0,
+  "backend": "gpu",
+  "dtype": "float32",
+  "suite": "quick",
+  "split": "development",
+  "mask": false,
+  "reference": {
+    "key": "059c1bff55e0aacc0f3b8d17c3b0e055dc3386ff27d4f7c2e029e41d51f56866",
+    "seconds": 19.148295333608985,
+    "invalid": 0,
+    "nfev": 2337412,
+    "n": 2816,
+    "tight": false,
+    "g": 0.0
+  },
+  "input_signature": "49176f94dde784be31a0b8dc3a490c24b9fdb4adfa7c18568b5f1bb307f7b30c",
+  "runtime_seconds": 0.005347512662410736,
+  "error_solver": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 1.2664146897249544e-06,
+    "rmse": 5.824491624256726e-06,
+    "p50": 1.4852872995906991e-08,
+    "p95": 4.4057783821217135e-06,
+    "p99": 3.4081363676847475e-05,
+    "max": 6.880528782104989e-05,
+    "worst_index": 2742
+  },
+  "violations": [],
+  "status": "KEEP_ACCURACY_POSITION",
+  "steps": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 49.5198860168457,
+    "rmse": 117.45343780517578,
+    "p50": 7.0,
+    "p95": 319.0,
+    "p99": 543.8499999999999,
+    "max": 713.0,
+    "worst_index": 2007
+  },
+  "skipped_distance": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 18.063446044921875,
+    "rmse": 34.789268493652344,
+    "p50": 1.5459206104278564,
+    "p95": 94.17100143432617,
+    "p99": 100.0,
+    "max": 100.0,
+    "worst_index": 39
+  },
+  "refinement_count": 16038,
+  "fallback": 0,
+  "step_failure": 0,
+  "source_signature": "f882b22b3fa382f973c1f702e849d98e1e196b6f27707ebed18a81f46201a5be",
+  "commit": "2e60edb72432dd1c739938394620447c2b299fe1",
+  "outside_leakage": {
+    "n": 845,
+    "invalid": 0,
+    "mean": 0.0,
+    "rmse": 0.0,
+    "p50": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "max": 0.0,
+    "worst_index": 0
+  },
+  "worst_input": [
+    29.082263946533203,
+    1.1535760411143792e-12,
+    1.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "worst_region": "near_axis"
+}

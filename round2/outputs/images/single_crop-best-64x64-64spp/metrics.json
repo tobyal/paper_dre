@@ -1,0 +1,26 @@
+{
+  "scene": "single_crop",
+  "method": "best",
+  "kernel": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ]
+  },
+  "width": 64,
+  "height": 64,
+  "spp": 64,
+  "prepare_seconds": 0.005685066804289818,
+  "compile_seconds": 0.00017147697508335114,
+  "device_ms": 7.70128,
+  "compute_wall_seconds": 0.01120547391474247,
+  "read_seconds": 0.000100674107670784,
+  "encode_disk_seconds": 0.012619869783520699,
+  "offline_seconds": 0.02961108461022377,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

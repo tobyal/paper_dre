@@ -1,0 +1,2270 @@
+[
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.1964569091796875,
+      0.200653076171875,
+      0.1964569091796875
+    ],
+    "relative_error": [
+      -0.001937984496124031,
+      0.003816793893129771,
+      -0.001937984496124031
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.0967036578804255,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.1964569091796875,
+      0.1972198486328125
+    ],
+    "relative_error": [
+      0.0,
+      -0.01717557251908397,
+      0.001937984496124031
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.096720864996314,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.1964569091796875,
+      0.197601318359375,
+      0.1964569091796875
+    ],
+    "relative_error": [
+      -0.001937984496124031,
+      -0.011450381679389313,
+      -0.001937984496124031
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.0967316571623087,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.1972198486328125,
+      0.1964569091796875
+    ],
+    "relative_error": [
+      0.0,
+      -0.013358778625954198,
+      -0.001937984496124031
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.0967414863407612,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.1972198486328125,
+      0.1964569091796875
+    ],
+    "relative_error": [
+      0.0,
+      -0.013358778625954198,
+      -0.001937984496124031
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.0967507064342499,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19626617431640625,
+      0.19989013671875,
+      0.19626617431640625
+    ],
+    "relative_error": [
+      -0.0019398642095053346,
+      0.019455252918287938,
+      -0.0019398642095053346
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.4562939330935478,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19664764404296875,
+      0.19617080688476562,
+      0.1964569091796875
+    ],
+    "relative_error": [
+      0.0,
+      0.00048638132295719845,
+      -0.0009699321047526673
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.45632691308856,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.1956939697265625,
+      0.1964569091796875
+    ],
+    "relative_error": [
+      0.0009699321047526673,
+      -0.0019455252918287938,
+      -0.0009699321047526673
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.4563369061797857,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19674301147460938,
+      0.19617080688476562,
+      0.19655227661132812
+    ],
+    "relative_error": [
+      0.00048496605237633366,
+      0.00048638132295719845,
+      -0.00048496605237633366
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.456345520913601,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19674301147460938,
+      0.19617080688476562,
+      0.19655227661132812
+    ],
+    "relative_error": [
+      0.00048496605237633366,
+      0.00048638132295719845,
+      -0.00048496605237633366
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.4563537277281284,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19595623016357422,
+      0.1995563507080078,
+      0.1959085464477539
+    ],
+    "relative_error": [
+      -0.002064108790675085,
+      0.017752918287937743,
+      -0.002306945118989801
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.841014249250293,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19648075103759766,
+      0.19631385803222656,
+      0.19631385803222656
+    ],
+    "relative_error": [
+      0.0006070908207867897,
+      0.0012159533073929961,
+      -0.00024283632831471587
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.841043550521135,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.1964092254638672,
+      0.1964092254638672,
+      0.19636154174804688
+    ],
+    "relative_error": [
+      0.00024283632831471587,
+      0.0017023346303501946,
+      0.0
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.841053549200296,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19638538360595703,
+      0.1964569091796875,
+      0.1962900161743164
+    ],
+    "relative_error": [
+      0.00012141816415735794,
+      0.0019455252918287938,
+      -0.0003642544924720738
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.841061418876052,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19638538360595703,
+      0.1964569091796875,
+      0.1962900161743164
+    ],
+    "relative_error": [
+      0.00012141816415735794,
+      0.0019455252918287938,
+      -0.0003642544924720738
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.841068718582392,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19585490226745605,
+      0.19990801811218262,
+      0.19581317901611328
+    ],
+    "relative_error": [
+      -0.002277281836400073,
+      0.018555636540330416,
+      -0.0024898281411307463
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 20.98662818595767,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19633769989013672,
+      0.19634366035461426,
+      0.1963496208190918
+    ],
+    "relative_error": [
+      0.00018218254691200583,
+      0.00039480077745383867,
+      0.0002429100625493411
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 20.98664928600192,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19631385803222656,
+      0.19633173942565918,
+      0.1962900161743164
+    ],
+    "relative_error": [
+      6.0727515637335276e-05,
+      0.00033406219630709427,
+      -6.0727515637335276e-05
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 20.98665845952928,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19630193710327148,
+      0.19643902778625488,
+      0.1962721347808838
+    ],
+    "relative_error": [
+      0.0,
+      0.000880709426627794,
+      -0.00015181878909333819
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 20.986664718016982,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 20,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19630193710327148,
+      0.19643902778625488,
+      0.1962721347808838
+    ],
+    "relative_error": [
+      0.0,
+      0.000880709426627794,
+      -0.00015181878909333819
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 20.98667474836111,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.2002716064453125,
+      0.1949310302734375
+    ],
+    "relative_error": [
+      0.0,
+      0.0019083969465648854,
+      -0.009689922480620155
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 0.4403477292507887,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.196075439453125,
+      0.1953125,
+      0.1964569091796875
+    ],
+    "relative_error": [
+      -0.003875968992248062,
+      -0.022900763358778626,
+      -0.001937984496124031
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 0.44036681577563286,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.1964569091796875,
+      0.1956939697265625,
+      0.196075439453125
+    ],
+    "relative_error": [
+      -0.001937984496124031,
+      -0.02099236641221374,
+      -0.003875968992248062
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 0.4403765704482794,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.1964569091796875,
+      0.1949310302734375,
+      0.196075439453125
+    ],
+    "relative_error": [
+      -0.001937984496124031,
+      -0.02480916030534351,
+      -0.003875968992248062
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 0.44038599729537964,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.1964569091796875,
+      0.1949310302734375,
+      0.196075439453125
+    ],
+    "relative_error": [
+      -0.001937984496124031,
+      -0.02480916030534351,
+      -0.003875968992248062
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 0.44039479084312916,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.19922256469726562,
+      0.19512176513671875
+    ],
+    "relative_error": [
+      0.0009699321047526673,
+      0.016050583657587547,
+      -0.007759456838021339
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.306601870805025,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19655227661132812,
+      0.19540786743164062,
+      0.196075439453125
+    ],
+    "relative_error": [
+      -0.00048496605237633366,
+      -0.003404669260700389,
+      -0.002909796314258002
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.3066232912242413,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19664764404296875,
+      0.19626617431640625,
+      0.19702911376953125
+    ],
+    "relative_error": [
+      0.0,
+      0.0009727626459143969,
+      0.0019398642095053346
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.306639514863491,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19655227661132812,
+      0.19683837890625,
+      0.19693374633789062
+    ],
+    "relative_error": [
+      -0.00048496605237633366,
+      0.0038910505836575876,
+      0.001454898157129001
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.3066528774797916,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19655227661132812,
+      0.19683837890625,
+      0.19693374633789062
+    ],
+    "relative_error": [
+      -0.00048496605237633366,
+      0.0038910505836575876,
+      0.001454898157129001
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.3066616002470255,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19655227661132812,
+      0.1995563507080078,
+      0.1947641372680664
+    ],
+    "relative_error": [
+      0.0009713453132588635,
+      0.017752918287937743,
+      -0.008135016998542983
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.325082466006279,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19638538360595703,
+      0.1965045928955078,
+      0.19617080688476562
+    ],
+    "relative_error": [
+      0.00012141816415735794,
+      0.002188715953307393,
+      -0.0009713453132588635
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.325100757181644,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19636154174804688,
+      0.19636154174804688,
+      0.19638538360595703
+    ],
+    "relative_error": [
+      0.0,
+      0.0014591439688715954,
+      0.00012141816415735794
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.3251098450273275,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19636154174804688,
+      0.1962423324584961,
+      0.19638538360595703
+    ],
+    "relative_error": [
+      0.0,
+      0.0008511673151750973,
+      0.00012141816415735794
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.325127091258764,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19636154174804688,
+      0.1962423324584961,
+      0.19638538360595703
+    ],
+    "relative_error": [
+      0.0,
+      0.0008511673151750973,
+      0.00012141816415735794
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 5.32513396628201,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19652843475341797,
+      0.19935965538024902,
+      0.1947343349456787
+    ],
+    "relative_error": [
+      0.0011538227971093704,
+      0.015761661807580176,
+      -0.007985668306309588
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 23.10762499459088,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19636154174804688,
+      0.19642114639282227,
+      0.19640326499938965
+    ],
+    "relative_error": [
+      0.00030363757818667637,
+      0.0007896015549076773,
+      0.0005161838829173498
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 23.10763882100582,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19633173942565918,
+      0.19639134407043457,
+      0.19629597663879395
+    ],
+    "relative_error": [
+      0.00015181878909333819,
+      0.0006377551020408163,
+      -3.0363757818667638e-05
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 23.10764546133578,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19631385803222656,
+      0.19647479057312012,
+      0.1962900161743164
+    ],
+    "relative_error": [
+      6.0727515637335276e-05,
+      0.0010629251700680273,
+      -6.0727515637335276e-05
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 23.107650941237807,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 100,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19631385803222656,
+      0.19647479057312012,
+      0.1962900161743164
+    ],
+    "relative_error": [
+      6.0727515637335276e-05,
+      0.0010629251700680273,
+      -6.0727515637335276e-05
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 23.107655176892877,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.1979827880859375,
+      0.1953125,
+      0.196075439453125
+    ],
+    "relative_error": [
+      0.005813953488372093,
+      -0.022900763358778626,
+      -0.003875968992248062
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.093462387099862,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.1964569091796875,
+      0.2002716064453125,
+      0.196075439453125
+    ],
+    "relative_error": [
+      -0.001937984496124031,
+      0.0019083969465648854,
+      -0.003875968992248062
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.09347527846694,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.1964569091796875,
+      0.1941680908203125,
+      0.196075439453125
+    ],
+    "relative_error": [
+      -0.001937984496124031,
+      -0.02862595419847328,
+      -0.003875968992248062
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.0934813562780619,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.1972198486328125,
+      0.196075439453125
+    ],
+    "relative_error": [
+      0.0,
+      -0.013358778625954198,
+      -0.003875968992248062
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.0934866555035114,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 256,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19683837890625,
+      0.19989013671875,
+      0.19683837890625
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.19683837890625,
+      0.196075439453125
+    ],
+    "relative_error": [
+      0.0,
+      -0.015267175572519083,
+      -0.003875968992248062
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 1.0934911463409662,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19702911376953125,
+      0.19254684448242188,
+      0.19769668579101562
+    ],
+    "relative_error": [
+      0.0019398642095053346,
+      -0.01799610894941634,
+      0.00533462657613967
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 2.417296750470996,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19626617431640625,
+      0.1953125,
+      0.19664764404296875
+    ],
+    "relative_error": [
+      -0.0019398642095053346,
+      -0.0038910505836575876,
+      0.0
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 2.417309543117881,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.19273757934570312,
+      0.19683837890625
+    ],
+    "relative_error": [
+      0.0009699321047526673,
+      -0.017023346303501944,
+      0.0009699321047526673
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 2.4173155929893255,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.19254684448242188,
+      0.19683837890625
+    ],
+    "relative_error": [
+      0.0009699321047526673,
+      -0.01799610894941634,
+      0.0009699321047526673
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 2.417320929467678,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 4,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19664764404296875,
+      0.196075439453125,
+      0.19664764404296875
+    ],
+    "mapped_mass": [
+      0.19683837890625,
+      0.1926422119140625,
+      0.19683837890625
+    ],
+    "relative_error": [
+      0.0009699321047526673,
+      -0.017509727626459144,
+      0.0009699321047526673
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 2.417326420545578,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19693374633789062,
+      0.1943826675415039,
+      0.1972198486328125
+    ],
+    "relative_error": [
+      0.0029140359397765905,
+      -0.008633268482490273,
+      0.004371053909664886
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 10.607178375124931,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19643306732177734,
+      0.19559860229492188,
+      0.19633769989013672
+    ],
+    "relative_error": [
+      0.0003642544924720738,
+      -0.0024319066147859923,
+      -0.00012141816415735794
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 10.607199165970087,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19631385803222656,
+      0.19762516021728516,
+      0.1962900161743164
+    ],
+    "relative_error": [
+      -0.00024283632831471587,
+      0.007903696498054474,
+      -0.0003642544924720738
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 10.607208399102092,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19638538360595703,
+      0.1974344253540039,
+      0.19631385803222656
+    ],
+    "relative_error": [
+      0.00012141816415735794,
+      0.0069309338521400775,
+      -0.00024283632831471587
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 10.607220804318786,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 512,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19636154174804688,
+      0.196075439453125,
+      0.19636154174804688
+    ],
+    "mapped_mass": [
+      0.19638538360595703,
+      0.1971721649169922,
+      0.19631385803222656
+    ],
+    "relative_error": [
+      0.00012141816415735794,
+      0.005593385214007782,
+      -0.00024283632831471587
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 10.60722897388041,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "official_mask",
+    "kernel": null,
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19685626029968262,
+      0.19321441650390625,
+      0.1971721649169922
+    ],
+    "relative_error": [
+      0.0028238294771360905,
+      -0.015549076773566569,
+      0.004433108641525475
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 37.21999181061983,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "original_unmasked",
+    "kernel": null,
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19624829292297363,
+      0.19633769989013672,
+      0.19642114639282227
+    ],
+    "relative_error": [
+      -0.00027327382036800875,
+      0.00036443148688046647,
+      0.0006072751563733527
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 37.220011439174414,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "quintic",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19627809524536133,
+      0.19625425338745117,
+      0.19633173942565918
+    ],
+    "relative_error": [
+      -0.00012145503127467055,
+      -6.073858114674441e-05,
+      0.00015181878909333819
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 37.220022359862924,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19629597663879395,
+      0.19681453704833984,
+      0.1963198184967041
+    ],
+    "relative_error": [
+      -3.0363757818667638e-05,
+      0.002793974732750243,
+      9.109127345600292e-05
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 37.220029728487134,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  },
+  {
+    "count": 1000,
+    "family": "cluster",
+    "seed": 202612047,
+    "res": 1024,
+    "spp": 16,
+    "padded_domain": [
+      -5,
+      5,
+      -5,
+      5
+    ],
+    "method": "best_robust",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "initial_mass": [
+      0.19630193710327148,
+      0.19626617431640625,
+      0.19630193710327148
+    ],
+    "mapped_mass": [
+      0.19629597663879395,
+      0.19661784172058105,
+      0.1963198184967041
+    ],
+    "relative_error": [
+      -3.0363757818667638e-05,
+      0.0017917881438289601,
+      9.109127345600292e-05
+    ],
+    "analytic_initial_mass": 0.19634954084936207,
+    "seconds_all_methods": 37.220034604892135,
+    "meaning": "Inverse RDF color sampling of three disjoint circles; convergence evidence, not exact conservation proof"
+  }
+]

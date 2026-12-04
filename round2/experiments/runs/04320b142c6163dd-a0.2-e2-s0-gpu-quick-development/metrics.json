@@ -1,0 +1,121 @@
+{
+  "run_id": "04320b142c6163dd-a0.2-e2-s0-gpu-quick-development",
+  "hypothesis": "C02",
+  "kernel": {
+    "family": "septic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "alpha": 0.2,
+  "events": 2,
+  "solver": 0,
+  "backend": "gpu",
+  "dtype": "float32",
+  "suite": "quick",
+  "split": "development",
+  "mask": false,
+  "reference": {
+    "key": "059c1bff55e0aacc0f3b8d17c3b0e055dc3386ff27d4f7c2e029e41d51f56866",
+    "seconds": 19.148295333608985,
+    "invalid": 0,
+    "nfev": 2337412,
+    "n": 2816,
+    "tight": false,
+    "g": 0.0
+  },
+  "input_signature": "49176f94dde784be31a0b8dc3a490c24b9fdb4adfa7c18568b5f1bb307f7b30c",
+  "runtime_seconds": 0.0019272547215223312,
+  "error_solver": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 2.21906822121113e-05,
+    "rmse": 5.927430149487768e-05,
+    "p50": 8.731773416608962e-07,
+    "p95": 0.0001316944279756359,
+    "p99": 0.0002945835559287957,
+    "max": 0.0003904807144508027,
+    "worst_index": 2007
+  },
+  "violations": [
+    {
+      "region": "near_axis",
+      "length": 50.0,
+      "p99": 0.0003605188724890596,
+      "max": 0.00037410533606418994
+    },
+    {
+      "region": "near_axis",
+      "length": 100.0,
+      "p99": 0.00034075874344384976,
+      "max": 0.00035430808584990814
+    },
+    {
+      "region": "stagnation",
+      "length": 20.0,
+      "p99": 0.0002262940749968756,
+      "max": 0.00022925013129082572
+    },
+    {
+      "region": "stagnation",
+      "length": 50.0,
+      "p99": 0.00036888863261133056,
+      "max": 0.0003749418741065824
+    },
+    {
+      "region": "stagnation",
+      "length": 100.0,
+      "p99": 0.00038676144073967577,
+      "max": 0.0003904807144508027
+    }
+  ],
+  "status": "REJECT_POSITION",
+  "steps": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 12.674715995788574,
+    "rmse": 29.571489334106445,
+    "p50": 2.0,
+    "p95": 79.25,
+    "p99": 137.0,
+    "max": 180.0,
+    "worst_index": 2007
+  },
+  "skipped_distance": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 18.063453674316406,
+    "rmse": 34.78929901123047,
+    "p50": 1.5459260940551758,
+    "p95": 94.17098808288574,
+    "p99": 100.0,
+    "max": 100.0,
+    "worst_index": 39
+  },
+  "refinement_count": 16016,
+  "fallback": 0,
+  "step_failure": 0,
+  "source_signature": "f882b22b3fa382f973c1f702e849d98e1e196b6f27707ebed18a81f46201a5be",
+  "commit": "2e60edb72432dd1c739938394620447c2b299fe1",
+  "outside_leakage": {
+    "n": 845,
+    "invalid": 0,
+    "mean": 0.0,
+    "rmse": 0.0,
+    "p50": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "max": 0.0,
+    "worst_index": 0
+  },
+  "worst_input": [
+    0.0003535486466716975,
+    -1.0995881871591999e-14,
+    1.0,
+    0.0,
+    100.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "worst_region": "stagnation"
+}

@@ -1,0 +1,21 @@
+{
+  "scene": "single_crop",
+  "method": "quintic",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "width": 64,
+  "height": 64,
+  "spp": 256,
+  "prepare_seconds": 0.0033413786441087723,
+  "compile_seconds": 0.0001050606369972229,
+  "device_ms": 23.579296,
+  "compute_wall_seconds": 0.027873946353793144,
+  "read_seconds": 0.00014239177107810974,
+  "encode_disk_seconds": 0.01356041431427002,
+  "offline_seconds": 0.044918131083250046,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

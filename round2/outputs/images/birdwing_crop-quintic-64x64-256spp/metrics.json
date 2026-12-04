@@ -1,0 +1,21 @@
+{
+  "scene": "birdwing_crop",
+  "method": "quintic",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0
+  },
+  "width": 64,
+  "height": 64,
+  "spp": 256,
+  "prepare_seconds": 0.004345685243606567,
+  "compile_seconds": 0.00013001449406147003,
+  "device_ms": 220.811168,
+  "compute_wall_seconds": 0.2226763777434826,
+  "read_seconds": 0.00013273395597934723,
+  "encode_disk_seconds": 0.014422938227653503,
+  "offline_seconds": 0.241577735170722,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

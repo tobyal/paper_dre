@@ -1,0 +1,170 @@
+[
+  {
+    "scope": "Continuous compact kernels C1/C3/C4",
+    "status": "PASS_PHYSICS",
+    "reason": "Analytic streamfunction construction under documented Lipschitz/weak-divergence conditions; independent tests. Not a discrete conservation guarantee."
+  },
+  {
+    "scope": "Bernstein physical design at Rc=10 R0=5",
+    "status": "KEEP_DESIGN_PARETO",
+    "reason": "10.65% core drift improvement with frozen behavior floors in independent validation; solver hard-gate failures remain separate."
+  },
+  {
+    "scope": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true
+    },
+    "status": "REJECT_FULL_ACCURACY",
+    "reason": [
+      "development:reverse",
+      "development:support leakage",
+      "validation:support leakage"
+    ]
+  },
+  {
+    "scope": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ]
+    },
+    "status": "REJECT_FULL_ACCURACY",
+    "reason": [
+      "development:reverse",
+      "development:support leakage",
+      "validation:reverse",
+      "validation:support leakage"
+    ]
+  },
+  {
+    "scope": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0
+    },
+    "status": "REJECT_FULL_ACCURACY",
+    "reason": [
+      "development:support leakage",
+      "validation:support leakage"
+    ]
+  },
+  {
+    "scope": "C1 E2, active, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.07082792505116302,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "Bernstein robust E2, active, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.08222094895936571,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "C1 E2, mixed_lengths, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.7564384977291888,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "Bernstein robust E2, mixed_lengths, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.7514473373460907,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "C1 E2, compact_mixed, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.11635364177737059,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "Bernstein robust E2, compact_mixed, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.13673756156123382,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "C1 E2, spatial_sorted, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.0800454574615307,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "Bernstein robust E2, spatial_sorted, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.08988027769906488,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "C1 E2, spatial_shuffled, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.11309437730262024,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "Bernstein robust E2, spatial_shuffled, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.132000932680457,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "C1 E2, near_axis, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.40088816985265946,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "Bernstein robust E2, near_axis, 262144 samples",
+    "status": "REJECT_SPEED_CHALLENGE",
+    "speedup": 0.4042784036989627,
+    "reason": "Same model, alpha=.1, frozen inputs, alternating GPU timer queries. No precision downgrade."
+  },
+  {
+    "scope": "Fixed-step implicit midpoint",
+    "status": "REJECT",
+    "reason": "All three quick alpha=.05/.1/.2 position gates failed; not promoted using area alone."
+  },
+  {
+    "scope": "C02 cubic/septic structure",
+    "status": "UNRESOLVED_REFERENCE_GEOMETRY",
+    "reason": "Independent variational qualification exceeded resource budget for a design branch already rejected; positions retained, missing structure not accepted."
+  },
+  {
+    "scope": "Final diagnostic C1 heldout",
+    "status": "REJECT_FULL_ACCURACY",
+    "reason": {
+      "position": "REJECT_POSITION",
+      "structure": true,
+      "operation_support": false,
+      "retuned": false
+    }
+  },
+  {
+    "scope": "Unconditional long-sequence reliability",
+    "status": "REJECT",
+    "reason": "Dense/near-axis 1000-stroke errors remain material; inspect independent reference subsets and all three seeds."
+  },
+  {
+    "scope": "Full-text novelty clearance",
+    "status": "INCOMPLETE",
+    "reason": "Kelvinlets/Lu full texts unavailable; Darwin complete local copy not verified. No exhaustive novelty claim."
+  },
+  {
+    "scope": "Hardware occupancy/register/branch counters",
+    "status": "UNMEASURED",
+    "reason": "No hardware profiler measurements; GPU timer queries are measured separately."
+  }
+]

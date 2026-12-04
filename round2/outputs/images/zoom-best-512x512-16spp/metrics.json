@@ -1,0 +1,26 @@
+{
+  "scene": "zoom",
+  "method": "best",
+  "kernel": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ]
+  },
+  "width": 512,
+  "height": 512,
+  "spp": 16,
+  "prepare_seconds": 0.0032028332352638245,
+  "compile_seconds": 0.00010291486978530884,
+  "device_ms": 70.419264,
+  "compute_wall_seconds": 0.07231640815734863,
+  "read_seconds": 0.002070453017950058,
+  "encode_disk_seconds": 0.31819737516343594,
+  "offline_seconds": 0.39578706957399845,
+  "finite": true,
+  "semantic": "Original scenes/colors and infinite RDFs fixed; only finite rdSegment replaced"
+}

@@ -1,0 +1,24 @@
+{
+  "model": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ]
+  },
+  "workers": 16,
+  "hardware_logical_cpus": 144,
+  "reference": {
+    "key": "1810cc3edf73f02efda3cfbbc85d69b155383712e2f32a60336b4d50d68bab9a",
+    "seconds": 894.526717344299,
+    "invalid": 0,
+    "nfev": 257542064,
+    "n": 262144,
+    "tight": false,
+    "g": 0.0
+  },
+  "note": "Same frozen independent scalar reference and exactly identical inputs; parallel scheduling only, no reduced sampling."
+}

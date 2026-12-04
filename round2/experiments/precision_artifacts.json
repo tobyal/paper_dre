@@ -1,0 +1,94 @@
+{
+  "images": [
+    {
+      "spp": 64,
+      "res": 16,
+      "reference": {
+        "key": "4f48d37f0e8ec24532155369804046cced0ccdc77d29c5086867933376489641",
+        "seconds": 31.3886084202677,
+        "invalid": 0,
+        "nfev": 16102856,
+        "n": 16384,
+        "tight": false,
+        "g": 0.0
+      },
+      "actual_gpu": true,
+      "solver_image_comparison": {
+        "mse": 0.0,
+        "psnr": Infinity,
+        "global_ssim": 1.0
+      },
+      "position_error": {
+        "n": 16384,
+        "invalid": 0,
+        "mean": 1.515485263948761e-06,
+        "rmse": 1.7798888946293142e-06,
+        "p50": 1.3635433596783891e-06,
+        "p95": 3.230127535326019e-06,
+        "p99": 4.140876464075504e-06,
+        "max": 5.891443119217256e-06,
+        "worst_index": 1677
+      }
+    },
+    {
+      "spp": 256,
+      "res": 16,
+      "reference": {
+        "key": "667d021e2a25bcea6b68569467c697a0aa7307bd9ff053b290db36cd2809020e",
+        "seconds": 119.21700993552804,
+        "invalid": 0,
+        "nfev": 64396232,
+        "n": 65536,
+        "tight": false,
+        "g": 0.0
+      },
+      "actual_gpu": true,
+      "solver_image_comparison": {
+        "mse": 0.0,
+        "psnr": Infinity,
+        "global_ssim": 1.0
+      },
+      "position_error": {
+        "n": 65536,
+        "invalid": 0,
+        "mean": 1.5153246106134342e-06,
+        "rmse": 1.7849333865765834e-06,
+        "p50": 1.359075933001556e-06,
+        "p95": 3.2207933826326545e-06,
+        "p99": 4.207120650428249e-06,
+        "max": 6.337730355078768e-06,
+        "worst_index": 2445
+      }
+    },
+    {
+      "spp": 1024,
+      "res": 16,
+      "reference": {
+        "key": "1810cc3edf73f02efda3cfbbc85d69b155383712e2f32a60336b4d50d68bab9a",
+        "seconds": 894.526717344299,
+        "invalid": 0,
+        "nfev": 257542064,
+        "n": 262144,
+        "tight": false,
+        "g": 0.0
+      },
+      "actual_gpu": true,
+      "solver_image_comparison": {
+        "mse": 0.0,
+        "psnr": Infinity,
+        "global_ssim": 1.0
+      },
+      "position_error": {
+        "n": 262144,
+        "invalid": 0,
+        "mean": 1.514707896049734e-06,
+        "rmse": 1.7843128336440213e-06,
+        "p50": 1.3570514795665509e-06,
+        "p95": 3.224252614693045e-06,
+        "p99": 4.176895339879695e-06,
+        "max": 7.123695850697403e-06,
+        "worst_index": 6797
+      }
+    }
+  ]
+}

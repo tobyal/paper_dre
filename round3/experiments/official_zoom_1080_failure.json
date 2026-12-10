@@ -1,0 +1,22 @@
+{
+  "scene": "zoom",
+  "width": 1920,
+  "height": 1080,
+  "spp": 16,
+  "gl_error": "GL_NO_ERROR",
+  "invalid_values": [
+    0,
+    8
+  ],
+  "invalid_pixel_ids": [
+    [],
+    [
+      74210,
+      1998666
+    ]
+  ],
+  "zero_positions": 0,
+  "gpu_query_valid": true,
+  "gpu_ms": 24.92192,
+  "seconds": 0.04624315723776817
+}

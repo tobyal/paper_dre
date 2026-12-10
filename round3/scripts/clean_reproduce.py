@@ -21,5 +21,9 @@ def main():
     status=subprocess.check_output(['git','status','--porcelain'],cwd=target,text=True);assert not status,status
     out=dict(passed=True,source_commit=commit,path=str(target),environment='Fresh detached worktree, same project virtualenv and GPU; no independent binary environment claimed',archive_sha256=actual,commands=records,git_status=status)
     (ROOT/'experiments/clean_reproduction.json').write_text(json.dumps(out,indent=2))
+    # Runs only after the independent checks have finished, avoiding concurrent
+    # GPU work during either formal timing or the clean reproduction.
+    from round3.scripts.regression_record import main as regression
+    regression()
 
 if __name__=='__main__':main()

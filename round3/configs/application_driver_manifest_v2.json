@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "phase": "Before corrected application reevaluation and before any fresh heldout",
+  "reason": "Fresh-context dense 4096-point 1000-stroke monolithic dispatch returned all zeros after 4.5 seconds while GL_NO_ERROR; underlying driver cause unconfirmed. Original invalid outputs archived.",
+  "fix": "32-stroke sequence batches with exact exterior sentinel; one-supersample tiled render dispatch with output validation. Short compositions and rendered colors/fields bitwise equivalent to original.",
+  "tests": "3 passed",
+  "affected": "All long sequences and frame/render application measurements are reexecuted. Numerical candidate/source/reference/data/thresholds and throughput shader library unchanged.",
+  "application_timing_order_seed": 202612110,
+  "old_driver_sha256": "f79f4af70ac6843dc8a7600e35f8a8693948cb3be53bdc90700dd315c846e9e7",
+  "unchanged_throughput_library_sha256": "2f657baa5b078825e6fe0d1fae72892fefbc82f423faad5a8569063a9726cea0",
+  "files": {
+    "render/runner.py": "ae0b884cff47ac5f4c0ac0e7e8c1d74fb743f7cfdc38a17a93cd55929c6750a5",
+    "tests/test_application_dispatch.py": "23da17f2654caaca17a3755311806f8eba73ea1fa9adf66a4732d23c2c8973e5",
+    "scripts/profile_application_v2.py": "d5c887f89edb0ce42438a0f674cae238dfc666a12eabd88c3f4aea8fc409dca4",
+    "scripts/sequences.py": "503c8b9b9d61d0cafa6e02d2977943f75b2ba6d8465c431f8caae3e4d1170ab0",
+    "scripts/images.py": "2529dbd2663bdb11a82ceb2691f3b4011ca62899758e8d61a15f894c9ad8a76a",
+    "scripts/final_evaluate.py": "0d2e6b326eb000a8a43c42487505d39f2ad9b71e55c284af9334c721af0a0439"
+  }
+}

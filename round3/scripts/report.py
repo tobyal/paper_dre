@@ -9,6 +9,7 @@ from PIL import Image
 from round3 import ROOT
 from round3.bench.decisions import candidates,load_run
 from round3.configs.methods import method,mode_of
+from round3.bench.metrics import distribution
 
 def read(name):return json.loads((ROOT/'experiments'/name).read_text())
 def fmt(x):
@@ -38,6 +39,14 @@ def main():
     timing=[dict(method=r['method'],n=r['n'],workload=r['workload'],io_dtype=r['io_dtype'],io_bytes=r['io_bytes'],median_ms=r['device_ms']['median'],p10_ms=r['device_ms']['p10'],p90_ms=r['device_ms']['p90'],samples_ms=r['device_ms']['samples']) for r in perf['throughput']];tsv('throughput.tsv',timing)
     frame=[dict(method=r['method'],width=r['width'],height=r['height'],spp=r['spp'],device_ms=r['device_ms']['median'],frame_ms=r['persistent_frame_ms']['median'],readback_ms=r['readback_ms']['median']) for r in perf['frames']];tsv('frames.tsv',frame)
     seqrows=[dict(family=r['family'],seed=r['seed'],count=r['count'],method=r['method'],reverse_p99=r['reverse']['p99'],reverse_max=r['reverse']['max'],reference_n=r['reference']['metadata']['n'] if r['reference'] else None,error_p99=r['reference']['error']['p99'] if r['reference'] else None,error_max=r['reference']['error']['max'] if r['reference'] else None,invalid=r['invalid']) for r in seq+hseq];tsv('sequences.tsv',seqrows)
+    identity=[]
+    for row in seq+hseq:
+        if row['family']!='reversal' or row['kernel'] is None:continue
+        fresh=row['seed']==202612107;prefix='heldout-' if fresh else '';key=f"{prefix}reversal-{row['seed']}";st=json.loads((ROOT/'data/application'/f'{key}.json').read_text())[:row['count']]
+        for left,right in zip(st[::2],st[1::2]):
+            assert np.array_equal(np.array(left['a'],'f4'),np.array(right['b'],'f4')) and np.array_equal(np.array(left['b'],'f4'),np.array(right['a'],'f4')) and np.float32(left['eps'])==np.float32(right['eps'])
+        name=f"{key}-{row['count']}"+('' if fresh else '-'+row['method']);z=np.load(ROOT/'outputs/sequences'/f'{name}.npz');candidate=distribution(np.linalg.norm(z['mapped']-z['points'],axis=1));reference_error=distribution(np.linalg.norm(z['reference']-z['points'][z['ref_ids']],axis=1));identity.append(dict(seed=row['seed'],count=row['count'],method=row['method'],candidate=candidate,reference=reference_error))
+    (ROOT/'experiments/paired_identity_audit.json').write_text(json.dumps(dict(purpose='Post-selection analytical audit, never used for selection or changed acceptance',basis='Each quantized stroke is paired with its exact endpoint-reversed stroke and equal radius. Unique continuous flow maps compose to identity.',rows=identity),indent=2));tsv('paired_identity.tsv',identity)
     tsv('images.tsv',[dict(scene=r['scene'],method=r['method'],width=r['width'],height=r['height'],spp=r['spp'],device_ms=r['device_ms'],offline_seconds=r['offline_seconds'],finite=r['finite'],status=r.get('status','COMPLETE'),candidate_applied=r.get('candidate_applied'),invalid_field_pixels=r.get('invalid_field_pixels',0),behavior_vs_original_unmasked=r.get('behavior_vs_original_unmasked')) for r in images]);tsv('reference_images.tsv',crops)
     local=[]
     for label,s,a in [('C1 mixed',method(),.1),('C1 state64',method('state64'),.1),('C1 world64',method('world64'),.05),('Bern mixed',method('mixed','bernstein'),.05),('Bern world64',method('world64','bernstein'),.05)]:
@@ -80,6 +89,7 @@ def main():
         for label in ['official_mask','round2_C1','mixed','selected']:
             rr=[r for r in seq if r['family']==fam and r['method']==label and r['count']==1000];seqtable.append([fam,label,float(np.median([r['reverse']['p99'] for r in rr])),float(np.median([r['reference']['error']['p99'] for r in rr])) if rr[0]['reference'] else None,sum(r['invalid'] for r in rr)])
     hrows=[[r['family'],r['count'],r['reference']['error']['p99'],r['reference']['error']['max'],r['reverse']['p99'],r['invalid']] for r in hseq]
+    identityrows=[[r['seed'],r['candidate']['p99'],r['candidate']['max'],r['reference']['max']] for r in identity if r['method']=='selected' and r['count']==1000]
     maxref=max(r['difference']['max'] for r in cert['rows']);passed=sum(r['gate']['passed'] for r in gates)
     conv=read('sequence_reference_convergence.json');unique_conv={r['family']:r for r in conv};convrows=[[fam,r['default']['n'],r['difference']['p99'],r['difference']['max']] for fam,r in unique_conv.items()]
     repair=read('published_failure_repair.json');repairrows=[[r['mode'],r['alpha'],r['error']['p99'],r['error']['max']] for r in repair['rows']]
@@ -188,6 +198,10 @@ near_axis1000 子集差约 6.7e-9，结果较稳定，但仍只是 12 点检验�
 '''+table(['序列','笔画','参考 P99','参考 max','恢复 P99','失败点'],hrows)+'''
 
 长序列误差和病态近轴敏感性不能由单笔画位置门槛排除。本轮没有新的全序列独立面积认证，不能声称完整守恒挑战已解决。
+
+另作未参与选型的解析核对：reversal 场景经逐对验证，端点互换、半径相同；连续流与其反向流相消，因此完整序列的精确映射为恒等。下表直接比较 4096 点与初始位置，同时列出 100 点 DOP853 参考偏离该恒等真值的最大值。
+
+'''+table(['种子','候选对恒等 P99','候选对恒等 max','数值参考对恒等 max'],identityrows)+'''
 
 ## 6. GPU 性能
 

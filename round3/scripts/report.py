@@ -38,7 +38,7 @@ def main():
     timing=[dict(method=r['method'],n=r['n'],workload=r['workload'],io_dtype=r['io_dtype'],io_bytes=r['io_bytes'],median_ms=r['device_ms']['median'],p10_ms=r['device_ms']['p10'],p90_ms=r['device_ms']['p90'],samples_ms=r['device_ms']['samples']) for r in perf['throughput']];tsv('throughput.tsv',timing)
     frame=[dict(method=r['method'],width=r['width'],height=r['height'],spp=r['spp'],device_ms=r['device_ms']['median'],frame_ms=r['persistent_frame_ms']['median'],readback_ms=r['readback_ms']['median']) for r in perf['frames']];tsv('frames.tsv',frame)
     seqrows=[dict(family=r['family'],seed=r['seed'],count=r['count'],method=r['method'],reverse_p99=r['reverse']['p99'],reverse_max=r['reverse']['max'],reference_n=r['reference']['metadata']['n'] if r['reference'] else None,error_p99=r['reference']['error']['p99'] if r['reference'] else None,error_max=r['reference']['error']['max'] if r['reference'] else None,invalid=r['invalid']) for r in seq+hseq];tsv('sequences.tsv',seqrows)
-    tsv('images.tsv',[dict(scene=r['scene'],method=r['method'],width=r['width'],height=r['height'],spp=r['spp'],device_ms=r['device_ms'],offline_seconds=r['offline_seconds'],finite=r['finite'],behavior_vs_original_unmasked=r.get('behavior_vs_original_unmasked')) for r in images]);tsv('reference_images.tsv',crops)
+    tsv('images.tsv',[dict(scene=r['scene'],method=r['method'],width=r['width'],height=r['height'],spp=r['spp'],device_ms=r['device_ms'],offline_seconds=r['offline_seconds'],finite=r['finite'],status=r.get('status','COMPLETE'),candidate_applied=r.get('candidate_applied'),invalid_field_pixels=r.get('invalid_field_pixels',0),behavior_vs_original_unmasked=r.get('behavior_vs_original_unmasked')) for r in images]);tsv('reference_images.tsv',crops)
     local=[]
     for label,s,a in [('C1 mixed',method(),.1),('C1 state64',method('state64'),.1),('C1 world64',method('world64'),.05),('Bern mixed',method('mixed','bernstein'),.05),('Bern world64',method('world64','bernstein'),.05)]:
         r=load_run(s,a,3,'validation');local.append((label,r))
@@ -224,6 +224,9 @@ GPU query 覆盖全部分块调用；原未分块计时也作为历史记录保�
 版本 4 为每个有界 dispatch 独立查询并求和，全部图像重新执行；完整同步/读回/离线时间另列。计时标记不合法时设备时间为 NA，绝不把零当作极快。
 复合 zoom 的 mixed 替换曾误改内部有限笔画并产生非有限点；独立复现后修正为整个继承控制库，并新增逐位相等回归测试。
 这些修正不改变有限候选物理模型、参数或冻结局部门槛；版本链与原产物均保留。
+
+60 个图像尝试中 55 个通过有限值检查。1080p16 的完整官方复合控制在新上下文中独立复现 2 个非有限坐标像素（颜色仍有限）；五个标签共用该控制，均明确标为 FAILED_NONFINITE_CONTROL。
+原始坐标数组与诊断 PNG 保留，官方源码未修改，不能将图像外观正常当作有效坐标映射。剩余失败记录由 complete_images 处理，协议与源码哈希在 failed_control_recording.json，未改变任何候选或门槛。
 
 独立参考裁剪为 16×16，64/256/1024 spp，每个采样点都有标量 DOP853。
 复用冻结第二轮同物理模型、同字节输入的参考缓存，校验 key、SHA、坐标变换及 flow 源代码等价；候选位移重新在 GPU 求值。

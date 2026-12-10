@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "phase": "Before formal search; pilot only completed",
+  "files": {
+    "program.md": "8dc9767532c5e90e1f0bd20311649bd3d7b5e4ead2b3fde2663eec4e29d6d9ff",
+    "configs/methods.py": "9496a3eaaa4cc4545bfa2c85916e1cd8cf2a18b74148ab4ebb19ca4eea8dd6cd",
+    "configs/acceptance.json": "c0fd79cea93d5c22aac079fd4a851e56b8c50c4a3720defca39f29c77b2e82b1",
+    "configs/application.json": "64a51a48b24138c91eb2ec4ecfe6e589f22ef2894565cf240ea1b5140cae3f62",
+    "bench/cases.py": "df5adb48c9a4ea2e66563d9f5b633a134627532d4074f808ca0d0410c6f8f16c",
+    "bench/metrics.py": "51934cac5b2cb4a3cdd764b54c74581efce042266157050adf91d22c5441ca9b",
+    "bench/reference_cache.py": "f218b9dac28260987f5232bb75260efaf1f4856c0af4e1c8d2f26e5dcdf11a80",
+    "bench/evaluate.py": "f7bb6f6ddc699263325d745da5ac2baf89c82efe1bcf2709bd9784131e1f50f9",
+    "reference/ode.py": "342a75e72774ba5ca5c97f381d4f2f93eeaa26358bde6c412d325cb6292823db",
+    "reference/geometry.py": "f6f07c00bca14060473143d4cd34d8d2e76b500a172bebd478b8c43b19668c3c",
+    "experiments/hypotheses.md": "4fde4dc158192496bae37d559a3f9a8efd106bcddfb894605f11a73bf32c10be",
+    "tests/test_precision_tail.py": "f5ee424d67f5a7085736a80f376d1840bacc13a9e6acaa69ae57b22b566e02d1",
+    "data/development/cases.npz": "a49f1e530f0111be9918baee9751e4496f05c60519bf5b6b4378fee75c44ea8e",
+    "data/validation/cases.npz": "f0eabf3207ca3da41f32955d199c66420e0aaf24db32ffb696d1cc80eb996301",
+    "data/heldout/cases.npz": "32b073fb4302479ef73fd7c4350bbcfd544a2a859931a7725076de9b2cb7b670"
+  },
+  "inherited_manifest_sha256": "a230ceb5da115337134b08e9d92d18e5297fd8a6e66c02639f7df884899febef"
+}

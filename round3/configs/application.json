@@ -1,0 +1,20 @@
+{
+  "sequence_seeds": [202612104, 202612105, 202612106],
+  "sequence_families": ["sparse", "cluster", "cross", "reversal", "near_axis"],
+  "sequence_counts": [100, 1000],
+  "sequence_points": 4096,
+  "reference_points": 100,
+  "new_heldout_sequence_seed": 202612107,
+  "render_scenes": ["single", "cross", "random20", "random100", "zoom"],
+  "render_sizes": [[512,512,4], [512,512,16]],
+  "final_render_sizes": [[1920,1080,16]],
+  "render_source": "round2/render/scenes.py and original colors, frozen by inherited_manifest",
+  "infinite_RDF_policy": "No new infinite or periodic RDF. Existing Round 2 commands and artifacts remain untouched; this follow-up focuses finite-stroke scenes.",
+  "timing_sizes": [65536,262144,1048576],
+  "timing_workloads": ["active","mixed_lengths","compact_mixed","spatial_sorted","spatial_shuffled","near_axis"],
+  "timing_workload_source": "round2/scripts/profile.py:workloads, immutable inherited source",
+  "warmups": 5,
+  "timing_repeats": 15,
+  "timing_order_seed": 202612108,
+  "selection_rule": "Full local hard gates first. Prefer passing E3 with smallest pooled validation solver P99; precision cost reported separately. If no E3 passes, consider passing E1 then naive. Fixed Bernstein considered only after C1 solver qualification. No promotion on old or new heldout."
+}

@@ -1,0 +1,109 @@
+{
+  "purpose": "Pre-freeze implementation/reference pilot, no candidate selection",
+  "rows": [
+    {
+      "mode": "mixed",
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "error": {
+        "n": 352,
+        "invalid": 0,
+        "mean": 2.767805284328459e-06,
+        "rmse": 5.924147853423182e-06,
+        "p50": 1.3192861630167798e-07,
+        "p95": 1.5064125793926963e-05,
+        "p99": 2.2964359301163385e-05,
+        "max": 2.605400893692027e-05,
+        "worst_index": 159
+      },
+      "outside_max": 0.0,
+      "failure": 0
+    },
+    {
+      "mode": "state64",
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "error": {
+        "n": 352,
+        "invalid": 0,
+        "mean": 2.75091362414864e-06,
+        "rmse": 5.927850252866333e-06,
+        "p50": 7.610493733141846e-08,
+        "p95": 1.4910203564085223e-05,
+        "p99": 2.2981966189859536e-05,
+        "max": 2.605400893692027e-05,
+        "worst_index": 159
+      },
+      "outside_max": 0.0,
+      "failure": 0
+    },
+    {
+      "mode": "world64",
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "error": {
+        "n": 352,
+        "invalid": 0,
+        "mean": 2.7455570656747757e-06,
+        "rmse": 5.91790098335816e-06,
+        "p50": 4.0980490118100405e-08,
+        "p95": 1.5214540744360929e-05,
+        "p99": 2.2981000085059922e-05,
+        "max": 2.570241650104988e-05,
+        "worst_index": 159
+      },
+      "outside_max": 0.0,
+      "failure": 0
+    }
+  ],
+  "reference": {
+    "key": "ac60968cc2698a9e25c91943a8be40872a3514deeca5773031330df794b27b40",
+    "seconds": 2.2347586657851934,
+    "invalid": 0,
+    "nfev": 405452,
+    "n": 352,
+    "tight": false,
+    "g": 0.0
+  },
+  "tight": {
+    "key": "ad00b5c8af8dd3a90991ea804998afa7f10912359519f679c375b28a28d296ba",
+    "seconds": 0.19081775657832623,
+    "invalid": 0,
+    "nfev": 9292,
+    "n": 44,
+    "tight": true,
+    "g": 0.0
+  },
+  "convergence": {
+    "n": 44,
+    "invalid": 0,
+    "mean": 1.70886711822653e-14,
+    "rmse": 1.1088419514966803e-13,
+    "p50": 8.990112176796619e-18,
+    "p95": 2.1078159610673307e-15,
+    "p99": 4.2317975743208177e-13,
+    "max": 7.3545797468611e-13,
+    "worst_index": 35
+  }
+}

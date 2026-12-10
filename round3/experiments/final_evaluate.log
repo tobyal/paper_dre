@@ -1,0 +1,13 @@
+[research/round3-20261210 8880e5f] Lock round3 selection before fresh heldout evaluation
+ 1 file changed, 52 insertions(+)
+ create mode 100644 round3/experiments/final_selection.json
+{"run_id": "8072a56504077afa-a0.05-e3-s0-gpu-heldout-heldout", "status": "KEEP_ACCURACY_POSITION", "p99": 2.967755727851307e-06, "max": 3.591296668144397e-06, "bad_groups": 0}
+{"run_id": "8072a56504077afa-a0.1-e-1-s0-gpu-heldout-heldout", "status": "KEEP_ACCURACY_POSITION", "p99": 2.471032396004367e-05, "max": 4.082894760690402e-05, "bad_groups": 0}
+{"run_id": "8072a56504077afa-a0.05-e-1-s0-gpu-heldout-heldout", "status": "KEEP_ACCURACY_POSITION", "p99": 3.1685334437716747e-06, "max": 5.585643631595149e-06, "bad_groups": 0}
+FRESH HELDOUT True []
+HELDOUT SEQUENCE sparse 100 {'n': 100, 'invalid': 0, 'mean': 3.565912172991804e-09, 'rmse': 1.3455911856257556e-08, 'p50': 0.0, 'p95': 1.5539231576840103e-08, 'p99': 6.871828229216441e-08, 'max': 7.735589567528117e-08, 'worst_index': 29}
+HELDOUT SEQUENCE sparse 1000 {'n': 100, 'invalid': 0, 'mean': 3.454738378407038e-08, 'rmse': 4.6637540221018943e-08, 'p50': 2.6255988275946003e-08, 'p95': 8.363177273216207e-08, 'p99': 1.2804385875198298e-07, 'max': 1.7203213529421608e-07, 'worst_index': 14}
+HELDOUT SEQUENCE cluster 100 {'n': 100, 'invalid': 0, 'mean': 1.1387542995694915e-06, 'rmse': 6.597755525378177e-06, 'p50': 4.6484813704221795e-08, 'p95': 3.437300415010526e-06, 'p99': 1.8106379726990658e-05, 'max': 6.275191700871492e-05, 'worst_index': 60}
+HELDOUT SEQUENCE cluster 1000 {'n': 100, 'invalid': 0, 'mean': 0.05181647205116731, 'rmse': 0.10918482339723919, 'p50': 1.734617544048446e-07, 'p95': 0.28753965888597005, 'p99': 0.3625185443904656, 'max': 0.41512375588291084, 'worst_index': 84}
+HELDOUT SEQUENCE reversal 100 {'n': 100, 'invalid': 0, 'mean': 3.700247035276075e-08, 'rmse': 5.571611959828909e-08, 'p50': 2.5103384571951692e-08, 'p95': 1.407191765840764e-07, 'p99': 1.6540715728812366e-07, 'max': 1.6696198768743756e-07, 'worst_index': 27}
+HELDOUT SEQUENCE reversal 1000 {'n': 100, 'invalid': 0, 'mean': 1.3905014947491406e-07, 'rmse': 1.831930930323927e-07, 'p50': 1.235988432932466e-07, 'p95': 3.86750092084662e-07, 'p99': 4.5335979868850066e-07, 'max': 4.854897950214247e-07, 'worst_index': 72}

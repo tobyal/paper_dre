@@ -1,0 +1,332 @@
+[
+  {
+    "driver_version": 3,
+    "family": "sparse",
+    "seed": 202612107,
+    "count": 100,
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "reverse": {
+      "n": 4096,
+      "invalid": 0,
+      "mean": 7.007344038160545e-09,
+      "rmse": 1.9158790217082016e-08,
+      "p50": 0.0,
+      "p95": 5.230436988780308e-08,
+      "p99": 7.884171830465022e-08,
+      "max": 1.437866736849181e-07,
+      "worst_index": 2157
+    },
+    "reference": {
+      "metadata": {
+        "key": "e1775a4e32414f6a3c27f2cf926687b17b3dce10efd1c64cfeec5a2dfa8f8ec8",
+        "n": 100,
+        "count": 100,
+        "tight": false,
+        "workers": 8,
+        "seconds": 0.28507243283092976,
+        "invalid": 0
+      },
+      "error": {
+        "n": 100,
+        "invalid": 0,
+        "mean": 3.565912172991804e-09,
+        "rmse": 1.3455911856257556e-08,
+        "p50": 0.0,
+        "p95": 1.5539231576840103e-08,
+        "p99": 6.871828229216441e-08,
+        "max": 7.735589567528117e-08,
+        "worst_index": 29
+      }
+    },
+    "invalid": 0,
+    "invalid_forward": 0,
+    "invalid_reverse": 0
+  },
+  {
+    "driver_version": 3,
+    "family": "sparse",
+    "seed": 202612107,
+    "count": 1000,
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "reverse": {
+      "n": 4096,
+      "invalid": 0,
+      "mean": 6.010582750809338e-08,
+      "rmse": 2.128762927837604e-07,
+      "p50": 4.700691819901273e-08,
+      "p95": 1.3024637294965132e-07,
+      "p99": 2.0577026020482428e-07,
+      "max": 1.1525931984688155e-05,
+      "worst_index": 958
+    },
+    "reference": {
+      "metadata": {
+        "key": "d92fcfe5b8ad7250bf3fbba943afe106b9fdf99a7fa7ff9931f71d15b0ddca49",
+        "n": 100,
+        "count": 1000,
+        "tight": false,
+        "workers": 8,
+        "seconds": 1.8216824289411306,
+        "invalid": 0
+      },
+      "error": {
+        "n": 100,
+        "invalid": 0,
+        "mean": 3.454738378407038e-08,
+        "rmse": 4.6637540221018943e-08,
+        "p50": 2.6255988275946003e-08,
+        "p95": 8.363177273216207e-08,
+        "p99": 1.2804385875198298e-07,
+        "max": 1.7203213529421608e-07,
+        "worst_index": 14
+      }
+    },
+    "invalid": 0,
+    "invalid_forward": 0,
+    "invalid_reverse": 0
+  },
+  {
+    "driver_version": 3,
+    "family": "cluster",
+    "seed": 202612107,
+    "count": 100,
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "reverse": {
+      "n": 4096,
+      "invalid": 0,
+      "mean": 4.3155451251575355e-05,
+      "rmse": 0.000944596922273822,
+      "p50": 4.812327712214005e-08,
+      "p95": 1.7388236486599726e-05,
+      "p99": 0.0002888624715468048,
+      "max": 0.04015962560727382,
+      "worst_index": 3646
+    },
+    "reference": {
+      "metadata": {
+        "key": "ff6529e1b29f126d258c18a692d9c919d8f72d03e476f8b8b282dde75a1c6ab4",
+        "n": 100,
+        "count": 100,
+        "tight": false,
+        "workers": 8,
+        "seconds": 11.372504223138094,
+        "invalid": 0
+      },
+      "error": {
+        "n": 100,
+        "invalid": 0,
+        "mean": 1.1387542995694915e-06,
+        "rmse": 6.597755525378177e-06,
+        "p50": 4.6484813704221795e-08,
+        "p95": 3.437300415010526e-06,
+        "p99": 1.8106379726990658e-05,
+        "max": 6.275191700871492e-05,
+        "worst_index": 60
+      }
+    },
+    "invalid": 0,
+    "invalid_forward": 0,
+    "invalid_reverse": 0
+  },
+  {
+    "driver_version": 3,
+    "family": "cluster",
+    "seed": 202612107,
+    "count": 1000,
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "reverse": {
+      "n": 4096,
+      "invalid": 0,
+      "mean": 0.04002359564988475,
+      "rmse": 0.08594882129760159,
+      "p50": 1.8920873506167205e-07,
+      "p95": 0.21328924042101394,
+      "p99": 0.30873551319636083,
+      "max": 0.4431675811385656,
+      "worst_index": 1790
+    },
+    "reference": {
+      "metadata": {
+        "key": "aa812003d3c7bb1c4feaf6cc2639c35900e8426dfd4bdd885948a7e92fe31b7d",
+        "n": 100,
+        "count": 1000,
+        "tight": false,
+        "workers": 8,
+        "seconds": 118.41326214186847,
+        "invalid": 0
+      },
+      "error": {
+        "n": 100,
+        "invalid": 0,
+        "mean": 0.05181647205116731,
+        "rmse": 0.10918482339723919,
+        "p50": 1.734617544048446e-07,
+        "p95": 0.28753965888597005,
+        "p99": 0.3625185443904656,
+        "max": 0.41512375588291084,
+        "worst_index": 84
+      }
+    },
+    "invalid": 0,
+    "invalid_forward": 0,
+    "invalid_reverse": 0
+  },
+  {
+    "driver_version": 3,
+    "family": "reversal",
+    "seed": 202612107,
+    "count": 100,
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "reverse": {
+      "n": 4096,
+      "invalid": 0,
+      "mean": 7.606430571298688e-08,
+      "rmse": 1.0902789417174678e-07,
+      "p50": 5.491903757498127e-08,
+      "p95": 2.2967344384509185e-07,
+      "p99": 3.111701455366426e-07,
+      "max": 4.540422026930559e-07,
+      "worst_index": 2639
+    },
+    "reference": {
+      "metadata": {
+        "key": "58f99c73160c081a1d63ab1faf1634c560dabbe49e687e105e1a210a09b8748d",
+        "n": 100,
+        "count": 100,
+        "tight": false,
+        "workers": 8,
+        "seconds": 2.1898622643202543,
+        "invalid": 0
+      },
+      "error": {
+        "n": 100,
+        "invalid": 0,
+        "mean": 3.700247035276075e-08,
+        "rmse": 5.571611959828909e-08,
+        "p50": 2.5103384571951692e-08,
+        "p95": 1.407191765840764e-07,
+        "p99": 1.6540715728812366e-07,
+        "max": 1.6696198768743756e-07,
+        "worst_index": 27
+      }
+    },
+    "invalid": 0,
+    "invalid_forward": 0,
+    "invalid_reverse": 0
+  },
+  {
+    "driver_version": 3,
+    "family": "reversal",
+    "seed": 202612107,
+    "count": 1000,
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "reverse": {
+      "n": 4096,
+      "invalid": 0,
+      "mean": 2.7908970767415394e-07,
+      "rmse": 3.625219899956545e-07,
+      "p50": 2.637033913661931e-07,
+      "p95": 6.958681267338805e-07,
+      "p99": 8.890359679049567e-07,
+      "max": 1.1408946299104745e-06,
+      "worst_index": 3153
+    },
+    "reference": {
+      "metadata": {
+        "key": "92dc67ee91e82e9a61df036c74bfcd5677e558fa2d0cfca940956dd40d753516",
+        "n": 100,
+        "count": 1000,
+        "tight": false,
+        "workers": 8,
+        "seconds": 23.045700209215283,
+        "invalid": 0
+      },
+      "error": {
+        "n": 100,
+        "invalid": 0,
+        "mean": 1.3905014947491406e-07,
+        "rmse": 1.831930930323927e-07,
+        "p50": 1.235988432932466e-07,
+        "p95": 3.86750092084662e-07,
+        "p99": 4.5335979868850066e-07,
+        "max": 4.854897950214247e-07,
+        "worst_index": 72
+      }
+    },
+    "invalid": 0,
+    "invalid_forward": 0,
+    "invalid_reverse": 0
+  }
+]

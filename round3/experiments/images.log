@@ -1,0 +1,69 @@
+single 512 4 official_mask 0.14368
+single 512 4 original_unmasked 0.18656
+single 512 4 mixed 0.797856
+single 512 4 selected 203.832064
+single 512 4 bernstein_mixed 1.183584
+single 512 16 official_mask 0.523168
+single 512 16 original_unmasked 0.687968
+single 512 16 mixed 3.015712
+single 512 16 selected 546.27232
+single 512 16 bernstein_mixed 4.70048
+cross 512 4 official_mask 0.249856
+cross 512 4 original_unmasked 0.359456
+cross 512 4 mixed 1.575296
+cross 512 4 selected 292.513792
+cross 512 4 bernstein_mixed 2.49632
+cross 512 16 official_mask 0.982336
+cross 512 16 original_unmasked 1.505536
+cross 512 16 mixed 6.340352
+cross 512 16 selected 1673.558784
+cross 512 16 bernstein_mixed 10.010144
+random20 512 4 official_mask 2.48368
+random20 512 4 original_unmasked 4.490432
+random20 512 4 mixed 23.734272
+random20 512 4 selected 2959.190144
+random20 512 4 bernstein_mixed 33.71152
+random20 512 16 official_mask 9.95504
+random20 512 16 original_unmasked 17.957664
+random20 512 16 mixed 81.776096
+random20 512 16 selected 11536.412992
+random20 512 16 bernstein_mixed 151.032352
+random100 512 4 official_mask 24.820768
+random100 512 4 original_unmasked 45.541216
+random100 512 4 mixed 275.751296
+random100 512 4 selected 17712.187584
+random100 512 4 bernstein_mixed 491.453184
+random100 512 16 official_mask 99.567744
+random100 512 16 original_unmasked 182.228256
+random100 512 16 mixed 1072.04544
+random100 512 16 selected 70740.956608
+random100 512 16 bernstein_mixed 1965.044704
+zoom 512 4 official_mask 0.876704
+zoom 512 4 original_unmasked 0.870016
+zoom 512 4 mixed 0.875936
+zoom 512 4 selected 0.922432
+zoom 512 4 bernstein_mixed 0.918144
+zoom 512 16 official_mask 3.508672
+zoom 512 16 original_unmasked 3.508768
+zoom 512 16 mixed 3.49408
+zoom 512 16 selected 3.492096
+zoom 512 16 bernstein_mixed 3.499616
+1080p single official_mask 3.389344
+1080p single original_unmasked 4.84016
+1080p single mixed 21.744192
+1080p single selected 5910.305632
+1080p single bernstein_mixed 31.513568
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/scripts/images.py", line 66, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/scripts/images.py", line 62, in main
+    m,_,_=r.render(scene,label,s,1920,1080,16,a,e);rows.append(m);print('1080p',scene,label,m['device_ms'],flush=True)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/render/runner.py", line 135, in render
+    self.ctx.finish();valid_timer=all(0<q<4294967295 for q in queries);device=sum(queries)/1e6 if valid_timer else None;compute=time.perf_counter()-t;t=time.perf_counter();rgb,field=self.read();read_s=time.perf_counter()-t;t=time.perf_counter()
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/render/runner.py", line 130, in read
+    if self.ctx.error!='GL_NO_ERROR' or not all(np.isfinite(a).all() for a in arrays) or not np.any(arrays[1][:,:,:2]!=0):raise RuntimeError('Render GPU execution failed: GL, finite-output or nonzero-field check')
+RuntimeError: Render GPU execution failed: GL, finite-output or nonzero-field check

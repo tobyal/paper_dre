@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "source_commit": "b789e01fc1064de250661e905473c1a9a0e8a9cf",
+  "path": "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/.repro_check",
+  "environment": "Fresh detached worktree, same project virtualenv and GPU; no independent binary environment claimed",
+  "archive_sha256": "3c962f346bd8fa2c9fc671fd480f4036e485172c8c0b8d2a92c3c6d87721eeb1",
+  "commands": [
+    {
+      "command": [
+        "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/bin/python",
+        "-m",
+        "round3.scripts.verify_frozen"
+      ],
+      "returncode": 0,
+      "seconds": 1.0421468261629343,
+      "log": "experiments/clean_repro_0.log",
+      "sha256": "c910bd195eb0f81fe118e32760f6c29bb0c738bd9fcc92038a04f396b45f4b79"
+    },
+    {
+      "command": [
+        "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests",
+        "candidate_tests",
+        "round2/tests",
+        "round3/tests"
+      ],
+      "returncode": 0,
+      "seconds": 34.798662981018424,
+      "log": "experiments/clean_repro_1.log",
+      "sha256": "5a20ff7fcfea199e1dcf7764e181803680e2faf10dfc0bc748e071bfc28ac5de"
+    },
+    {
+      "command": [
+        "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/bin/python",
+        "-m",
+        "round3.scripts.reproduce_best",
+        "--suite",
+        "smoke",
+        "--split",
+        "validation"
+      ],
+      "returncode": 0,
+      "seconds": 2.7066841442137957,
+      "log": "experiments/clean_repro_2.log",
+      "sha256": "cb2d34e5cd697d8e372de412f95e9104c63eb8f446886928ed47bad03d7f8024"
+    },
+    {
+      "command": [
+        "/mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/bin/python",
+        "-m",
+        "round3.scripts.reproduce_best",
+        "--suite",
+        "standard",
+        "--split",
+        "validation"
+      ],
+      "returncode": 0,
+      "seconds": 104.32500976137817,
+      "log": "experiments/clean_repro_3.log",
+      "sha256": "a935d3d3aec123d1ab3e55a6c8d932ab4ac5d18f3540b3cbba3483207ba42dad"
+    }
+  ],
+  "git_status": "",
+  "verified_import_paths": {
+    "round3": "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/.repro_check/round3",
+    "base": "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/.repro_check"
+  }
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "scope": "Fresh heldout local numerical gates",
+    "passed": true,
+    "reasons": []
+  },
+  {
+    "scope": "Speed challenge against same precision/model/alpha",
+    "threshold": 1.5,
+    "rows": [
+      {
+        "workload": "active",
+        "n": 1048576,
+        "precision": "mixed",
+        "speedup": 1.0179063360881542
+      },
+      {
+        "workload": "active",
+        "n": 1048576,
+        "precision": "world64",
+        "speedup": 1.0032036240827897
+      },
+      {
+        "workload": "mixed_lengths",
+        "n": 1048576,
+        "precision": "mixed",
+        "speedup": 0.9872197779174523
+      },
+      {
+        "workload": "mixed_lengths",
+        "n": 1048576,
+        "precision": "world64",
+        "speedup": 0.9886326006768957
+      },
+      {
+        "workload": "compact_mixed",
+        "n": 1048576,
+        "precision": "mixed",
+        "speedup": 1.0231971759959657
+      },
+      {
+        "workload": "compact_mixed",
+        "n": 1048576,
+        "precision": "world64",
+        "speedup": 1.0088149446292551
+      },
+      {
+        "workload": "spatial_sorted",
+        "n": 1048576,
+        "precision": "mixed",
+        "speedup": 1.0569422776911077
+      },
+      {
+        "workload": "spatial_sorted",
+        "n": 1048576,
+        "precision": "world64",
+        "speedup": 1.02830019103674
+      },
+      {
+        "workload": "spatial_shuffled",
+        "n": 1048576,
+        "precision": "mixed",
+        "speedup": 1.0215755143000502
+      },
+      {
+        "workload": "spatial_shuffled",
+        "n": 1048576,
+        "precision": "world64",
+        "speedup": 1.008206335880041
+      },
+      {
+        "workload": "near_axis",
+        "n": 1048576,
+        "precision": "mixed",
+        "speedup": 0.9832402234636872
+      },
+      {
+        "workload": "near_axis",
+        "n": 1048576,
+        "precision": "world64",
+        "speedup": 0.9776630489376844
+      }
+    ]
+  },
+  {
+    "scope": "Continuous Bernstein physical-design gain",
+    "status": "Inherited Round 2 evidence, no new optimization"
+  },
+  {
+    "scope": "Global exact area/reversibility",
+    "status": "NOT CERTIFIED; excluded ill-conditioned geometry and long-sequence errors disclosed"
+  }
+]

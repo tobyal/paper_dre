@@ -1,0 +1,210 @@
+{
+  "run_id": "8072a56504077afa-a0.2-e-1-s0-gpu-quick-development",
+  "hypothesis": "C01",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0,
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true,
+    "state": "float64",
+    "io": "float64"
+  },
+  "alpha": 0.2,
+  "events": -1,
+  "solver": 0,
+  "backend": "gpu",
+  "dtype": "float64",
+  "suite": "quick",
+  "split": "development",
+  "mask": false,
+  "reference": {
+    "key": "7b36f8ad78aafb0e173f404b9a5c6a8deea43ff7a812f6455a4b2b6916b846ea",
+    "seconds": 31.92621310427785,
+    "invalid": 0,
+    "nfev": 3212644,
+    "n": 2816,
+    "tight": false,
+    "g": 0.0
+  },
+  "input_signature": "fe430307ad0add9b09892d49c8cf2cdfa28eba908d936a96cbe6271ed8a4e522",
+  "runtime_seconds": 0.023748213425278664,
+  "error_solver": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 3.2264185755084086e-05,
+    "rmse": 7.570572385065611e-05,
+    "p50": 4.052576420673759e-07,
+    "p95": 0.00019351001874892313,
+    "p99": 0.00030725181371425107,
+    "max": 0.00040581466310948914,
+    "worst_index": 511
+  },
+  "violations": [
+    {
+      "region": "core",
+      "length": 14.0,
+      "p99": 0.0002392888244783377,
+      "max": 0.00025392395479572174
+    },
+    {
+      "region": "core",
+      "length": 30.0,
+      "p99": 0.00024177641005457818,
+      "max": 0.000242630743046267
+    },
+    {
+      "region": "core",
+      "length": 70.0,
+      "p99": 0.00022943517639695507,
+      "max": 0.0002343980994255762
+    },
+    {
+      "region": "core",
+      "length": 150.0,
+      "p99": 0.00028543004721385824,
+      "max": 0.00029103047718944747
+    },
+    {
+      "region": "near_axis",
+      "length": 30.0,
+      "p99": 0.0002675144350801324,
+      "max": 0.0002712993469866183
+    },
+    {
+      "region": "near_axis",
+      "length": 70.0,
+      "p99": 0.00030001962388836865,
+      "max": 0.00030587101064999785
+    },
+    {
+      "region": "near_axis",
+      "length": 150.0,
+      "p99": 0.0002997100949502528,
+      "max": 0.0003005004748614027
+    },
+    {
+      "region": "capsule_end",
+      "length": 30.0,
+      "p99": 0.00025302394063651346,
+      "max": 0.00026401003079318816
+    },
+    {
+      "region": "capsule_end",
+      "length": 70.0,
+      "p99": 0.00028159380652459403,
+      "max": 0.0003024888106959448
+    },
+    {
+      "region": "capsule_end",
+      "length": 150.0,
+      "p99": 0.0002524080060768418,
+      "max": 0.00025500224260687404
+    },
+    {
+      "region": "exit",
+      "length": 30.0,
+      "p99": 0.0002330566259918052,
+      "max": 0.0002558627365335927
+    },
+    {
+      "region": "exit",
+      "length": 70.0,
+      "p99": 0.0002900265323031736,
+      "max": 0.0003041423969395292
+    },
+    {
+      "region": "stagnation",
+      "length": 30.0,
+      "p99": 0.00031476706658460695,
+      "max": 0.0003148631522433197
+    },
+    {
+      "region": "stagnation",
+      "length": 70.0,
+      "p99": 0.0003707271023160035,
+      "max": 0.0003714888905198793
+    },
+    {
+      "region": "stagnation",
+      "length": 150.0,
+      "p99": 0.0004019031668230306,
+      "max": 0.00040581466310948914
+    },
+    {
+      "region": "scale_rotation",
+      "length": 14.0,
+      "p99": 0.00022419660677285483,
+      "max": 0.00022795154304952535
+    },
+    {
+      "region": "scale_rotation",
+      "length": 30.0,
+      "p99": 0.00023650406306843124,
+      "max": 0.00023817922243764294
+    },
+    {
+      "region": "scale_rotation",
+      "length": 70.0,
+      "p99": 0.00022586236099828076,
+      "max": 0.000245717007552556
+    }
+  ],
+  "status": "REJECT_POSITION",
+  "steps": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 16.7734375,
+    "rmse": 34.81422898432087,
+    "p50": 4.0,
+    "p95": 87.5,
+    "p99": 149.0,
+    "max": 194.0,
+    "worst_index": 511
+  },
+  "skipped_distance": {
+    "n": 2816,
+    "invalid": 0,
+    "mean": 9.87666904122277,
+    "rmse": 31.684723049554012,
+    "p50": 0.0,
+    "p95": 70.00000022403871,
+    "p99": 150.0000028619431,
+    "max": 150.0000074130505,
+    "worst_index": 1135
+  },
+  "refinement_count": 0,
+  "fallback": 0,
+  "step_failure": 0,
+  "source_signature": "aeeeeb718e560274ef5fa9cfc5b992db8341e586db580ba3b05997b7233fb3e3",
+  "commit": "91aaf3893bc543c176d91ae157877aaa08751fe0",
+  "generated_source_sha256": "f713f9aba376cb08037702aed971334b58bbcf3e135c4986371c2da222c0a20b",
+  "implementation_hashes": {
+    "solvers/core.glsl": "aeeeeb718e560274ef5fa9cfc5b992db8341e586db580ba3b05997b7233fb3e3",
+    "solvers/runtime.py": "a5581f7d34c97a08a3c9c9bce4ccf974603b765f2853e83b7992e10f7819fd48",
+    "gpu/runner.py": "29b104758cc386eeb15684813a2971639992f65f854c8abf77eb63729187d062"
+  },
+  "outside_leakage": {
+    "n": 850,
+    "invalid": 0,
+    "mean": 0.0,
+    "rmse": 0.0,
+    "p50": 0.0,
+    "p95": 0.0,
+    "p99": 0.0,
+    "max": 0.0,
+    "worst_index": 0
+  },
+  "worst_input": [
+    1.223509207193274e-05,
+    1.0149537047254853e-05,
+    1.0,
+    0.0,
+    115.4480972290039,
+    95.76918029785156,
+    0.0,
+    0.0
+  ],
+  "worst_region": "stagnation"
+}

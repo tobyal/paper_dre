@@ -1,0 +1,61 @@
+scene	method	width	height	spp	device_ms	offline_seconds	finite	status	candidate_applied	invalid_field_pixels	behavior_vs_original_unmasked
+single	official_mask	512	512	4	0.14368	0.4434864781796932	True	COMPLETE	True	0	"{""global_ssim"": 0.9396656849422425, ""mse"": 0.012705802917480469, ""psnr"": 18.959978853862857}"
+single	original_unmasked	512	512	4	0.18656	0.43551719188690186	True	COMPLETE	True	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+single	mixed	512	512	4	0.797856	0.3672980759292841	True	COMPLETE	True	0	"{""global_ssim"": 0.8056985497021447, ""mse"": 0.04106616973876953, ""psnr"": 13.86515802110802}"
+single	selected	512	512	4	203.832064	0.5949323624372482	True	COMPLETE	True	0	"{""global_ssim"": 0.8056884154366162, ""mse"": 0.04106903076171875, ""psnr"": 13.864855464719925}"
+single	bernstein_mixed	512	512	4	1.183584	0.43220106326043606	True	COMPLETE	True	0	"{""global_ssim"": 0.8119515975121865, ""mse"": 0.039786338806152344, ""psnr"": 14.002660233929845}"
+single	official_mask	512	512	16	0.523168	0.42771438881754875	True	COMPLETE	True	0	"{""global_ssim"": 0.9557141844880548, ""mse"": 0.00902828574180603, ""psnr"": 20.44394704121769}"
+single	original_unmasked	512	512	16	0.687968	0.5199473388493061	True	COMPLETE	True	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+single	mixed	512	512	16	3.015712	0.47313329204916954	True	COMPLETE	True	0	"{""global_ssim"": 0.8273140261794475, ""mse"": 0.03526216745376587, ""psnr"": 14.52690996509756}"
+single	selected	512	512	16	546.27232	1.00860601849854	True	COMPLETE	True	0	"{""global_ssim"": 0.8273136304896751, ""mse"": 0.03526245057582855, ""psnr"": 14.526875095472466}"
+single	bernstein_mixed	512	512	16	4.70048	0.4594761189073324	True	COMPLETE	True	0	"{""global_ssim"": 0.8323638827811994, ""mse"": 0.03428693115711212, ""psnr"": 14.648713845606284}"
+cross	official_mask	512	512	4	0.249856	0.4748265687376261	True	COMPLETE	True	0	"{""global_ssim"": 0.9760956802387137, ""mse"": 0.00446591479703784, ""psnr"": 23.500895668734678}"
+cross	original_unmasked	512	512	4	0.359456	0.4870727639645338	True	COMPLETE	True	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+cross	mixed	512	512	4	1.575296	0.4788364917039871	True	COMPLETE	True	0	"{""global_ssim"": 0.9179120760644209, ""mse"": 0.015334644354879856, ""psnr"": 18.14326291836974}"
+cross	selected	512	512	4	292.513792	0.7733003851026297	True	COMPLETE	True	0	"{""global_ssim"": 0.9179150504193646, ""mse"": 0.015334091149270535, ""psnr"": 18.143419595284886}"
+cross	bernstein_mixed	512	512	4	2.49632	0.4922019224613905	True	COMPLETE	True	0	"{""global_ssim"": 0.9215562336060702, ""mse"": 0.014652286656200886, ""psnr"": 18.34094593420784}"
+cross	official_mask	512	512	16	0.982336	0.43256274051964283	True	COMPLETE	True	0	"{""global_ssim"": 0.978595024373201, ""mse"": 0.003976917359977961, ""psnr"": 24.00453433524568}"
+cross	original_unmasked	512	512	16	1.505536	0.45788426883518696	True	COMPLETE	True	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+cross	mixed	512	512	16	6.340352	0.4551496598869562	True	COMPLETE	True	0	"{""global_ssim"": 0.9214631226764037, ""mse"": 0.014590270817279816, ""psnr"": 18.359366468756594}"
+cross	selected	512	512	16	1673.558784	2.202679695561528	True	COMPLETE	True	0	"{""global_ssim"": 0.9214606597629472, ""mse"": 0.014590741135179996, ""psnr"": 18.35922647603178}"
+cross	bernstein_mixed	512	512	16	10.010144	0.44366515055298805	True	COMPLETE	True	0	"{""global_ssim"": 0.9250614515634571, ""mse"": 0.01392113883048296, ""psnr"": 18.56325235446438}"
+random20	official_mask	512	512	4	2.48368	0.5213304907083511	True	COMPLETE	True	0	"{""global_ssim"": 0.8892697234624092, ""mse"": 0.01809527538716793, ""psnr"": 17.424348030936464}"
+random20	original_unmasked	512	512	4	4.490432	0.5521738082170486	True	COMPLETE	True	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+random20	mixed	512	512	4	23.734272	0.6166343688964844	True	COMPLETE	True	0	"{""global_ssim"": 0.6861713736650197, ""mse"": 0.05129210650920868, ""psnr"": 12.899494645813645}"
+random20	selected	512	512	4	2959.190144	3.535064684227109	True	COMPLETE	True	0	"{""global_ssim"": 0.6861554290870203, ""mse"": 0.05129459127783775, ""psnr"": 12.899284263507184}"
+random20	bernstein_mixed	512	512	4	33.71152	0.5889169201254845	True	COMPLETE	True	0	"{""global_ssim"": 0.693584262370449, ""mse"": 0.0500979870557785, ""psnr"": 13.001797237960375}"
+random20	official_mask	512	512	16	9.95504	0.6102917920798063	True	COMPLETE	True	0	"{""global_ssim"": 0.8960276162017362, ""mse"": 0.016789356246590614, ""psnr"": 17.74965955673343}"
+random20	original_unmasked	512	512	16	17.957664	0.6065337620675564	True	COMPLETE	True	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+random20	mixed	512	512	16	81.776096	0.6657623704522848	True	COMPLETE	True	0	"{""global_ssim"": 0.6927158648600298, ""mse"": 0.04962600767612457, ""psnr"": 13.042906616144748}"
+random20	selected	512	512	16	11536.412992	12.170671356841922	True	COMPLETE	True	0	"{""global_ssim"": 0.6927225190121762, ""mse"": 0.04962493106722832, ""psnr"": 13.043000834961969}"
+random20	bernstein_mixed	512	512	16	151.032352	0.7454284019768238	True	COMPLETE	True	0	"{""global_ssim"": 0.7003153427699903, ""mse"": 0.048410121351480484, ""psnr"": 13.150638286953571}"
+random100	official_mask	512	512	4	24.820768	0.6218708045780659	True	COMPLETE	True	0	"{""global_ssim"": 0.6960036753614801, ""mse"": 0.04357728362083435, ""psnr"": 13.607398448848539}"
+random100	original_unmasked	512	512	4	45.541216	0.5965472869575024	True	COMPLETE	True	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+random100	mixed	512	512	4	275.751296	0.8329398669302464	True	COMPLETE	True	0	"{""global_ssim"": 0.42579646450103437, ""mse"": 0.0823717787861824, ""psnr"": 10.84221555496438}"
+random100	selected	512	512	4	17712.187584	18.421618171036243	True	COMPLETE	True	0	"{""global_ssim"": 0.42588294098083407, ""mse"": 0.08235826343297958, ""psnr"": 10.842928192835537}"
+random100	bernstein_mixed	512	512	4	491.453184	1.110759636387229	True	COMPLETE	True	0	"{""global_ssim"": 0.43367558767775416, ""mse"": 0.08118590712547302, ""psnr"": 10.905193523946444}"
+random100	official_mask	512	512	16	99.567744	0.7336654607206583	True	COMPLETE	True	0	"{""global_ssim"": 0.7232638769774608, ""mse"": 0.03801770508289337, ""psnr"": 14.20014102618312}"
+random100	original_unmasked	512	512	16	182.228256	0.8549661301076412	True	COMPLETE	True	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+random100	mixed	512	512	16	1072.04544	1.8010050375014544	True	COMPLETE	True	0	"{""global_ssim"": 0.44337239307112863, ""mse"": 0.07651518285274506, ""psnr"": 11.162523795533229}"
+random100	selected	512	512	16	70740.956608	71.90539907850325	True	COMPLETE	True	0	"{""global_ssim"": 0.4433882639003433, ""mse"": 0.07651300728321075, ""psnr"": 11.162647280996001}"
+random100	bernstein_mixed	512	512	16	1965.044704	2.748138824477792	True	COMPLETE	True	0	"{""global_ssim"": 0.4514606054365188, ""mse"": 0.07542695850133896, ""psnr"": 11.224734043179524}"
+zoom	official_mask	512	512	4	0.876704	0.39049760065972805	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+zoom	original_unmasked	512	512	4	0.870016	0.3945940434932709	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+zoom	mixed	512	512	4	0.875936	0.39892221987247467	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+zoom	selected	512	512	4	0.922432	0.40308365039527416	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+zoom	bernstein_mixed	512	512	4	0.918144	0.39969595335423946	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+zoom	official_mask	512	512	16	3.508672	0.4087549317628145	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+zoom	original_unmasked	512	512	16	3.508768	0.4587043523788452	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+zoom	mixed	512	512	16	3.49408	0.4121982045471668	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+zoom	selected	512	512	16	3.492096	0.4121649172157049	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+zoom	bernstein_mixed	512	512	16	3.499616	0.403115825727582	True	COMPLETE	False	0	"{""global_ssim"": 1.0, ""mse"": 0.0, ""psnr"": Infinity}"
+single	official_mask	1920	1080	16	3.389344	3.538709769025445	True	COMPLETE	True	0	NA
+single	original_unmasked	1920	1080	16	4.84016	3.7328571509569883	True	COMPLETE	True	0	NA
+single	mixed	1920	1080	16	21.744192	3.2957720793783665	True	COMPLETE	True	0	NA
+single	selected	1920	1080	16	5910.305632	8.866321235895157	True	COMPLETE	True	0	NA
+single	bernstein_mixed	1920	1080	16	31.513568	2.860295780003071	True	COMPLETE	True	0	NA
+zoom	official_mask	1920	1080	16	24.91984	3.5051076654344797	False	FAILED_NONFINITE_CONTROL	False	2	NA
+zoom	original_unmasked	1920	1080	16	24.899648	3.2141952123492956	False	FAILED_NONFINITE_CONTROL	False	2	NA
+zoom	mixed	1920	1080	16	24.892832	3.156691877171397	False	FAILED_NONFINITE_CONTROL	False	2	NA
+zoom	selected	1920	1080	16	24.924096	2.915644571185112	False	FAILED_NONFINITE_CONTROL	False	2	NA
+zoom	bernstein_mixed	1920	1080	16	24.913216	3.835669670253992	False	FAILED_NONFINITE_CONTROL	False	2	NA

@@ -49,12 +49,12 @@ def main():
     (ROOT/'experiments/paired_identity_audit.json').write_text(json.dumps(dict(purpose='Post-selection analytical audit, never used for selection or changed acceptance',basis='Each quantized stroke is paired with its exact endpoint-reversed stroke and equal radius. Unique continuous flow maps compose to identity.',rows=identity),indent=2));tsv('paired_identity.tsv',identity)
     tsv('images.tsv',[dict(scene=r['scene'],method=r['method'],width=r['width'],height=r['height'],spp=r['spp'],device_ms=r['device_ms'],offline_seconds=r['offline_seconds'],finite=r['finite'],status=r.get('status','COMPLETE'),candidate_applied=r.get('candidate_applied'),invalid_field_pixels=r.get('invalid_field_pixels',0),behavior_vs_original_unmasked=r.get('behavior_vs_original_unmasked')) for r in images]);tsv('reference_images.tsv',crops)
     local=[]
-    for label,s,a in [('C1 mixed',method(),.1),('C1 state64',method('state64'),.1),('C1 world64',method('world64'),.05),('Bern mixed',method('mixed','bernstein'),.05),('Bern world64',method('world64','bernstein'),.05)]:
+    for label,s,a in [('C1 mixed',method(),.1),('C1 state64',method('state64'),.1),('C1 world64',method('world64'),.1),('C1 world64',method('world64'),.05),('Bern mixed',method('mixed','bernstein'),.05),('Bern world64',method('world64','bernstein'),.05)]:
         r=load_run(s,a,3,'validation');local.append((label,r))
     fig,axs=plt.subplots(1,3,figsize=(14,4.2),layout='constrained')
     for ax,key,title in zip(axs,['position','reverse','area'],['Normalized solver P99','Reverse P99 (all 528)','Area P99 (qualified only)']):
-        vals=[r['error_solver']['p99'] if key=='position' else r['geometry'][key]['p99'] for _,r in local];ax.bar(np.arange(len(local)),vals,color=['#2d7f9d','#5b989d','#193f68','#c88839','#ae6332']);ax.set_xticks(range(len(local)),[x[0] for x in local],rotation=30,ha='right');ax.set_yscale('log');ax.set_title(title);ax.grid(axis='y',alpha=.2)
-    fig.suptitle('Fresh rotated validation: accuracy depends on world-state precision');fig.savefig(figures/'precision.png');plt.close(fig)
+        vals=[r['error_solver']['p99'] if key=='position' else r['geometry'][key]['p99'] for _,r in local];ax.bar(np.arange(len(local)),vals,color=['#2d7f9d','#5b989d','#527ca3','#193f68','#c88839','#ae6332']);ax.set_xticks(range(len(local)),[label.replace(' ','\n')+'\nα='+str(r['alpha']) for label,r in local],fontsize=8);ax.set_yscale('log');ax.set_title(title);ax.grid(axis='y',alpha=.2)
+    fig.suptitle('Rotated validation: precision and step size are shown separately');fig.savefig(figures/'precision.png');plt.close(fig)
     n=1048576;works=list(dict.fromkeys(r['workload'] for r in perf['throughput']));lookup={(r['n'],r['workload'],r['method']):r['device_ms']['median'] for r in perf['throughput']}
     speed=[]
     for w in works:
@@ -74,14 +74,15 @@ def main():
             rr=[r for r in seq if r['family']==fam and r['count']==1000 and r['method']==label];vals.append(np.median([r['reverse']['p99'] for r in rr]));errs.append(np.median([r['reference']['error']['p99'] for r in rr if r['reference']]) if label!='official_mask' else np.nan)
         axs[0].plot(families,np.maximum(vals,1e-18),marker='o',label=label)
         if label!='official_mask':axs[1].plot(families,np.maximum(errs,1e-18),marker='o',label=label)
+    axs[1].axvspan(.5,1.5,color='gray',alpha=.14,label='cluster reference unconverged')
     for ax in axs:ax.set_yscale('log');ax.grid(alpha=.2);ax.legend(fontsize=8);ax.tick_params(axis='x',rotation=20)
-    axs[0].set_title('1000 strokes: reverse P99, median of 3 seeds');axs[1].set_title('1000 strokes: independent-reference P99');axs[0].set_ylabel('World-space distance');axs[1].set_ylabel('World-space distance (100 reference points)');fig.savefig(figures/'sequences.png');plt.close(fig)
+    axs[0].set_title('1000 strokes: finite reverse P99, 3-seed median');axs[1].set_title('Reference difference P99 (diagnostic)');axs[0].set_ylabel('World-space distance; one mixed failure retained');axs[1].set_ylabel('World-space distance (100 reference points)');fig.savefig(figures/'sequences.png');plt.close(fig)
     fig,axs=plt.subplots(2,3,figsize=(11,7.5),layout='constrained')
     for row,label in enumerate(['official_mask','selected']):
         for col,scene in enumerate(['single','cross','random100']):
             im=Image.open(ROOT/'outputs/images'/f'{scene}-{label}-512x512-16spp/image.png');axs[row,col].imshow(im);axs[row,col].axis('off');axs[row,col].set_title(f'{scene} / {label}')
     fig.suptitle('Same scenes and colors; model behavior comparison, not solver error');fig.savefig(figures/'gallery.png');plt.close(fig)
-    validation_rows=[[label,r['error_solver']['p99'],r['error_solver']['max'],r['geometry']['reverse']['p99'],r['geometry']['area']['p99'],f"{r['geometry']['trusted_count']}/528"] for label,r in local]
+    validation_rows=[[label,r['alpha'],r['error_solver']['p99'],r['error_solver']['max'],r['geometry']['reverse']['p99'],r['geometry']['area']['p99'],f"{r['geometry']['trusted_count']}/528"] for label,r in local]
     speedrows=[[w,lookup[n,w,'mixed_a0.1_e3'],lookup[n,w,'selected'],lookup[n,w,'selected_naive']/lookup[n,w,'selected']] for w in works]
     framerows=[[r['method'],f"{r['width']}x{r['height']}",r['spp'],r['device_ms'],r['frame_ms']] for r in frame if r['spp']==16 and r['method'] in ['official_mask','original_unmasked','mixed','selected']]
     seqtable=[]
@@ -144,11 +145,12 @@ E3 在普通近似 RK4 步已到后方外部后跳过剩余零速度长度，不
 
 下面均为新验证集；恢复误差为全体 528 点，面积只在独立参考认可的有限差分样本上汇总。
 
-'''+table(['方案','位置 P99','位置 max','恢复 P99','面积 P99','可信 J'],validation_rows)+'''
+'''+table(['方案','alpha','位置 P99','位置 max','恢复 P99','面积 P99','可信 J'],validation_rows)+'''
 
 ![不同精度的局部误差](../outputs/figures/precision.png)
 
 state64 的 alpha=.05 在开发恢复相对门槛失败；完整原因见 local_gates.tsv。
+同 alpha=.1 的三种算术位置误差接近，world64 的显著收益在恢复误差；锁定方案进一步减半步长，因此不能把其位置误差的全部改善归因于精度模式。
 部分 mixed 方案恢复误差很大而仍满足相对同精度基线门槛，这是门槛含义的限制，不能隐去。
 固定 Bernstein 在修复后的算术下重测，但不再次搜索权重。
 上一轮约 10.65% 核心漂移指标收益、约 1.51% 补偿能量变化属于继承的连续模型证据。

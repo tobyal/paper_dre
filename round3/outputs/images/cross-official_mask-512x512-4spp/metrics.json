@@ -1,0 +1,30 @@
+{
+  "driver_version": 4,
+  "candidate_applied": true,
+  "scene": "cross",
+  "method": "official_mask",
+  "kernel": null,
+  "alpha": 0.1,
+  "events": 2,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.005106927827000618,
+  "compile_seconds": 0.0017085447907447815,
+  "device_ms": 0.249856,
+  "device_query_valid": true,
+  "device_query_ns": [
+    62752,
+    63744,
+    61600,
+    61760
+  ],
+  "device_timer_protocol": "Sum of per-dispatch queries, each strictly between zero and observed 32-bit saturation sentinel; synchronization cost in compute_wall_seconds",
+  "compute_wall_seconds": 0.0009451694786548615,
+  "read_seconds": 0.01538892462849617,
+  "encode_seconds": 0.45338277518749237,
+  "offline_seconds": 0.4748265687376261,
+  "finite": true,
+  "precision": "float world state; compound controls use full inherited official library",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "family": "sparse",
+    "count": 100,
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "metadata": {
+      "key": "98c1a5aadf9dd999694459fef58522daff990768aabdd501d9619a2ed1d6f43e",
+      "n": 100,
+      "count": 100,
+      "tight": false,
+      "workers": 8,
+      "seconds": 0.22876841574907303,
+      "invalid": 0
+    }
+  },
+  {
+    "family": "sparse",
+    "count": 1000,
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "metadata": {
+      "key": "b62f0a4a9396f92a3e668c18e32d86d9e4ad1f40affbfeb50047df5ca20414a6",
+      "n": 100,
+      "count": 1000,
+      "tight": false,
+      "workers": 8,
+      "seconds": 1.8627184517681599,
+      "invalid": 0
+    }
+  },
+  {
+    "family": "cluster",
+    "count": 100,
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "metadata": {
+      "key": "047070ee6954e9d048c5182c9977db1b1ac6b986890374620ad39947390819da",
+      "n": 100,
+      "count": 100,
+      "tight": false,
+      "workers": 8,
+      "seconds": 12.642799533903599,
+      "invalid": 0
+    }
+  },
+  {
+    "family": "cluster",
+    "count": 1000,
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "metadata": {
+      "key": "0c587069afdd9ac967e6284c62cd9899b814872b45ec1a6a0ef82eee19ade86c",
+      "n": 100,
+      "count": 1000,
+      "tight": false,
+      "workers": 8,
+      "seconds": 103.59888208284974,
+      "invalid": 0
+    }
+  },
+  {
+    "family": "reversal",
+    "count": 100,
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "metadata": {
+      "key": "473310d743a43c3de88f4f385752d9705983bd8af76da62a790cf39ec30ec478",
+      "n": 100,
+      "count": 100,
+      "tight": false,
+      "workers": 8,
+      "seconds": 2.0175883397459984,
+      "invalid": 0
+    }
+  },
+  {
+    "family": "reversal",
+    "count": 1000,
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "metadata": {
+      "key": "b660a862261b7f71776a392a4c7945063d6f2e0239698b1bde2c9c094c77199f",
+      "n": 100,
+      "count": 1000,
+      "tight": false,
+      "workers": 8,
+      "seconds": 22.575088327750564,
+      "invalid": 0
+    }
+  },
+  {
+    "family": "near_axis",
+    "count": 100,
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "metadata": {
+      "key": "a59e7bd2db5ee0627d4135294e16a2e87578a492b8f9cbcc6666455da8049bb2",
+      "n": 100,
+      "count": 100,
+      "tight": false,
+      "workers": 8,
+      "seconds": 21.04783334583044,
+      "invalid": 0
+    }
+  },
+  {
+    "family": "near_axis",
+    "count": 1000,
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "metadata": {
+      "key": "9a76957c890f9722f83d319de357b938f1ea2d7b5795d12548f385f9a4b6bdc6",
+      "n": 100,
+      "count": 1000,
+      "tight": false,
+      "workers": 8,
+      "seconds": 186.27190108411014,
+      "invalid": 0
+    }
+  }
+]

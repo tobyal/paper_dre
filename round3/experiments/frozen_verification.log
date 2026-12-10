@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "manifest": "inherited_manifest.json",
+      "count": 1632,
+      "mismatches": []
+    },
+    {
+      "manifest": "frozen_manifest.json",
+      "count": 15,
+      "mismatches": []
+    },
+    {
+      "manifest": "application_manifest.json",
+      "count": 33,
+      "mismatches": []
+    }
+  ]
+}

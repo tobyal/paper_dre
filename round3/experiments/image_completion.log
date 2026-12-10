@@ -1,0 +1,14 @@
+official_mask FAILED_NONFINITE_CONTROL 2
+original_unmasked FAILED_NONFINITE_CONTROL 2
+mixed FAILED_NONFINITE_CONTROL 2
+selected FAILED_NONFINITE_CONTROL 2
+bernstein_mixed FAILED_NONFINITE_CONTROL 2
+crop mixed 64 {'mse': 1.9073486328125e-06, 'psnr': 57.19569917615643, 'global_ssim': 0.9999857637455297}
+crop mixed 256 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+crop mixed 1024 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+crop selected 64 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+crop selected 256 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+crop selected 1024 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+crop bernstein_mixed 64 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+crop bernstein_mixed 256 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}
+crop bernstein_mixed 1024 {'mse': 0.0, 'psnr': inf, 'global_ssim': 1.0}

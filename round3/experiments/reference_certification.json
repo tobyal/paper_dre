@@ -1,0 +1,2407 @@
+{
+  "rows": [
+    {
+      "split": "development",
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        24,
+        25,
+        26,
+        27,
+        32,
+        33,
+        34,
+        35,
+        40,
+        41,
+        42,
+        43,
+        48,
+        49,
+        50,
+        51,
+        56,
+        57,
+        58,
+        59,
+        64,
+        65,
+        66,
+        67,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        171,
+        343,
+        515,
+        687,
+        859,
+        1031,
+        1203,
+        1375,
+        1547,
+        1719,
+        1891,
+        2063,
+        2235,
+        2407,
+        2579,
+        2751,
+        2923,
+        3095,
+        3267,
+        3439,
+        3611,
+        3783,
+        3955,
+        4127,
+        4299,
+        4471,
+        4642,
+        4814,
+        4986,
+        5158,
+        5330,
+        5502,
+        5674,
+        5846,
+        6018,
+        6190,
+        6362,
+        6534,
+        6706,
+        6878,
+        7050,
+        7222,
+        7394,
+        7566,
+        7738,
+        7910,
+        8082,
+        8254,
+        8426,
+        8598,
+        8770,
+        8942,
+        9113,
+        9285,
+        9457,
+        9629,
+        9801,
+        9973,
+        10145,
+        10317,
+        10489,
+        10661,
+        10833,
+        11005,
+        11177,
+        11349,
+        11521,
+        11693,
+        11865,
+        12037,
+        12209,
+        12381,
+        12553,
+        12725,
+        12897,
+        13069,
+        13241,
+        13413,
+        13584,
+        13756,
+        13928,
+        14100,
+        14272,
+        14444,
+        14616,
+        14788,
+        14960,
+        15132,
+        15304,
+        15476,
+        15648,
+        15820,
+        15992,
+        16164,
+        16336,
+        16508,
+        16680,
+        16852,
+        17024,
+        17196,
+        17368,
+        17540,
+        17712,
+        17884,
+        18055,
+        18227,
+        18399,
+        18571,
+        18743,
+        18915,
+        19087,
+        19259,
+        19431,
+        19603,
+        19775,
+        19947,
+        20119,
+        20291,
+        20463,
+        20635,
+        20807,
+        20979,
+        21151,
+        21323,
+        21495,
+        21667,
+        21839,
+        22011,
+        22183,
+        22355,
+        22527
+      ],
+      "default": {
+        "key": "389baea97d948bd123b16086459516ebe7e714f39b77c5d81b636090c66441ed",
+        "seconds": 1.54866461455822,
+        "invalid": 0,
+        "nfev": 192794,
+        "n": 175,
+        "tight": false,
+        "g": 0.0
+      },
+      "tight": {
+        "key": "6101aa5ddf911c097963e6ad033353279c8fd93c19a075fe4245e293ae66a7f0",
+        "seconds": 5.422622496262193,
+        "invalid": 0,
+        "nfev": 610394,
+        "n": 175,
+        "tight": true,
+        "g": 0.0
+      },
+      "difference": {
+        "n": 175,
+        "invalid": 0,
+        "mean": 9.342324256307756e-11,
+        "rmse": 8.019820260961008e-10,
+        "p50": 9.56617818220917e-16,
+        "p95": 1.354425315636673e-10,
+        "p99": 1.2596054209104e-09,
+        "max": 1.0387021126065617e-08,
+        "worst_index": 147
+      },
+      "passed": true
+    },
+    {
+      "split": "development",
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        24,
+        25,
+        26,
+        27,
+        32,
+        33,
+        34,
+        35,
+        40,
+        41,
+        42,
+        43,
+        48,
+        49,
+        50,
+        51,
+        56,
+        57,
+        58,
+        59,
+        64,
+        65,
+        66,
+        67,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        171,
+        343,
+        515,
+        687,
+        859,
+        1031,
+        1203,
+        1375,
+        1547,
+        1719,
+        1891,
+        2063,
+        2235,
+        2407,
+        2579,
+        2751,
+        2923,
+        3095,
+        3267,
+        3439,
+        3611,
+        3783,
+        3955,
+        4127,
+        4299,
+        4471,
+        4642,
+        4814,
+        4986,
+        5158,
+        5330,
+        5502,
+        5674,
+        5846,
+        6018,
+        6190,
+        6362,
+        6534,
+        6706,
+        6878,
+        7050,
+        7222,
+        7394,
+        7566,
+        7738,
+        7910,
+        8082,
+        8254,
+        8426,
+        8598,
+        8770,
+        8942,
+        9113,
+        9285,
+        9457,
+        9629,
+        9801,
+        9973,
+        10145,
+        10317,
+        10489,
+        10661,
+        10833,
+        11005,
+        11177,
+        11349,
+        11521,
+        11693,
+        11865,
+        12037,
+        12209,
+        12381,
+        12553,
+        12725,
+        12897,
+        13069,
+        13241,
+        13413,
+        13584,
+        13756,
+        13928,
+        14100,
+        14272,
+        14444,
+        14616,
+        14788,
+        14960,
+        15132,
+        15304,
+        15476,
+        15648,
+        15820,
+        15992,
+        16164,
+        16336,
+        16508,
+        16680,
+        16852,
+        17024,
+        17196,
+        17368,
+        17540,
+        17712,
+        17884,
+        18055,
+        18227,
+        18399,
+        18571,
+        18743,
+        18915,
+        19087,
+        19259,
+        19431,
+        19603,
+        19775,
+        19947,
+        20119,
+        20291,
+        20463,
+        20635,
+        20807,
+        20979,
+        21151,
+        21323,
+        21495,
+        21667,
+        21839,
+        22011,
+        22183,
+        22355,
+        22527
+      ],
+      "default": {
+        "key": "3fb1c4e62e74193c7f31ad397fe567ac6cca8c0b0d6ae83350410bf348bfbe24",
+        "seconds": 1.605001825839281,
+        "invalid": 0,
+        "nfev": 195386,
+        "n": 175,
+        "tight": false,
+        "g": 0.0
+      },
+      "tight": {
+        "key": "b3697ed2b5d70318b7b04393378918a53b27d4d12c2d8bf9f7b05443dc6ec6a0",
+        "seconds": 5.834388365969062,
+        "invalid": 0,
+        "nfev": 610946,
+        "n": 175,
+        "tight": true,
+        "g": 0.0
+      },
+      "difference": {
+        "n": 175,
+        "invalid": 0,
+        "mean": 1.3740349842723744e-10,
+        "rmse": 9.005780744603209e-10,
+        "p50": 1.01025053180998e-15,
+        "p95": 1.1888033665014904e-10,
+        "p99": 3.6247314010893007e-09,
+        "max": 8.217565375195317e-09,
+        "worst_index": 156
+      },
+      "passed": true
+    },
+    {
+      "split": "validation",
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        14,
+        15,
+        16,
+        17,
+        21,
+        22,
+        23,
+        24,
+        28,
+        29,
+        30,
+        31,
+        35,
+        36,
+        37,
+        38,
+        42,
+        43,
+        44,
+        45,
+        49,
+        50,
+        51,
+        52,
+        56,
+        57,
+        58,
+        59,
+        63,
+        64,
+        65,
+        66,
+        70,
+        71,
+        72,
+        73,
+        171,
+        343,
+        515,
+        687,
+        859,
+        1031,
+        1203,
+        1375,
+        1547,
+        1719,
+        1891,
+        2063,
+        2235,
+        2407,
+        2579,
+        2751,
+        2923,
+        3095,
+        3267,
+        3439,
+        3611,
+        3783,
+        3955,
+        4127,
+        4299,
+        4471,
+        4642,
+        4814,
+        4986,
+        5158,
+        5330,
+        5502,
+        5674,
+        5846,
+        6018,
+        6190,
+        6362,
+        6534,
+        6706,
+        6878,
+        7050,
+        7222,
+        7394,
+        7566,
+        7738,
+        7910,
+        8082,
+        8254,
+        8426,
+        8598,
+        8770,
+        8942,
+        9113,
+        9285,
+        9457,
+        9629,
+        9801,
+        9973,
+        10145,
+        10317,
+        10489,
+        10661,
+        10833,
+        11005,
+        11177,
+        11349,
+        11521,
+        11693,
+        11865,
+        12037,
+        12209,
+        12381,
+        12553,
+        12725,
+        12897,
+        13069,
+        13241,
+        13413,
+        13584,
+        13756,
+        13928,
+        14100,
+        14272,
+        14444,
+        14616,
+        14788,
+        14960,
+        15132,
+        15304,
+        15476,
+        15648,
+        15820,
+        15992,
+        16164,
+        16336,
+        16508,
+        16680,
+        16852,
+        17024,
+        17196,
+        17368,
+        17540,
+        17712,
+        17884,
+        18055,
+        18227,
+        18399,
+        18571,
+        18743,
+        18915,
+        19087,
+        19259,
+        19431,
+        19603,
+        19775,
+        19947,
+        20119,
+        20291,
+        20463,
+        20635,
+        20807,
+        20979,
+        21151,
+        21323,
+        21495,
+        21667,
+        21839,
+        22011,
+        22183,
+        22355,
+        22527
+      ],
+      "default": {
+        "key": "fde68e0d44c75cfb1b7d8db32c13eb09aa086dbe8f5754e57c2fe76d860bba34",
+        "seconds": 0.9649556428194046,
+        "invalid": 0,
+        "nfev": 144398,
+        "n": 175,
+        "tight": false,
+        "g": 0.0
+      },
+      "tight": {
+        "key": "e874f5312760e712b61db4166f67bfd5b216b15812361ec5f71a58121d8d0e2e",
+        "seconds": 2.8486561309546232,
+        "invalid": 0,
+        "nfev": 430490,
+        "n": 175,
+        "tight": true,
+        "g": 0.0
+      },
+      "difference": {
+        "n": 175,
+        "invalid": 0,
+        "mean": 4.18370163820051e-11,
+        "rmse": 2.2224637802644856e-10,
+        "p50": 2.1474279170302312e-15,
+        "p95": 1.8436985277522206e-10,
+        "p99": 9.85402071622068e-10,
+        "max": 1.9828387250304946e-09,
+        "worst_index": 110
+      },
+      "passed": true
+    },
+    {
+      "split": "validation",
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        14,
+        15,
+        16,
+        17,
+        21,
+        22,
+        23,
+        24,
+        28,
+        29,
+        30,
+        31,
+        35,
+        36,
+        37,
+        38,
+        42,
+        43,
+        44,
+        45,
+        49,
+        50,
+        51,
+        52,
+        56,
+        57,
+        58,
+        59,
+        63,
+        64,
+        65,
+        66,
+        70,
+        71,
+        72,
+        73,
+        171,
+        343,
+        515,
+        687,
+        859,
+        1031,
+        1203,
+        1375,
+        1547,
+        1719,
+        1891,
+        2063,
+        2235,
+        2407,
+        2579,
+        2751,
+        2923,
+        3095,
+        3267,
+        3439,
+        3611,
+        3783,
+        3955,
+        4127,
+        4299,
+        4471,
+        4642,
+        4814,
+        4986,
+        5158,
+        5330,
+        5502,
+        5674,
+        5846,
+        6018,
+        6190,
+        6362,
+        6534,
+        6706,
+        6878,
+        7050,
+        7222,
+        7394,
+        7566,
+        7738,
+        7910,
+        8082,
+        8254,
+        8426,
+        8598,
+        8770,
+        8942,
+        9113,
+        9285,
+        9457,
+        9629,
+        9801,
+        9973,
+        10145,
+        10317,
+        10489,
+        10661,
+        10833,
+        11005,
+        11177,
+        11349,
+        11521,
+        11693,
+        11865,
+        12037,
+        12209,
+        12381,
+        12553,
+        12725,
+        12897,
+        13069,
+        13241,
+        13413,
+        13584,
+        13756,
+        13928,
+        14100,
+        14272,
+        14444,
+        14616,
+        14788,
+        14960,
+        15132,
+        15304,
+        15476,
+        15648,
+        15820,
+        15992,
+        16164,
+        16336,
+        16508,
+        16680,
+        16852,
+        17024,
+        17196,
+        17368,
+        17540,
+        17712,
+        17884,
+        18055,
+        18227,
+        18399,
+        18571,
+        18743,
+        18915,
+        19087,
+        19259,
+        19431,
+        19603,
+        19775,
+        19947,
+        20119,
+        20291,
+        20463,
+        20635,
+        20807,
+        20979,
+        21151,
+        21323,
+        21495,
+        21667,
+        21839,
+        22011,
+        22183,
+        22355,
+        22527
+      ],
+      "default": {
+        "key": "335786005d85ac974a06755f17d240f45bb078d354777a4e29f5c23a70347420",
+        "seconds": 1.1955553069710732,
+        "invalid": 0,
+        "nfev": 147242,
+        "n": 175,
+        "tight": false,
+        "g": 0.0
+      },
+      "tight": {
+        "key": "14092ba32e8e3e1f54baed80eb7d9304cf1de9bc6f1cc49e5874ff57fb6d3139",
+        "seconds": 3.142302066087723,
+        "invalid": 0,
+        "nfev": 430826,
+        "n": 175,
+        "tight": true,
+        "g": 0.0
+      },
+      "difference": {
+        "n": 175,
+        "invalid": 0,
+        "mean": 2.2006229625319628e-10,
+        "rmse": 1.3072281730896054e-09,
+        "p50": 1.9860273225978185e-15,
+        "p95": 1.930818895750107e-10,
+        "p99": 7.771017858564849e-09,
+        "max": 1.1497991523749994e-08,
+        "worst_index": 110
+      },
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "criterion": "default-vs-tight normalized displacement max < 1e-6",
+  "local_gates": [
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.05,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "00b7f22ef8ac6f79-a0.05-e-1-s0-gpu-standard-development",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 3.165307562628939e-06,
+            "area_p99": 0.0026358409838844344,
+            "reverse_p99": 10.025773611068727,
+            "trusted": 452
+          },
+          {
+            "split": "validation",
+            "run_id": "00b7f22ef8ac6f79-a0.05-e-1-s0-gpu-standard-validation",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 3.1893983179928828e-06,
+            "area_p99": 0.0024183155716960033,
+            "reverse_p99": 9.015324783325216,
+            "trusted": 450
+          }
+        ]
+      },
+      "validation_p99": 3.1893983179928828e-06
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.1,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-development",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.435275439208232e-05,
+            "area_p99": 0.0030744401686247603,
+            "reverse_p99": 10.47801755905152,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-validation",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.4167582319586865e-05,
+            "area_p99": 0.003330523139766451,
+            "reverse_p99": 8.668905777931247,
+            "trusted": 453
+          }
+        ]
+      },
+      "validation_p99": 2.4167582319586865e-05
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.05,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "00b7f22ef8ac6f79-a0.05-e1-s0-gpu-standard-development",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.959571993788391e-06,
+            "area_p99": 0.0031557628769829558,
+            "reverse_p99": 10.025773868560792,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "00b7f22ef8ac6f79-a0.05-e1-s0-gpu-standard-validation",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.949648837557192e-06,
+            "area_p99": 0.0021218001903219414,
+            "reverse_p99": 9.015324783325216,
+            "trusted": 450
+          }
+        ]
+      },
+      "validation_p99": 2.949648837557192e-06
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.1,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "00b7f22ef8ac6f79-a0.1-e1-s0-gpu-standard-development",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.279731666136875e-05,
+            "area_p99": 0.0032404424120293348,
+            "reverse_p99": 10.478016862869268,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "00b7f22ef8ac6f79-a0.1-e1-s0-gpu-standard-validation",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.2895521022215318e-05,
+            "area_p99": 0.0032970859310117616,
+            "reverse_p99": 8.668910651207005,
+            "trusted": 452
+          }
+        ]
+      },
+      "validation_p99": 2.2895521022215318e-05
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.05,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "00b7f22ef8ac6f79-a0.05-e3-s0-gpu-standard-development",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.959571993788391e-06,
+            "area_p99": 0.0031557628769829558,
+            "reverse_p99": 10.025773868560792,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "00b7f22ef8ac6f79-a0.05-e3-s0-gpu-standard-validation",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.949648837557192e-06,
+            "area_p99": 0.0021218001903219414,
+            "reverse_p99": 9.015324783325216,
+            "trusted": 450
+          }
+        ]
+      },
+      "validation_p99": 2.949648837557192e-06
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.1,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "00b7f22ef8ac6f79-a0.1-e3-s0-gpu-standard-development",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.279731666136875e-05,
+            "area_p99": 0.0032404424120293348,
+            "reverse_p99": 10.478016862869268,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "00b7f22ef8ac6f79-a0.1-e3-s0-gpu-standard-validation",
+            "control": "00b7f22ef8ac6f79-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.2895521022215318e-05,
+            "area_p99": 0.0032970859310117616,
+            "reverse_p99": 8.668910651207005,
+            "trusted": 452
+          }
+        ]
+      },
+      "validation_p99": 2.2895521022215318e-05
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.05,
+      "events": -1,
+      "gate": {
+        "passed": false,
+        "reasons": [
+          "development:reverse"
+        ],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "f8c2a75935cfbb06-a0.05-e-1-s0-gpu-standard-development",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 3.0763921127335984e-06,
+            "area_p99": 0.0027663282632848234,
+            "reverse_p99": 10.983328838348399,
+            "trusted": 454
+          },
+          {
+            "split": "validation",
+            "run_id": "f8c2a75935cfbb06-a0.05-e-1-s0-gpu-standard-validation",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 3.07155920704779e-06,
+            "area_p99": 0.0024715838263718658,
+            "reverse_p99": 8.782852706909217,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 3.07155920704779e-06
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.1,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-development",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.4310186115070356e-05,
+            "area_p99": 0.003192143085118688,
+            "reverse_p99": 9.46681076049808,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-validation",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.4217074673569224e-05,
+            "area_p99": 0.0023369292467371253,
+            "reverse_p99": 8.66890717029575,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 2.4217074673569224e-05
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.05,
+      "events": 1,
+      "gate": {
+        "passed": false,
+        "reasons": [
+          "development:reverse"
+        ],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "f8c2a75935cfbb06-a0.05-e1-s0-gpu-standard-development",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.88736664753697e-06,
+            "area_p99": 0.0027663282632848234,
+            "reverse_p99": 10.983328838348399,
+            "trusted": 454
+          },
+          {
+            "split": "validation",
+            "run_id": "f8c2a75935cfbb06-a0.05-e1-s0-gpu-standard-validation",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.8654262539513886e-06,
+            "area_p99": 0.0024715838263718658,
+            "reverse_p99": 8.782852706909217,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 2.8654262539513886e-06
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.1,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "f8c2a75935cfbb06-a0.1-e1-s0-gpu-standard-development",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.283103663151093e-05,
+            "area_p99": 0.002903253814420535,
+            "reverse_p99": 9.466806459426913,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "f8c2a75935cfbb06-a0.1-e1-s0-gpu-standard-validation",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.295700878358188e-05,
+            "area_p99": 0.0023369292467371253,
+            "reverse_p99": 8.668910651207005,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 2.295700878358188e-05
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.05,
+      "events": 3,
+      "gate": {
+        "passed": false,
+        "reasons": [
+          "development:reverse"
+        ],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "f8c2a75935cfbb06-a0.05-e3-s0-gpu-standard-development",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.88736664753697e-06,
+            "area_p99": 0.0027663282632848234,
+            "reverse_p99": 10.983328838348399,
+            "trusted": 454
+          },
+          {
+            "split": "validation",
+            "run_id": "f8c2a75935cfbb06-a0.05-e3-s0-gpu-standard-validation",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.8654262539513886e-06,
+            "area_p99": 0.0024715838263718658,
+            "reverse_p99": 8.782852706909217,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 2.8654262539513886e-06
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.1,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "f8c2a75935cfbb06-a0.1-e3-s0-gpu-standard-development",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.283103663151093e-05,
+            "area_p99": 0.002903253814420535,
+            "reverse_p99": 9.466806459426913,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "f8c2a75935cfbb06-a0.1-e3-s0-gpu-standard-validation",
+            "control": "f8c2a75935cfbb06-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.295700878358188e-05,
+            "area_p99": 0.0023369292467371253,
+            "reverse_p99": 8.668910651207005,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 2.295700878358188e-05
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.05,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "8072a56504077afa-a0.05-e-1-s0-gpu-standard-development",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 3.0777332516608943e-06,
+            "area_p99": 0.00036966713627974927,
+            "reverse_p99": 5.037492761901638e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "8072a56504077afa-a0.05-e-1-s0-gpu-standard-validation",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 3.0715028323342323e-06,
+            "area_p99": 0.00029273823696003397,
+            "reverse_p99": 6.9961270285193e-05,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 3.0715028323342323e-06
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.1,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-development",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.4313796682832578e-05,
+            "area_p99": 0.000946064441247607,
+            "reverse_p99": 5.265336002531922e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-validation",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.421441622377429e-05,
+            "area_p99": 0.0008640545519832494,
+            "reverse_p99": 8.001161632957383e-05,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 2.421441622377429e-05
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.05,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "8072a56504077afa-a0.05-e1-s0-gpu-standard-development",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.88748351430126e-06,
+            "area_p99": 0.0004264158322535107,
+            "reverse_p99": 5.0376076445150266e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "8072a56504077afa-a0.05-e1-s0-gpu-standard-validation",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.861257592122802e-06,
+            "area_p99": 0.0002533071534409347,
+            "reverse_p99": 6.996126825979727e-05,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 2.861257592122802e-06
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.1,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "8072a56504077afa-a0.1-e1-s0-gpu-standard-development",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.2787463064644915e-05,
+            "area_p99": 0.0009228839107225485,
+            "reverse_p99": 3.325825308182466e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "8072a56504077afa-a0.1-e1-s0-gpu-standard-validation",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.298534891631004e-05,
+            "area_p99": 0.0007769012072194878,
+            "reverse_p99": 7.538439115683597e-05,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 2.298534891631004e-05
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.05,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "8072a56504077afa-a0.05-e3-s0-gpu-standard-development",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.88748351430126e-06,
+            "area_p99": 0.0004264158322535107,
+            "reverse_p99": 5.0376076445150266e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "8072a56504077afa-a0.05-e3-s0-gpu-standard-validation",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.861257592122802e-06,
+            "area_p99": 0.0002533071534409347,
+            "reverse_p99": 6.996126825979727e-05,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 2.861257592122802e-06
+    },
+    {
+      "kernel": {
+        "family": "quintic",
+        "rc": 10.0,
+        "r0": 5.0,
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.1,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "8072a56504077afa-a0.1-e3-s0-gpu-standard-development",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 2.2787463064644915e-05,
+            "area_p99": 0.0009228839107225485,
+            "reverse_p99": 3.325825308182466e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "8072a56504077afa-a0.1-e3-s0-gpu-standard-validation",
+            "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 2.298534891631004e-05,
+            "area_p99": 0.0007769012072194878,
+            "reverse_p99": 7.538439115683597e-05,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 2.298534891631004e-05
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.05,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "646bdeac847a0f87-a0.05-e-1-s0-gpu-standard-development",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 8.527023767652136e-06,
+            "area_p99": 0.002895839862490393,
+            "reverse_p99": 10.219299077987674,
+            "trusted": 452
+          },
+          {
+            "split": "validation",
+            "run_id": "646bdeac847a0f87-a0.05-e-1-s0-gpu-standard-validation",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 8.550589319619892e-06,
+            "area_p99": 0.002237457018673783,
+            "reverse_p99": 8.696913700103773,
+            "trusted": 451
+          }
+        ]
+      },
+      "validation_p99": 8.550589319619892e-06
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.1,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-development",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 6.570999437333449e-05,
+            "area_p99": 0.003211971978033507,
+            "reverse_p99": 10.428428812026981,
+            "trusted": 452
+          },
+          {
+            "split": "validation",
+            "run_id": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-validation",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 6.433702737448651e-05,
+            "area_p99": 0.003227509164147435,
+            "reverse_p99": 8.642759637832674,
+            "trusted": 451
+          }
+        ]
+      },
+      "validation_p99": 6.433702737448651e-05
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.05,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "646bdeac847a0f87-a0.05-e1-s0-gpu-standard-development",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 7.910269265586001e-06,
+            "area_p99": 0.004728504463339127,
+            "reverse_p99": 10.219299774169926,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "646bdeac847a0f87-a0.05-e1-s0-gpu-standard-validation",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 7.946523701025135e-06,
+            "area_p99": 0.0015934441453894221,
+            "reverse_p99": 8.696913003921523,
+            "trusted": 451
+          }
+        ]
+      },
+      "validation_p99": 7.946523701025135e-06
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.1,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "646bdeac847a0f87-a0.1-e1-s0-gpu-standard-development",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 5.8173040029954395e-05,
+            "area_p99": 0.0031416915538297445,
+            "reverse_p99": 10.42842741966248,
+            "trusted": 452
+          },
+          {
+            "split": "validation",
+            "run_id": "646bdeac847a0f87-a0.1-e1-s0-gpu-standard-validation",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 5.8573664091485196e-05,
+            "area_p99": 0.003228131280043567,
+            "reverse_p99": 8.642783536911042,
+            "trusted": 451
+          }
+        ]
+      },
+      "validation_p99": 5.8573664091485196e-05
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.05,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "646bdeac847a0f87-a0.05-e3-s0-gpu-standard-development",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 7.910269265586001e-06,
+            "area_p99": 0.004728504463339127,
+            "reverse_p99": 10.219299774169926,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "646bdeac847a0f87-a0.05-e3-s0-gpu-standard-validation",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 7.946523701025135e-06,
+            "area_p99": 0.0015934441453894221,
+            "reverse_p99": 8.696913003921523,
+            "trusted": 451
+          }
+        ]
+      },
+      "validation_p99": 7.946523701025135e-06
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true
+      },
+      "alpha": 0.1,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "646bdeac847a0f87-a0.1-e3-s0-gpu-standard-development",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 5.8173040029954395e-05,
+            "area_p99": 0.0031416915538297445,
+            "reverse_p99": 10.42842741966248,
+            "trusted": 452
+          },
+          {
+            "split": "validation",
+            "run_id": "646bdeac847a0f87-a0.1-e3-s0-gpu-standard-validation",
+            "control": "646bdeac847a0f87-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 5.8573664091485196e-05,
+            "area_p99": 0.003228131280043567,
+            "reverse_p99": 8.642783536911042,
+            "trusted": 451
+          }
+        ]
+      },
+      "validation_p99": 5.8573664091485196e-05
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.05,
+      "events": -1,
+      "gate": {
+        "passed": false,
+        "reasons": [
+          "development:reverse"
+        ],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.05-e-1-s0-gpu-standard-development",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 8.441572204090902e-06,
+            "area_p99": 0.0020339820594001126,
+            "reverse_p99": 10.915298357009902,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.05-e-1-s0-gpu-standard-validation",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 8.50779755320957e-06,
+            "area_p99": 0.002774560015497255,
+            "reverse_p99": 8.464794464111357,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 8.50779755320957e-06
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.1,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-development",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 6.571389328885588e-05,
+            "area_p99": 0.003636459629301313,
+            "reverse_p99": 9.518771123886145,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-validation",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 6.432420500845e-05,
+            "area_p99": 0.004661555009298252,
+            "reverse_p99": 9.491613264083915,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 6.432420500845e-05
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.05,
+      "events": 1,
+      "gate": {
+        "passed": false,
+        "reasons": [
+          "development:reverse"
+        ],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.05-e1-s0-gpu-standard-development",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 7.88909902659605e-06,
+            "area_p99": 0.0020339820594001126,
+            "reverse_p99": 10.915298614501967,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.05-e1-s0-gpu-standard-validation",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 7.937307833289841e-06,
+            "area_p99": 0.002680558642214421,
+            "reverse_p99": 8.464793767929105,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 7.937307833289841e-06
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.1,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.1-e1-s0-gpu-standard-development",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 5.817523931644147e-05,
+            "area_p99": 0.0031817830734071273,
+            "reverse_p99": 9.518763704299964,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.1-e1-s0-gpu-standard-validation",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 5.859608399475949e-05,
+            "area_p99": 0.004661555009298252,
+            "reverse_p99": 9.4916381168366,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 5.859608399475949e-05
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.05,
+      "events": 3,
+      "gate": {
+        "passed": false,
+        "reasons": [
+          "development:reverse"
+        ],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.05-e3-s0-gpu-standard-development",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 7.88909902659605e-06,
+            "area_p99": 0.0020339820594001126,
+            "reverse_p99": 10.915298614501967,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.05-e3-s0-gpu-standard-validation",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 7.937307833289841e-06,
+            "area_p99": 0.002680558642214421,
+            "reverse_p99": 8.464793767929105,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 7.937307833289841e-06
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64"
+      },
+      "alpha": 0.1,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.1-e3-s0-gpu-standard-development",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 5.817523931644147e-05,
+            "area_p99": 0.0031817830734071273,
+            "reverse_p99": 9.518763704299964,
+            "trusted": 453
+          },
+          {
+            "split": "validation",
+            "run_id": "0ab2a2dc4c7f2ab1-a0.1-e3-s0-gpu-standard-validation",
+            "control": "0ab2a2dc4c7f2ab1-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 5.859608399475949e-05,
+            "area_p99": 0.004661555009298252,
+            "reverse_p99": 9.4916381168366,
+            "trusted": 454
+          }
+        ]
+      },
+      "validation_p99": 5.859608399475949e-05
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.05,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "dccfa09579b040fa-a0.05-e-1-s0-gpu-standard-development",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 8.442213662933706e-06,
+            "area_p99": 0.0008306137481011608,
+            "reverse_p99": 1.5669107423810944e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "dccfa09579b040fa-a0.05-e-1-s0-gpu-standard-validation",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 8.510025944178881e-06,
+            "area_p99": 0.0005761228938218648,
+            "reverse_p99": 0.0001025186594672655,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 8.510025944178881e-06
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.1,
+      "events": -1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-development",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 6.571727424475091e-05,
+            "area_p99": 0.0021909631576005196,
+            "reverse_p99": 0.0001175815083994608,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-validation",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 6.432353849979558e-05,
+            "area_p99": 0.0022767613789745154,
+            "reverse_p99": 0.0001286019921213149,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 6.432353849979558e-05
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.05,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "dccfa09579b040fa-a0.05-e1-s0-gpu-standard-development",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 7.889606729936878e-06,
+            "area_p99": 0.0008306137481011608,
+            "reverse_p99": 1.635800839495679e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "dccfa09579b040fa-a0.05-e1-s0-gpu-standard-validation",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 7.934421328196951e-06,
+            "area_p99": 0.0005641122448932371,
+            "reverse_p99": 0.0001016255921180776,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 7.934421328196951e-06
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.1,
+      "events": 1,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "dccfa09579b040fa-a0.1-e1-s0-gpu-standard-development",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 5.817063341415399e-05,
+            "area_p99": 0.002356330129262283,
+            "reverse_p99": 8.678934940245319e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "dccfa09579b040fa-a0.1-e1-s0-gpu-standard-validation",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 5.859849332578707e-05,
+            "area_p99": 0.0018993066207691719,
+            "reverse_p99": 9.245408995251524e-05,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 5.859849332578707e-05
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.05,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "dccfa09579b040fa-a0.05-e3-s0-gpu-standard-development",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 7.889606729936878e-06,
+            "area_p99": 0.0008306137481011608,
+            "reverse_p99": 1.635800839495679e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "dccfa09579b040fa-a0.05-e3-s0-gpu-standard-validation",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 7.934421328196951e-06,
+            "area_p99": 0.0005641122448932371,
+            "reverse_p99": 0.0001016255921180776,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 7.934421328196951e-06
+    },
+    {
+      "kernel": {
+        "family": "bernstein",
+        "rc": 10.0,
+        "r0": 5.0,
+        "a": [
+          0.13437948281744821,
+          0.04548825115246455,
+          0.8201322660300873
+        ],
+        "coordinates": "float64",
+        "compensated": true,
+        "support64": true,
+        "state": "float64",
+        "io": "float64"
+      },
+      "alpha": 0.1,
+      "events": 3,
+      "gate": {
+        "passed": true,
+        "reasons": [],
+        "detail": [
+          {
+            "split": "development",
+            "run_id": "dccfa09579b040fa-a0.1-e3-s0-gpu-standard-development",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-development",
+            "p99": 5.817063341415399e-05,
+            "area_p99": 0.002356330129262283,
+            "reverse_p99": 8.678934940245319e-05,
+            "trusted": 461
+          },
+          {
+            "split": "validation",
+            "run_id": "dccfa09579b040fa-a0.1-e3-s0-gpu-standard-validation",
+            "control": "dccfa09579b040fa-a0.1-e-1-s0-gpu-standard-validation",
+            "p99": 5.859849332578707e-05,
+            "area_p99": 0.0018993066207691719,
+            "reverse_p99": 9.245408995251524e-05,
+            "trusted": 462
+          }
+        ]
+      },
+      "validation_p99": 5.859849332578707e-05
+    }
+  ],
+  "provisional": {
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "gate": {
+      "passed": true,
+      "reasons": [],
+      "detail": [
+        {
+          "split": "development",
+          "run_id": "8072a56504077afa-a0.05-e3-s0-gpu-standard-development",
+          "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-development",
+          "p99": 2.88748351430126e-06,
+          "area_p99": 0.0004264158322535107,
+          "reverse_p99": 5.0376076445150266e-05,
+          "trusted": 461
+        },
+        {
+          "split": "validation",
+          "run_id": "8072a56504077afa-a0.05-e3-s0-gpu-standard-validation",
+          "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-validation",
+          "p99": 2.861257592122802e-06,
+          "area_p99": 0.0002533071534409347,
+          "reverse_p99": 6.996126825979727e-05,
+          "trusted": 462
+        }
+      ]
+    },
+    "validation_p99": 2.861257592122802e-06
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "phase": "Before remaining five control attempts and fresh heldout",
+  "purpose": "Record known original-library nonfinite coordinates as explicit failed controls; no upstream, candidate, scene, reference or threshold changes",
+  "source_sha256": "cc33b0f2a5946a8af93aa0bcccf8a1478b704ba772a231b020bce5646fe5e1ea",
+  "driver_manifest_sha256": "afa3b2812700b244735b86e45ec436715036c8e920f9225c1abbcea048ff2090",
+  "previous_images_sha256": "596b7a15b337e6bdd804cf411c0ca873fe2b5c38206b682567620bf03afc4394",
+  "existing_completed": 55
+}

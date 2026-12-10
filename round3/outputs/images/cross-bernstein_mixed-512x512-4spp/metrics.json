@@ -1,0 +1,42 @@
+{
+  "driver_version": 4,
+  "candidate_applied": true,
+  "scene": "cross",
+  "method": "bernstein_mixed",
+  "kernel": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ],
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true
+  },
+  "alpha": 0.05,
+  "events": 3,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.008272672072052956,
+  "compile_seconds": 0.002641860395669937,
+  "device_ms": 2.49632,
+  "device_query_valid": true,
+  "device_query_ns": [
+    641888,
+    618432,
+    609152,
+    626848
+  ],
+  "device_timer_protocol": "Sum of per-dispatch queries, each strictly between zero and observed 32-bit saturation sentinel; synchronization cost in compute_wall_seconds",
+  "compute_wall_seconds": 0.004985947161912918,
+  "read_seconds": 0.015320418402552605,
+  "encode_seconds": 0.46362043358385563,
+  "offline_seconds": 0.4922019224613905,
+  "finite": true,
+  "precision": "float world state; compound controls use full inherited official library",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

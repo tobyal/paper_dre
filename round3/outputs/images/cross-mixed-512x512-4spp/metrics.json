@@ -1,0 +1,37 @@
+{
+  "driver_version": 4,
+  "candidate_applied": true,
+  "scene": "cross",
+  "method": "mixed",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0,
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true
+  },
+  "alpha": 0.1,
+  "events": 3,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.005882948637008667,
+  "compile_seconds": 0.002470608800649643,
+  "device_ms": 1.575296,
+  "device_query_valid": true,
+  "device_query_ns": [
+    402592,
+    386784,
+    400064,
+    385856
+  ],
+  "device_timer_protocol": "Sum of per-dispatch queries, each strictly between zero and observed 32-bit saturation sentinel; synchronization cost in compute_wall_seconds",
+  "compute_wall_seconds": 0.002601098269224167,
+  "read_seconds": 0.012241808697581291,
+  "encode_seconds": 0.45810792967677116,
+  "offline_seconds": 0.4788364917039871,
+  "finite": true,
+  "precision": "float world state; compound controls use full inherited official library",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

@@ -1,0 +1,166 @@
+[
+  {
+    "family": "cluster",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "default": {
+      "key": "8b6bc7e701aad936464a28d4cc6bf3dc874b3f3a0d0fd4d0e8ec2300ebc9453c",
+      "n": 12,
+      "count": 1000,
+      "tight": false,
+      "workers": 8,
+      "seconds": 65.58169266581535,
+      "invalid": 0
+    },
+    "tight": {
+      "key": "28b9b38843faec042836da50204f065abddfdd9b840e964c51f81ac462bd5f90",
+      "n": 12,
+      "count": 1000,
+      "tight": true,
+      "workers": 8,
+      "seconds": 116.89786444418132,
+      "invalid": 0
+    },
+    "difference": {
+      "n": 12,
+      "invalid": 0,
+      "mean": 0.0269157584688911,
+      "rmse": 0.06925222301947266,
+      "p50": 6.5892064449857e-12,
+      "p95": 0.14895970181244367,
+      "p99": 0.20787518206806044,
+      "max": 0.22260405213196452,
+      "worst_index": 9
+    }
+  },
+  {
+    "family": "cluster",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "default": {
+      "key": "8b6bc7e701aad936464a28d4cc6bf3dc874b3f3a0d0fd4d0e8ec2300ebc9453c",
+      "n": 12,
+      "count": 1000,
+      "tight": false,
+      "workers": 8,
+      "seconds": 65.58169266581535,
+      "invalid": 0
+    },
+    "tight": {
+      "key": "28b9b38843faec042836da50204f065abddfdd9b840e964c51f81ac462bd5f90",
+      "n": 12,
+      "count": 1000,
+      "tight": true,
+      "workers": 8,
+      "seconds": 116.89786444418132,
+      "invalid": 0
+    },
+    "difference": {
+      "n": 12,
+      "invalid": 0,
+      "mean": 0.0269157584688911,
+      "rmse": 0.06925222301947266,
+      "p50": 6.5892064449857e-12,
+      "p95": 0.14895970181244367,
+      "p99": 0.20787518206806044,
+      "max": 0.22260405213196452,
+      "worst_index": 9
+    }
+  },
+  {
+    "family": "near_axis",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "default": {
+      "key": "dd28b8a6e56c27874b39d501853f5a1e324bcb9c85cdfac8d26a6e7cc83a651e",
+      "n": 12,
+      "count": 1000,
+      "tight": false,
+      "workers": 8,
+      "seconds": 98.95663329027593,
+      "invalid": 0
+    },
+    "tight": {
+      "key": "63b43e9250811a106fe4a9fff15b20429b18dcef8eba3f067aaf57b3489281cc",
+      "n": 12,
+      "count": 1000,
+      "tight": true,
+      "workers": 8,
+      "seconds": 203.98303547687829,
+      "invalid": 0
+    },
+    "difference": {
+      "n": 12,
+      "invalid": 0,
+      "mean": 5.602553938447752e-10,
+      "rmse": 1.939358000885091e-09,
+      "p50": 0.0,
+      "p95": 3.0253464169257414e-09,
+      "p99": 5.9795748369978455e-09,
+      "max": 6.718131942015866e-09,
+      "worst_index": 3
+    }
+  },
+  {
+    "family": "near_axis",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "default": {
+      "key": "dd28b8a6e56c27874b39d501853f5a1e324bcb9c85cdfac8d26a6e7cc83a651e",
+      "n": 12,
+      "count": 1000,
+      "tight": false,
+      "workers": 8,
+      "seconds": 98.95663329027593,
+      "invalid": 0
+    },
+    "tight": {
+      "key": "63b43e9250811a106fe4a9fff15b20429b18dcef8eba3f067aaf57b3489281cc",
+      "n": 12,
+      "count": 1000,
+      "tight": true,
+      "workers": 8,
+      "seconds": 203.98303547687829,
+      "invalid": 0
+    },
+    "difference": {
+      "n": 12,
+      "invalid": 0,
+      "mean": 5.602553938447752e-10,
+      "rmse": 1.939358000885091e-09,
+      "p50": 0.0,
+      "p95": 3.0253464169257414e-09,
+      "p99": 5.9795748369978455e-09,
+      "max": 6.718131942015866e-09,
+      "worst_index": 3
+    }
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "predicate": "Exact Python Fraction over float32 input values, squared segment distance without square root",
+  "rows": [
+    {
+      "split": "development",
+      "n": 22528,
+      "exact_exterior": 6556,
+      "float64_classification_disagreements": 0,
+      "interior_in_conservative_band": 0,
+      "max_rounding_band": 1.3585509800383541e-10,
+      "max_interior_depth": 0.0,
+      "modes": [
+        {
+          "mode": "mixed",
+          "run_id": "00b7f22ef8ac6f79-a0.1-e3-s0-gpu-standard-development",
+          "exterior_nonzero": 0,
+          "exterior_displacement": {
+            "n": 6556,
+            "invalid": 0,
+            "mean": 0.0,
+            "rmse": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "worst_index": 0
+          },
+          "truncated_interior_reference": null
+        },
+        {
+          "mode": "state64",
+          "run_id": "f8c2a75935cfbb06-a0.1-e3-s0-gpu-standard-development",
+          "exterior_nonzero": 0,
+          "exterior_displacement": {
+            "n": 6556,
+            "invalid": 0,
+            "mean": 0.0,
+            "rmse": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "worst_index": 0
+          },
+          "truncated_interior_reference": null
+        },
+        {
+          "mode": "world64",
+          "run_id": "8072a56504077afa-a0.05-e3-s0-gpu-standard-development",
+          "exterior_nonzero": 0,
+          "exterior_displacement": {
+            "n": 6556,
+            "invalid": 0,
+            "mean": 0.0,
+            "rmse": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "worst_index": 0
+          },
+          "truncated_interior_reference": null
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "n": 22528,
+      "exact_exterior": 6543,
+      "float64_classification_disagreements": 0,
+      "interior_in_conservative_band": 0,
+      "max_rounding_band": 1.3681485805060897e-10,
+      "max_interior_depth": 0.0,
+      "modes": [
+        {
+          "mode": "mixed",
+          "run_id": "00b7f22ef8ac6f79-a0.1-e3-s0-gpu-standard-validation",
+          "exterior_nonzero": 0,
+          "exterior_displacement": {
+            "n": 6543,
+            "invalid": 0,
+            "mean": 0.0,
+            "rmse": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "worst_index": 0
+          },
+          "truncated_interior_reference": null
+        },
+        {
+          "mode": "state64",
+          "run_id": "f8c2a75935cfbb06-a0.1-e3-s0-gpu-standard-validation",
+          "exterior_nonzero": 0,
+          "exterior_displacement": {
+            "n": 6543,
+            "invalid": 0,
+            "mean": 0.0,
+            "rmse": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "worst_index": 0
+          },
+          "truncated_interior_reference": null
+        },
+        {
+          "mode": "world64",
+          "run_id": "8072a56504077afa-a0.05-e3-s0-gpu-standard-validation",
+          "exterior_nonzero": 0,
+          "exterior_displacement": {
+            "n": 6543,
+            "invalid": 0,
+            "mean": 0.0,
+            "rmse": 0.0,
+            "p50": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "max": 0.0,
+            "worst_index": 0
+          },
+          "truncated_interior_reference": null
+        }
+      ]
+    }
+  ],
+  "scope": "Finite sampled domains only; no proof of all floating-point inputs"
+}

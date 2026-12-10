@@ -1,0 +1,24 @@
+throughput 65536 active
+throughput 65536 mixed_lengths
+throughput 65536 compact_mixed
+throughput 65536 spatial_sorted
+throughput 65536 spatial_shuffled
+throughput 65536 near_axis
+throughput 262144 active
+throughput 262144 mixed_lengths
+throughput 262144 compact_mixed
+throughput 262144 spatial_sorted
+throughput 262144 spatial_shuffled
+throughput 262144 near_axis
+throughput 1048576 active
+throughput 1048576 mixed_lengths
+throughput 1048576 compact_mixed
+throughput 1048576 spatial_sorted
+throughput 1048576 spatial_shuffled
+throughput 1048576 near_axis
+frame 512 512 1
+frame 512 512 4
+frame 512 512 16
+frame 1920 1080 1
+frame 1920 1080 4
+frame 1920 1080 16

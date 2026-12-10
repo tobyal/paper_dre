@@ -1,0 +1,146 @@
+[
+  {
+    "requested_depth": 0.0,
+    "input": [
+      1.0,
+      10.0,
+      1.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exact_exterior": true,
+    "candidate": [
+      0.0,
+      0.0
+    ],
+    "reference": [
+      0.0,
+      0.0
+    ],
+    "error": 0.0,
+    "steps": 0.0
+  },
+  {
+    "requested_depth": 1e-14,
+    "input": [
+      1.0,
+      9.99999999999999,
+      1.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exact_exterior": false,
+    "candidate": [
+      0.0,
+      0.0
+    ],
+    "reference": [
+      0.0,
+      0.0
+    ],
+    "error": 0.0,
+    "steps": 0.0
+  },
+  {
+    "requested_depth": 1e-13,
+    "input": [
+      1.0,
+      9.9999999999999,
+      1.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exact_exterior": false,
+    "candidate": [
+      0.0,
+      0.0
+    ],
+    "reference": [
+      0.0,
+      0.0
+    ],
+    "error": 0.0,
+    "steps": 0.0
+  },
+  {
+    "requested_depth": 1e-12,
+    "input": [
+      1.0,
+      9.999999999999,
+      1.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exact_exterior": false,
+    "candidate": [
+      -3.13197329870951e-33,
+      1.4004744799107825e-39
+    ],
+    "reference": [
+      0.0,
+      0.0
+    ],
+    "error": 3.1319732987098234e-33,
+    "steps": 1.0
+  },
+  {
+    "requested_depth": 1e-10,
+    "input": [
+      1.0,
+      9.9999999999,
+      1.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exact_exterior": false,
+    "candidate": [
+      0.0,
+      0.0
+    ],
+    "reference": [
+      0.0,
+      0.0
+    ],
+    "error": 0.0,
+    "steps": 1.0
+  },
+  {
+    "requested_depth": 1e-08,
+    "input": [
+      1.0,
+      9.99999999,
+      1.0,
+      0.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exact_exterior": false,
+    "candidate": [
+      0.0,
+      0.0
+    ],
+    "reference": [
+      0.0,
+      0.0
+    ],
+    "error": 0.0,
+    "steps": 1.0
+  }
+]

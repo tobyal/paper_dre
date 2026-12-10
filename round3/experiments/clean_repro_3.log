@@ -1,0 +1,41 @@
+{
+  "suite": "standard",
+  "split": "validation",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0,
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true,
+    "state": "float64",
+    "io": "float64"
+  },
+  "alpha": 0.05,
+  "events": 3,
+  "error": {
+    "n": 22528,
+    "invalid": 0,
+    "mean": 3.0333349878192644e-07,
+    "rmse": 6.799813193367744e-07,
+    "p50": 5.0196001207907855e-09,
+    "p95": 1.6457714119167568e-06,
+    "p99": 2.861257592122802e-06,
+    "max": 3.4975028376241506e-06,
+    "worst_index": 4821
+  },
+  "reference": {
+    "key": "3e5b2574a395370bde7385b0ecdd20747a57a5569e987276a61ae860e10653ee",
+    "seconds": 103.17543803527951,
+    "invalid": 0,
+    "nfev": 22898192,
+    "n": 22528,
+    "tight": false,
+    "g": 0.0
+  },
+  "generated_source_sha256": "f713f9aba376cb08037702aed971334b58bbcf3e135c4986371c2da222c0a20b",
+  "invalid": 0,
+  "fallback": 0,
+  "step_failure": 0,
+  "note": "Fresh GPU execution. This command checks position only; the published structural gate is in final_heldout.json."
+}

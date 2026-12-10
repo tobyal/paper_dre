@@ -23,7 +23,8 @@ def main():
             for count in [100,1000]:
                 for label,s,a,e in methods:
                     t=time.perf_counter();mapped=gpu.run(points,full[:count],label,s,a,e);back=gpu.run(mapped,inverse(full[:count]),label,s,a,e)
-                    r=dict(driver_version=2,driver_sha256=hashlib.sha256((ROOT/'render/runner.py').read_bytes()).hexdigest(),family=fam,seed=seed,count=count,method=label,kernel=s,alpha=a,events=e,n=len(points),seconds=time.perf_counter()-t,reverse=distribution(np.linalg.norm(back-points,axis=1)),invalid=int(np.sum(~np.isfinite(mapped))),reference=None)
+                    invalid_forward=int(np.sum(~np.isfinite(mapped).all(axis=1)));invalid_reverse=int(np.sum(~np.isfinite(back).all(axis=1)))
+                    r=dict(driver_version=3,driver_sha256=hashlib.sha256((ROOT/'render/runner.py').read_bytes()).hexdigest(),family=fam,seed=seed,count=count,method=label,kernel=s,alpha=a,events=e,n=len(points),seconds=time.perf_counter()-t,reverse=distribution(np.linalg.norm(back-points,axis=1)),invalid=int(np.sum(~np.isfinite(mapped).all(axis=1)|~np.isfinite(back).all(axis=1))),invalid_forward=invalid_forward,invalid_reverse=invalid_reverse,status='FAILED_NONFINITE' if invalid_forward or invalid_reverse else 'COMPLETE',reference=None)
                     raw=dict(points=points,mapped=mapped,back=back)
                     if s is not None and seed==202612104 and fam in ['sparse','cluster','reversal','near_axis']:
                         ids=np.linspace(0,len(points)-1,100).astype(int);ref,meta=reference(points[ids],full[:count],s);r['reference']=dict(metadata=meta,error=distribution(np.linalg.norm(mapped[ids]-ref,axis=1)));raw.update(ref_ids=ids,reference=ref)

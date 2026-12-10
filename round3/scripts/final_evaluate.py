@@ -17,7 +17,7 @@ def main():
     cert=json.loads((ROOT/'experiments/reference_certification.json').read_text());assert cert['passed']
     lock=ROOT/'experiments/final_selection.json'
     if not lock.exists():
-        choice=provisional();choice.update(source_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),policy='Selected only from development/validation by preregistered rule; applications and speed are reported as separate limitations, no new holdout selection.',hashes={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in ['configs/frozen_manifest.json','configs/application_manifest.json','configs/application_driver_manifest_v2.json','solvers/core.glsl','solvers/runtime.py','gpu/runner.py','scripts/final_evaluate.py']})
+        choice=provisional();choice.update(source_commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),policy='Selected only from development/validation by preregistered rule; applications and speed are reported as separate limitations, no new holdout selection.',hashes={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in ['configs/frozen_manifest.json','configs/application_manifest.json','configs/application_driver_manifest_v2.json','configs/application_driver_manifest_v3.json','solvers/core.glsl','solvers/runtime.py','gpu/runner.py','scripts/final_evaluate.py']})
         lock.write_text(json.dumps(choice,indent=2))
         subprocess.run(['git','add','round3/experiments/final_selection.json'],check=True);subprocess.run(['git','commit','-m','Lock round3 selection before fresh heldout evaluation'],check=True)
     choice=json.loads(lock.read_text());s=choice['kernel'];a=choice['alpha'];e=choice['events'];c=np.load(ROOT/'data/heldout/cases.npz')['cases']
@@ -44,7 +44,7 @@ def main():
         for count in [100,1000]:
             ref,m=sequence_reference(p[ids],st[:count],s);mapped=gpu.run(p,st[:count],'selected',s,a,e);back=gpu.run(mapped,inverse(st[:count]),'selected',s,a,e)
             np.savez_compressed(folder/f'heldout-{family}-{seed}-{count}.npz',points=p,mapped=mapped,back=back,ref_ids=ids,reference=ref)
-            rows.append(dict(family=family,seed=seed,count=count,method='selected',kernel=s,alpha=a,events=e,reverse=distribution(np.linalg.norm(back-p,axis=1)),reference=dict(metadata=m,error=distribution(np.linalg.norm(mapped[ids]-ref,axis=1))),invalid=int(np.sum(~np.isfinite(mapped)))))
+            rows.append(dict(driver_version=3,family=family,seed=seed,count=count,method='selected',kernel=s,alpha=a,events=e,reverse=distribution(np.linalg.norm(back-p,axis=1)),reference=dict(metadata=m,error=distribution(np.linalg.norm(mapped[ids]-ref,axis=1))),invalid=int(np.sum(~np.isfinite(mapped).all(axis=1)|~np.isfinite(back).all(axis=1))),invalid_forward=int(np.sum(~np.isfinite(mapped).all(axis=1))),invalid_reverse=int(np.sum(~np.isfinite(back).all(axis=1)))))
             print('HELDOUT SEQUENCE',family,count,rows[-1]['reference']['error'],flush=True);(ROOT/'experiments/heldout_sequences.json').write_text(json.dumps(rows,indent=2))
     (ROOT/'experiments/final_complete.json').write_text('{"complete":true}')
 

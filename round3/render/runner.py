@@ -60,8 +60,13 @@ for(uint j=0u;j<ns;j++){{{v4} ab=strokes[2u*j],r=strokes[2u*j+1u];p+=rdSegment(p
         # Chunk from the end because inverse RDF composition visits strokes
         # in reverse order. Host storage has exactly the declared state dtype.
         for end in range(len(strokes),0,-self.stroke_batch):
-            self.prepare(p,strokes[max(0,end-self.stroke_batch):end],s);self.dispatch(label,s,alpha,events);self.ctx.finish();p=self.read()
-            if self.ctx.error!='GL_NO_ERROR' or not np.isfinite(p).all() or not np.array_equal(p[-1:],sentinel):raise RuntimeError('Sequence GPU execution failed: GL, finite-output or exterior-sentinel check')
+            valid=np.isfinite(p).all(axis=1)
+            self.prepare(p[valid],strokes[max(0,end-self.stroke_batch):end],s);self.dispatch(label,s,alpha,events);self.ctx.finish();result=self.read()
+            if self.ctx.error!='GL_NO_ERROR' or not np.array_equal(result[-1:],sentinel):raise RuntimeError('Sequence GPU execution failed: GL or exterior-sentinel check')
+            # A numerical failure is terminal for that independent sample. Keep
+            # its NaNs in the returned array and do not feed them through later
+            # GPU loops. Callers must count both forward and reverse failures.
+            p[valid]=result
         return p[:-1].copy()
 
 class Renderer:

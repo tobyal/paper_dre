@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "phase": "Before corrected sequence reevaluation and fresh heldout",
+  "reason": "Mixed cluster1000 reverse produced one NaN sample with healthy exterior sentinel and GL_NO_ERROR; this is a numerical failure, not a failed GPU dispatch.",
+  "fix": "Preserve NaNs as terminal per-sample failure; process other independent points; explicitly count forward and reverse invalid samples. No candidate change or parameter retuning.",
+  "affected": "All sequences reexecuted; Renderer and throughput library byte-identical to v2, so v2 frame and original throughput measurements preserved.",
+  "files": {
+    "render/runner.py": "2ceff1df57adc044004b1faf6bcb92be3fb40fee798e196a6e7abd0b40c23f7a",
+    "scripts/sequences.py": "1a05ca7cd56d4352d557d7865235697db35f2923f4df9067b1dbf5bd05b565ad",
+    "scripts/final_evaluate.py": "f28bca3a1fdf5d82ea6d845bee946050804502ce5dd53139518b0f93f565da8e",
+    "scripts/verify_frozen.py": "5a5d816069291b644353aef89bcabfb14d005a495e15b02cfb68be373cff0417",
+    "tests/test_sequence_failure_accounting.py": "cc98c7a1fccce7ee0f708ea52758e5090c6662710ffa937982c5528444887720"
+  },
+  "unchanged_components": {
+    "library": "2f657baa5b078825e6fe0d1fae72892fefbc82f423faad5a8569063a9726cea0",
+    "Renderer": "6e1e16d13c2dd2e342b7468d010a16a910c65f55a1bc0144c5d799e134a24781"
+  }
+}

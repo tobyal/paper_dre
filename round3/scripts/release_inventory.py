@@ -12,7 +12,7 @@ def sha(path):
 def main():
     assert (ROOT/'experiments/final_complete.json').exists();assert (ROOT/'experiments/clean_reproduction.json').exists()
     rows=[]
-    for folder in [ROOT/'data/cache',ROOT/'outputs']:
+    for folder in [ROOT/'data/cache',ROOT/'outputs',ROOT/'archive']:
         for path in sorted(folder.rglob('*')):
             if path.is_file():rows.append(dict(path=str(path.relative_to(ROOT)),bytes=path.stat().st_size,sha256=sha(path)))
     inventory=ROOT/'experiments/artifact_inventory.json';inventory.write_text(json.dumps(dict(scope='Round3 reference caches and numerical/visual output artifacts; build binaries and detached worktree excluded',count=len(rows),total_bytes=sum(r['bytes'] for r in rows),files=rows),indent=2))

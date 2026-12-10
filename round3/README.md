@@ -40,7 +40,7 @@ Smoke（352 点，实际重新执行 GPU）：
 不要反复执行 `freeze`、`application_inputs` 或 `final_evaluate` 来重选参数。
 已有正式 run 保留原始值；普通复现入口不覆盖它们。
 
-研究流水线依次为 `search`、`profile`、`sequences`、`images`、
+研究流水线依次为 `search`、`profile`、`profile_application_v2`、`sequences`、`images`、
 `final_evaluate`。`certify_reference`、`support_audit`、
 `sequence_references_all` 提供独立补充证据，`report` 从已完成产物生成
 表格与科学图。完整实验成本较高，尤其 A6000 全双精度渲染。
@@ -56,3 +56,8 @@ E3 只跳过普通 RK4 步已到达后方外部后的零速度尾段，**不是�
 `experiments/artifact_inventory.json` 记录 SHA256；脚本可重建。
 公开图像是官方场景重建。独立参考图像仅覆盖明确标注的小裁剪区，
 其参考缓存来自冻结第二轮，第三轮候选位移重新在 GPU 执行。
+
+应用驱动 v1 的密集长调用曾产生未报错的全零输出；异常产物和代码完整保留在
+`archive/application_v1/`。v2 采用有界调度和输出哨兵，新增 manifest 与 3 项回归测试，
+受影响的序列、帧和图像全部重评。`profile_application_v2` 是本次版本化修复工具，
+复用已冻结且 shader 未改变的吞吐数据，仅重测帧管线；不要据此声称重新测了全部吞吐。

@@ -1,0 +1,1426 @@
+[
+  {
+    "scene": "single",
+    "method": "official_mask",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.004756053909659386,
+    "compile_seconds": 0.002195250242948532,
+    "device_ms": 0.135264,
+    "compute_wall_seconds": 0.002188136801123619,
+    "read_seconds": 0.02715742029249668,
+    "encode_seconds": 0.4502842575311661,
+    "offline_seconds": 0.4843886364251375,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.012705802917480469,
+      "psnr": 18.959978853862857,
+      "global_ssim": 0.9396656849422425
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "single",
+    "method": "original_unmasked",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0041435398161411285,
+    "compile_seconds": 0.001401953399181366,
+    "device_ms": 0.178976,
+    "compute_wall_seconds": 0.0007156785577535629,
+    "read_seconds": 0.018285296857357025,
+    "encode_seconds": 0.4589471146464348,
+    "offline_seconds": 0.4820933826267719,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.012705802917480469,
+      "psnr": 18.959978853862857,
+      "global_ssim": 0.9396656849422425
+    }
+  },
+  {
+    "scene": "single",
+    "method": "mixed",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.1,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.004595723003149033,
+    "compile_seconds": 0.0017746146768331528,
+    "device_ms": 0.785248,
+    "compute_wall_seconds": 0.0014499034732580185,
+    "read_seconds": 0.01571059785783291,
+    "encode_seconds": 0.45176840759813786,
+    "offline_seconds": 0.4735268224030733,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04106616973876953,
+      "psnr": 13.86515802110802,
+      "global_ssim": 0.8056985497021447
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.03400707244873047,
+      "psnr": 14.684307533682578,
+      "global_ssim": 0.839702892065512
+    }
+  },
+  {
+    "scene": "single",
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.008563047274947166,
+    "compile_seconds": 0.002863408997654915,
+    "device_ms": 193.99344,
+    "compute_wall_seconds": 0.1955813616514206,
+    "read_seconds": 0.012446260079741478,
+    "encode_seconds": 0.4245803542435169,
+    "offline_seconds": 0.6411736272275448,
+    "finite": true,
+    "precision": "double world state until final float color evaluation",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04106903076171875,
+      "psnr": 13.864855464719925,
+      "global_ssim": 0.8056884154366162
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.03400993347167969,
+      "psnr": 14.683942176089026,
+      "global_ssim": 0.8396922279355437
+    }
+  },
+  {
+    "scene": "single",
+    "method": "bernstein_mixed",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.3662178236991167,
+    "compile_seconds": 0.36103894002735615,
+    "device_ms": 1.1608,
+    "compute_wall_seconds": 0.001842644065618515,
+    "read_seconds": 0.0174375232309103,
+    "encode_seconds": 0.4194446038454771,
+    "offline_seconds": 0.8049441240727901,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.039786338806152344,
+      "psnr": 14.002660233929845,
+      "global_ssim": 0.8119515975121865
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.03450775146484375,
+      "psnr": 14.620833385417617,
+      "global_ssim": 0.8375139840175678
+    }
+  },
+  {
+    "scene": "single",
+    "method": "official_mask",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0024843141436576843,
+    "compile_seconds": 0.00022479332983493805,
+    "device_ms": 0.474592,
+    "compute_wall_seconds": 0.0009319409728050232,
+    "read_seconds": 0.00908711925148964,
+    "encode_seconds": 0.45739116333425045,
+    "offline_seconds": 0.4698963537812233,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.00902828574180603,
+      "psnr": 20.44394704121769,
+      "global_ssim": 0.9557141844880548
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "single",
+    "method": "original_unmasked",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0028445161879062653,
+    "compile_seconds": 0.00012500397861003876,
+    "device_ms": 0.687488,
+    "compute_wall_seconds": 0.001107165589928627,
+    "read_seconds": 0.0175623781979084,
+    "encode_seconds": 0.545535022392869,
+    "offline_seconds": 0.5670514069497585,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.00902828574180603,
+      "psnr": 20.44394704121769,
+      "global_ssim": 0.9557141844880548
+    }
+  },
+  {
+    "scene": "single",
+    "method": "mixed",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.1,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0032661836594343185,
+    "compile_seconds": 0.0001126360148191452,
+    "device_ms": 3.147904,
+    "compute_wall_seconds": 0.003516772761940956,
+    "read_seconds": 0.01263599842786789,
+    "encode_seconds": 0.40396599285304546,
+    "offline_seconds": 0.42338669300079346,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03526216745376587,
+      "psnr": 14.52690996509756,
+      "global_ssim": 0.8273140261794475
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.031721800565719604,
+      "psnr": 14.986421696027632,
+      "global_ssim": 0.8437198950386122
+    }
+  },
+  {
+    "scene": "single",
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.004584867507219315,
+    "compile_seconds": 0.0001048017293214798,
+    "device_ms": 658.284224,
+    "compute_wall_seconds": 0.6587053965777159,
+    "read_seconds": 0.012020474299788475,
+    "encode_seconds": 0.4033048450946808,
+    "offline_seconds": 1.0786183811724186,
+    "finite": true,
+    "precision": "double world state until final float color evaluation",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03526245057582855,
+      "psnr": 14.526875095472466,
+      "global_ssim": 0.8273136304896751
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.031721606850624084,
+      "psnr": 14.98644821711169,
+      "global_ssim": 0.8437217524000412
+    }
+  },
+  {
+    "scene": "single",
+    "method": "bernstein_mixed",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.00451565720140934,
+    "compile_seconds": 9.99104231595993e-05,
+    "device_ms": 5.04048,
+    "compute_wall_seconds": 0.005421280860900879,
+    "read_seconds": 0.009926222264766693,
+    "encode_seconds": 0.4039843901991844,
+    "offline_seconds": 0.4238508343696594,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03428693115711212,
+      "psnr": 14.648713845606284,
+      "global_ssim": 0.8323638827811994
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.032095715403556824,
+      "psnr": 14.935529395823085,
+      "global_ssim": 0.842137551094123
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "official_mask",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.08583447150886059,
+    "compile_seconds": 0.08312397263944149,
+    "device_ms": 0.237888,
+    "compute_wall_seconds": 0.0005398113280534744,
+    "read_seconds": 0.012222671881318092,
+    "encode_seconds": 0.46359789557754993,
+    "offline_seconds": 0.5621973648667336,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.00446591479703784,
+      "psnr": 23.500895668734678,
+      "global_ssim": 0.9760956802387137
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "original_unmasked",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.10213503986597061,
+    "compile_seconds": 0.09946450404822826,
+    "device_ms": 0.375264,
+    "compute_wall_seconds": 0.0006479267030954361,
+    "read_seconds": 0.016966426745057106,
+    "encode_seconds": 0.5067631211131811,
+    "offline_seconds": 0.6265144925564528,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.00446591479703784,
+      "psnr": 23.500895668734678,
+      "global_ssim": 0.9760956802387137
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "mixed",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.1,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.256945613771677,
+    "compile_seconds": 0.2534558493643999,
+    "device_ms": 1.561536,
+    "compute_wall_seconds": 0.0018212534487247467,
+    "read_seconds": 0.01539871096611023,
+    "encode_seconds": 0.44310783967375755,
+    "offline_seconds": 0.7172755375504494,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.015334644354879856,
+      "psnr": 18.14326291836974,
+      "global_ssim": 0.9179120760644209
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.01550836768001318,
+      "psnr": 18.0943391107546,
+      "global_ssim": 0.9169748402938366
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0069078803062438965,
+    "compile_seconds": 0.002561096101999283,
+    "device_ms": 476.443872,
+    "compute_wall_seconds": 0.47789386101067066,
+    "read_seconds": 0.016092713922262192,
+    "encode_seconds": 0.44036769680678844,
+    "offline_seconds": 0.9412643648684025,
+    "finite": true,
+    "precision": "double world state until final float color evaluation",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.015334091149270535,
+      "psnr": 18.143419595284886,
+      "global_ssim": 0.9179150504193646
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.015508129261434078,
+      "psnr": 18.094405877722824,
+      "global_ssim": 0.9169761155025558
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "bernstein_mixed",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.25531996600329876,
+    "compile_seconds": 0.25048667192459106,
+    "device_ms": 2.52976,
+    "compute_wall_seconds": 0.0028054993599653244,
+    "read_seconds": 0.010552207008004189,
+    "encode_seconds": 0.4346453472971916,
+    "offline_seconds": 0.7033258099108934,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.014652286656200886,
+      "psnr": 18.34094593420784,
+      "global_ssim": 0.9215562336060702
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.01565518043935299,
+      "psnr": 18.053419224026253,
+      "global_ssim": 0.9161797064855307
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "official_mask",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.004166757687926292,
+    "compile_seconds": 0.00015925057232379913,
+    "device_ms": 1.196512,
+    "compute_wall_seconds": 0.0015603825449943542,
+    "read_seconds": 0.011728847399353981,
+    "encode_seconds": 0.43751499615609646,
+    "offline_seconds": 0.4549740795046091,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.003976917359977961,
+      "psnr": 24.00453433524568,
+      "global_ssim": 0.978595024373201
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "original_unmasked",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.002925591543316841,
+    "compile_seconds": 0.00012395530939102173,
+    "device_ms": 2.71184,
+    "compute_wall_seconds": 0.0031242258846759796,
+    "read_seconds": 0.013096297159790993,
+    "encode_seconds": 0.4363723434507847,
+    "offline_seconds": 0.45552275888621807,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.003976917359977961,
+      "psnr": 24.00453433524568,
+      "global_ssim": 0.978595024373201
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "mixed",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.1,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0027121398597955704,
+    "compile_seconds": 0.00012331455945968628,
+    "device_ms": 6.30768,
+    "compute_wall_seconds": 0.006724903360009193,
+    "read_seconds": 0.01740225963294506,
+    "encode_seconds": 0.41441713459789753,
+    "offline_seconds": 0.44125961139798164,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.014590270817279816,
+      "psnr": 18.359366468756594,
+      "global_ssim": 0.9214631226764037
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.014812496490776539,
+      "psnr": 18.293717395343656,
+      "global_ssim": 0.9202626325629827
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.004431016743183136,
+    "compile_seconds": 0.00013796240091323853,
+    "device_ms": 1693.951808,
+    "compute_wall_seconds": 1.6943721696734428,
+    "read_seconds": 0.014778409153223038,
+    "encode_seconds": 0.47483231127262115,
+    "offline_seconds": 2.1884160432964563,
+    "finite": true,
+    "precision": "double world state until final float color evaluation",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.014590741135179996,
+      "psnr": 18.35922647603178,
+      "global_ssim": 0.9214606597629472
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.014812469482421875,
+      "psnr": 18.29372531405614,
+      "global_ssim": 0.9202628407641542
+    }
+  },
+  {
+    "scene": "cross",
+    "method": "bernstein_mixed",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.005124807357788086,
+    "compile_seconds": 0.0001552775502204895,
+    "device_ms": 10.062848,
+    "compute_wall_seconds": 0.010491851717233658,
+    "read_seconds": 0.014737866818904877,
+    "encode_seconds": 0.49214633740484715,
+    "offline_seconds": 0.5225032176822424,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.01392113883048296,
+      "psnr": 18.56325235446438,
+      "global_ssim": 0.9250614515634571
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.014963834546506405,
+      "psnr": 18.2495710239421,
+      "global_ssim": 0.91944420959964
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "official_mask",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.10280680656433105,
+    "compile_seconds": 0.09992183186113834,
+    "device_ms": 2.437888,
+    "compute_wall_seconds": 0.002877095714211464,
+    "read_seconds": 0.014553656801581383,
+    "encode_seconds": 0.5421834327280521,
+    "offline_seconds": 0.6624234896153212,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.01809527538716793,
+      "psnr": 17.424348030936464,
+      "global_ssim": 0.8892697234624092
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "original_unmasked",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.1177303958684206,
+    "compile_seconds": 0.11497996933758259,
+    "device_ms": 4.733216,
+    "compute_wall_seconds": 0.006629340350627899,
+    "read_seconds": 0.012880118563771248,
+    "encode_seconds": 0.544081186875701,
+    "offline_seconds": 0.6813242323696613,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.01809527538716793,
+      "psnr": 17.424348030936464,
+      "global_ssim": 0.8892697234624092
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "mixed",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.1,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.28603080846369267,
+    "compile_seconds": 0.2824541311711073,
+    "device_ms": 21.42,
+    "compute_wall_seconds": 0.022396478801965714,
+    "read_seconds": 0.01627221889793873,
+    "encode_seconds": 0.5522256772965193,
+    "offline_seconds": 0.8769280146807432,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.05129210650920868,
+      "psnr": 12.899494645813645,
+      "global_ssim": 0.6861713736650197
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.047786857932806015,
+      "psnr": 13.206915241413725,
+      "global_ssim": 0.7076146519029548
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.438106294721365,
+    "compile_seconds": 0.43319691345095634,
+    "device_ms": 2954.489568,
+    "compute_wall_seconds": 2.9550071358680725,
+    "read_seconds": 0.01870839297771454,
+    "encode_seconds": 0.5417712479829788,
+    "offline_seconds": 3.9535949900746346,
+    "finite": true,
+    "precision": "double world state until final float color evaluation",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.05129459127783775,
+      "psnr": 12.899284263507184,
+      "global_ssim": 0.6861554290870203
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.047788720577955246,
+      "psnr": 13.206745964591601,
+      "global_ssim": 0.7076027665253082
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "bernstein_mixed",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.3053778298199177,
+    "compile_seconds": 0.29957592114806175,
+    "device_ms": 42.069568,
+    "compute_wall_seconds": 0.04248893819749355,
+    "read_seconds": 0.018551763147115707,
+    "encode_seconds": 0.557505052536726,
+    "offline_seconds": 0.9239257872104645,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0500979870557785,
+      "psnr": 13.001797237960375,
+      "global_ssim": 0.693584262370449
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.047529738396406174,
+      "psnr": 13.230345760547031,
+      "global_ssim": 0.7092892768997355
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "official_mask",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.02674608863890171,
+    "compile_seconds": 0.00014900974929332733,
+    "device_ms": 10.334496,
+    "compute_wall_seconds": 0.010658776387572289,
+    "read_seconds": 0.012569516897201538,
+    "encode_seconds": 0.558260990306735,
+    "offline_seconds": 0.6082393266260624,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.016789356246590614,
+      "psnr": 17.74965955673343,
+      "global_ssim": 0.8960276162017362
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "original_unmasked",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.00355365127325058,
+    "compile_seconds": 0.00016066431999206543,
+    "device_ms": 18.0048,
+    "compute_wall_seconds": 0.01857110671699047,
+    "read_seconds": 0.017811836674809456,
+    "encode_seconds": 0.5829932801425457,
+    "offline_seconds": 0.6229321304708719,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.016789356246590614,
+      "psnr": 17.74965955673343,
+      "global_ssim": 0.8960276162017362
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "mixed",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.1,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.003913426771759987,
+    "compile_seconds": 0.00016063079237937927,
+    "device_ms": 84.58048,
+    "compute_wall_seconds": 0.11545757949352264,
+    "read_seconds": 0.010983029380440712,
+    "encode_seconds": 0.5623745489865541,
+    "offline_seconds": 0.692731125280261,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04962600767612457,
+      "psnr": 13.042906616144748,
+      "global_ssim": 0.6927158648600298
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.046199288219213486,
+      "psnr": 13.35364715457926,
+      "global_ssim": 0.714008074856052
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.006672358140349388,
+    "compile_seconds": 0.00022315233945846558,
+    "device_ms": 4294.967295,
+    "compute_wall_seconds": 11.540399393066764,
+    "read_seconds": 0.01700880378484726,
+    "encode_seconds": 0.5769764445722103,
+    "offline_seconds": 12.141060845926404,
+    "finite": true,
+    "precision": "double world state until final float color evaluation",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04962600767612457,
+      "psnr": 13.042906616144748,
+      "global_ssim": 0.6927158648600298
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.046199288219213486,
+      "psnr": 13.35364715457926,
+      "global_ssim": 0.714008074856052
+    }
+  },
+  {
+    "scene": "random20",
+    "method": "bernstein_mixed",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.006486648693680763,
+    "compile_seconds": 0.00012160837650299072,
+    "device_ms": 0.0,
+    "compute_wall_seconds": 0.06817012652754784,
+    "read_seconds": 0.014216205105185509,
+    "encode_seconds": 0.5598947275429964,
+    "offline_seconds": 0.6487700678408146,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04962600767612457,
+      "psnr": 13.042906616144748,
+      "global_ssim": 0.6927158648600298
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.046199288219213486,
+      "psnr": 13.35364715457926,
+      "global_ssim": 0.714008074856052
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "official_mask",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.004382777959108353,
+    "compile_seconds": 0.00014828890562057495,
+    "device_ms": 42.475072,
+    "compute_wall_seconds": 0.047094158828258514,
+    "read_seconds": 0.014009438455104828,
+    "encode_seconds": 0.5678404998034239,
+    "offline_seconds": 0.6333289686590433,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.04357728362083435,
+      "psnr": 13.607398448848539,
+      "global_ssim": 0.6960036753614801
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "original_unmasked",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.0027066953480243683,
+    "compile_seconds": 0.00014853477478027344,
+    "device_ms": 51.259488,
+    "compute_wall_seconds": 0.05193307623267174,
+    "read_seconds": 0.013189556077122688,
+    "encode_seconds": 0.5720830354839563,
+    "offline_seconds": 0.6399153713136911,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.04357728362083435,
+      "psnr": 13.607398448848539,
+      "global_ssim": 0.6960036753614801
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "mixed",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.1,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.003951484337449074,
+    "compile_seconds": 0.0001568663865327835,
+    "device_ms": 284.273664,
+    "compute_wall_seconds": 0.2870514187961817,
+    "read_seconds": 0.011200180277228355,
+    "encode_seconds": 0.5710822120308876,
+    "offline_seconds": 0.8732881713658571,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0823717787861824,
+      "psnr": 10.84221555496438,
+      "global_ssim": 0.42579646450103437
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07760368287563324,
+      "psnr": 11.101176677287775,
+      "global_ssim": 0.4592616909204058
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.006335513666272163,
+    "compile_seconds": 0.00018115714192390442,
+    "device_ms": 4294.967295,
+    "compute_wall_seconds": 17.65365970879793,
+    "read_seconds": 0.019008193165063858,
+    "encode_seconds": 0.6117506753653288,
+    "offline_seconds": 18.290756763890386,
+    "finite": true,
+    "precision": "double world state until final float color evaluation",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0823717787861824,
+      "psnr": 10.84221555496438,
+      "global_ssim": 0.42579646450103437
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07760368287563324,
+      "psnr": 11.101176677287775,
+      "global_ssim": 0.4592616909204058
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "bernstein_mixed",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "prepare_seconds": 0.00621563196182251,
+    "compile_seconds": 0.00013278424739837646,
+    "device_ms": 0.0,
+    "compute_wall_seconds": 0.08731302805244923,
+    "read_seconds": 0.012595616281032562,
+    "encode_seconds": 0.617908300831914,
+    "offline_seconds": 0.7240345552563667,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0823717787861824,
+      "psnr": 10.84221555496438,
+      "global_ssim": 0.42579646450103437
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07760368287563324,
+      "psnr": 11.101176677287775,
+      "global_ssim": 0.4592616909204058
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "official_mask",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.0020317696034908295,
+    "compile_seconds": 0.0001139231026172638,
+    "device_ms": 132.4024,
+    "compute_wall_seconds": 0.13904376327991486,
+    "read_seconds": 0.01222032867372036,
+    "encode_seconds": 0.5200738832354546,
+    "offline_seconds": 0.673372058197856,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.03801770508289337,
+      "psnr": 14.20014102618312,
+      "global_ssim": 0.7232638769774608
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "original_unmasked",
+    "kernel": null,
+    "alpha": 0.1,
+    "events": 2,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.002936244010925293,
+    "compile_seconds": 0.00015602819621562958,
+    "device_ms": 209.262624,
+    "compute_wall_seconds": 0.20994793064892292,
+    "read_seconds": 0.009997272863984108,
+    "encode_seconds": 0.5278247445821762,
+    "offline_seconds": 0.750708919018507,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.0,
+      "psnr": Infinity,
+      "global_ssim": 1.0
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.03801770508289337,
+      "psnr": 14.20014102618312,
+      "global_ssim": 0.7232638769774608
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "mixed",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.1,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.003691859543323517,
+    "compile_seconds": 0.00015041232109069824,
+    "device_ms": 1114.274592,
+    "compute_wall_seconds": 1.1162221524864435,
+    "read_seconds": 0.01018020324409008,
+    "encode_seconds": 0.5280742570757866,
+    "offline_seconds": 1.658170823007822,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.07651518285274506,
+      "psnr": 11.162523795533229,
+      "global_ssim": 0.44337239307112863
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07167991250753403,
+      "psnr": 11.446025334452388,
+      "global_ssim": 0.4784284345970644
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "selected",
+    "kernel": {
+      "family": "quintic",
+      "rc": 10.0,
+      "r0": 5.0,
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true,
+      "state": "float64",
+      "io": "float64"
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.005886176601052284,
+    "compile_seconds": 0.0001460481435060501,
+    "device_ms": 4294.967295,
+    "compute_wall_seconds": 20.355791633948684,
+    "read_seconds": 0.018024491146206856,
+    "encode_seconds": 0.5258263722062111,
+    "offline_seconds": 20.90553251467645,
+    "finite": true,
+    "precision": "double world state until final float color evaluation",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.07651518285274506,
+      "psnr": 11.162523795533229,
+      "global_ssim": 0.44337239307112863
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07167991250753403,
+      "psnr": 11.446025334452388,
+      "global_ssim": 0.4784284345970644
+    }
+  },
+  {
+    "scene": "random100",
+    "method": "bernstein_mixed",
+    "kernel": {
+      "family": "bernstein",
+      "rc": 10.0,
+      "r0": 5.0,
+      "a": [
+        0.13437948281744821,
+        0.04548825115246455,
+        0.8201322660300873
+      ],
+      "coordinates": "float64",
+      "compensated": true,
+      "support64": true
+    },
+    "alpha": 0.05,
+    "events": 3,
+    "width": 512,
+    "height": 512,
+    "spp": 16,
+    "prepare_seconds": 0.007821423932909966,
+    "compile_seconds": 0.00010432116687297821,
+    "device_ms": 0.0,
+    "compute_wall_seconds": 0.5621631667017937,
+    "read_seconds": 0.010394129902124405,
+    "encode_seconds": 0.5410012807697058,
+    "offline_seconds": 1.1213821768760681,
+    "finite": true,
+    "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+    "input_sampling": "same float32 subpixel positions and original colors/scenes",
+    "behavior_vs_original_unmasked": {
+      "mse": 0.07651518285274506,
+      "psnr": 11.162523795533229,
+      "global_ssim": 0.44337239307112863
+    },
+    "behavior_vs_official_mask": {
+      "mse": 0.07167991250753403,
+      "psnr": 11.446025334452388,
+      "global_ssim": 0.4784284345970644
+    }
+  }
+]

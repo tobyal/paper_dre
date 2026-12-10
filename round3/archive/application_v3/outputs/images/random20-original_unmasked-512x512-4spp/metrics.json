@@ -1,0 +1,20 @@
+{
+  "scene": "random20",
+  "method": "original_unmasked",
+  "kernel": null,
+  "alpha": 0.1,
+  "events": 2,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.1177303958684206,
+  "compile_seconds": 0.11497996933758259,
+  "device_ms": 4.733216,
+  "compute_wall_seconds": 0.006629340350627899,
+  "read_seconds": 0.012880118563771248,
+  "encode_seconds": 0.544081186875701,
+  "offline_seconds": 0.6813242323696613,
+  "finite": true,
+  "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

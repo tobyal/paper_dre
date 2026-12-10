@@ -1,0 +1,27 @@
+{
+  "scene": "single",
+  "method": "mixed",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0,
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true
+  },
+  "alpha": 0.1,
+  "events": 3,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.004595723003149033,
+  "compile_seconds": 0.0017746146768331528,
+  "device_ms": 0.785248,
+  "compute_wall_seconds": 0.0014499034732580185,
+  "read_seconds": 0.01571059785783291,
+  "encode_seconds": 0.45176840759813786,
+  "offline_seconds": 0.4735268224030733,
+  "finite": true,
+  "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

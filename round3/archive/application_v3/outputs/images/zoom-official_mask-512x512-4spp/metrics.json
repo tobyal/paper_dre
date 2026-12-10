@@ -1,0 +1,20 @@
+{
+  "scene": "zoom",
+  "method": "official_mask",
+  "kernel": null,
+  "alpha": 0.1,
+  "events": 2,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.25646594539284706,
+  "compile_seconds": 0.2545215804129839,
+  "device_ms": 19.442688,
+  "compute_wall_seconds": 0.028578663244843483,
+  "read_seconds": 0.012397436425089836,
+  "encode_seconds": 0.43738956935703754,
+  "offline_seconds": 0.7348349466919899,
+  "finite": true,
+  "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

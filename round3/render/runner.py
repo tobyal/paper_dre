@@ -73,7 +73,11 @@ class Renderer:
     def __init__(self,ctx=None):
         self.ctx=GPU(ctx).ctx;self.cache={};self.bufs=[];self.n=0;self.stroke_buffers={}
     def prepare(self,scene,label,s,width,height,spp,alpha=.1,events=3):
-        cfg=inherited_scenes()[scene];lib=library(label,s,alpha,events,True);wide=bool(s and s.get('io')=='float64' and 'rdSegment(' in scene_code(cfg));self.world_wide=wide
+        cfg=inherited_scenes()[scene];self.candidate_applied='strokes' in cfg
+        # Compound control patterns call finite rdSegment internally as well as
+        # infinite RDFs. Keep the entire inherited control library unchanged.
+        lib=library(label,s,alpha,events,True) if self.candidate_applied else inherited_library('official_mask',None,.1,2,True)
+        wide=bool(self.candidate_applied and s and s.get('io')=='float64');self.world_wide=wide
         color={'paint':'paintChocolate(colorp)','grid':'vec3(1.-step(.035,min(abs(fract(colorp.x*5.)-.5),abs(fract(colorp.y*5.)-.5))))','stripes':'mix(vec3(.08,.16,.26),vec3(.95,.65,.22),step(0.,sin(35.*colorp.y+2.*sin(12.*colorp.x))))'}[cfg['color']]
         if 'strokes' in cfg:
             operation='for(uint j=0u;j<nstrokes;j++){vec4 ab=strokeData[2u*j],er=strokeData[2u*j+1u];p+=rdSegment(p,er.x,ab.xy,ab.zw);}'
@@ -107,27 +111,32 @@ colors[i]=vec4(sample_index==spp-1?rgb/float(spp):rgb,1);if(sample_index==0)fiel
         for k,v in dict(width=width,height=height,spp=spp,domain=tuple(cfg['domain'])).items():self.sh[k]=v
         if 'nstrokes' in self.sh:self.sh['nstrokes']=len(cfg.get('strokes',[]))
         self.width=width;self.height=height;self.spp=spp;self.stroke_count=max(1,len(cfg.get('strokes',[])))
-    def dispatch(self):
+    def dispatch(self,measure=False):
         # Bound each dispatch by one supersample and a finite pixel tile. The
         # accumulated float color is divided only after the final sample,
         # preserving the original ordered sum and final normalization.
-        tile=max(128,(1048576//self.stroke_count//128)*128)
+        tile=max(128,(1048576//self.stroke_count//128)*128);queries=[]
         for sample in range(self.spp):
             self.sh['sample_index']=sample
             for first in range(0,self.n,tile):
-                self.sh['first_pixel']=first;self.sh.run(group_x=(min(tile,self.n-first)+127)//128);self.ctx.memory_barrier()
+                self.sh['first_pixel']=first
+                if measure:
+                    with self.ctx.query(time=True) as q:self.sh.run(group_x=(min(tile,self.n-first)+127)//128);self.ctx.memory_barrier()
+                    self.ctx.finish();queries.append(q.elapsed)
+                else:self.sh.run(group_x=(min(tile,self.n-first)+127)//128);self.ctx.memory_barrier()
+        return queries if measure else None
     def read(self):
         arrays=[np.frombuffer(b.read(),dtype='f4').reshape(self.height,self.width,4).copy() for b in self.bufs]
         if self.ctx.error!='GL_NO_ERROR' or not all(np.isfinite(a).all() for a in arrays) or not np.any(arrays[1][:,:,:2]!=0):raise RuntimeError('Render GPU execution failed: GL, finite-output or nonzero-field check')
         return arrays
     def render(self,scene,label,s=None,width=512,height=512,spp=4,alpha=.1,events=3,save=True):
         t=time.perf_counter();self.prepare(scene,label,s,width,height,spp,alpha,events);prep=time.perf_counter()-t;t=time.perf_counter()
-        with self.ctx.query(time=True) as query:self.dispatch()
-        self.ctx.finish();device=query.elapsed/1e6;compute=time.perf_counter()-t;t=time.perf_counter();rgb,field=self.read();read_s=time.perf_counter()-t;t=time.perf_counter()
+        queries=self.dispatch(measure=True)
+        self.ctx.finish();valid_timer=all(0<q<4294967295 for q in queries);device=sum(queries)/1e6 if valid_timer else None;compute=time.perf_counter()-t;t=time.perf_counter();rgb,field=self.read();read_s=time.perf_counter()-t;t=time.perf_counter()
         path=ROOT/'outputs/images'/f'{scene}-{label}-{width}x{height}-{spp}spp'
         if save:
             path.mkdir(parents=True,exist_ok=True);col=np.clip(rgb[:,:,:3],0,1);srgb=np.where(col<=.0031308,12.92*col,1.055*col**(1/2.4)-.055)
             Image.fromarray(np.uint8(srgb*255+.5)).save(path/'image.png');np.savez_compressed(path/'fields.npz',rgb=rgb[:,:,:3],field=field)
-        m=dict(scene=scene,method=label,kernel=s,alpha=alpha,events=events,width=width,height=height,spp=spp,prepare_seconds=prep,compile_seconds=self.compile_s,device_ms=device,compute_wall_seconds=compute,read_seconds=read_s,encode_seconds=time.perf_counter()-t,offline_seconds=prep+compute+read_s+time.perf_counter()-t,finite=bool(np.isfinite(rgb).all() and np.isfinite(field).all()),precision='double world state until final float color evaluation' if self.world_wide else 'float world state (infinite-only scenes keep inherited arithmetic)',input_sampling='same float32 subpixel positions and original colors/scenes')
+        m=dict(driver_version=4,candidate_applied=self.candidate_applied,scene=scene,method=label,kernel=s,alpha=alpha,events=events,width=width,height=height,spp=spp,prepare_seconds=prep,compile_seconds=self.compile_s,device_ms=device,device_query_valid=valid_timer,device_query_ns=queries,device_timer_protocol='Sum of per-dispatch queries, each strictly between zero and observed 32-bit saturation sentinel; synchronization cost in compute_wall_seconds',compute_wall_seconds=compute,read_seconds=read_s,encode_seconds=time.perf_counter()-t,offline_seconds=prep+compute+read_s+time.perf_counter()-t,finite=bool(np.isfinite(rgb).all() and np.isfinite(field).all()),precision='double world state until final float color evaluation' if self.world_wide else 'float world state; compound controls use full inherited official library',input_sampling='same float32 subpixel positions and original colors/scenes')
         if save:(path/'metrics.json').write_text(json.dumps(m,indent=2))
         return m,rgb,field

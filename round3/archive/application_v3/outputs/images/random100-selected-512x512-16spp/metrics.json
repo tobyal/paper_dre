@@ -1,0 +1,29 @@
+{
+  "scene": "random100",
+  "method": "selected",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0,
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true,
+    "state": "float64",
+    "io": "float64"
+  },
+  "alpha": 0.05,
+  "events": 3,
+  "width": 512,
+  "height": 512,
+  "spp": 16,
+  "prepare_seconds": 0.005886176601052284,
+  "compile_seconds": 0.0001460481435060501,
+  "device_ms": 4294.967295,
+  "compute_wall_seconds": 20.355791633948684,
+  "read_seconds": 0.018024491146206856,
+  "encode_seconds": 0.5258263722062111,
+  "offline_seconds": 20.90553251467645,
+  "finite": true,
+  "precision": "double world state until final float color evaluation",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

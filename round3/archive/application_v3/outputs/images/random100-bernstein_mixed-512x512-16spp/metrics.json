@@ -1,0 +1,32 @@
+{
+  "scene": "random100",
+  "method": "bernstein_mixed",
+  "kernel": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ],
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true
+  },
+  "alpha": 0.05,
+  "events": 3,
+  "width": 512,
+  "height": 512,
+  "spp": 16,
+  "prepare_seconds": 0.007821423932909966,
+  "compile_seconds": 0.00010432116687297821,
+  "device_ms": 0.0,
+  "compute_wall_seconds": 0.5621631667017937,
+  "read_seconds": 0.010394129902124405,
+  "encode_seconds": 0.5410012807697058,
+  "offline_seconds": 1.1213821768760681,
+  "finite": true,
+  "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

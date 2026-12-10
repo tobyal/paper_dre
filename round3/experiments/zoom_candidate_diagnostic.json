@@ -1,0 +1,29 @@
+[
+  {
+    "method": "mixed",
+    "gl_error": "GL_NO_ERROR",
+    "invalid": [
+      0,
+      4
+    ],
+    "zero_positions": 0
+  },
+  {
+    "method": "selected",
+    "gl_error": "GL_NO_ERROR",
+    "invalid": [
+      0,
+      0
+    ],
+    "zero_positions": 0
+  },
+  {
+    "method": "bernstein_mixed",
+    "gl_error": "GL_NO_ERROR",
+    "invalid": [
+      0,
+      0
+    ],
+    "zero_positions": 0
+  }
+]

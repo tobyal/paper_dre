@@ -1,0 +1,32 @@
+{
+  "scene": "cross",
+  "method": "bernstein_mixed",
+  "kernel": {
+    "family": "bernstein",
+    "rc": 10.0,
+    "r0": 5.0,
+    "a": [
+      0.13437948281744821,
+      0.04548825115246455,
+      0.8201322660300873
+    ],
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true
+  },
+  "alpha": 0.05,
+  "events": 3,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.25531996600329876,
+  "compile_seconds": 0.25048667192459106,
+  "device_ms": 2.52976,
+  "compute_wall_seconds": 0.0028054993599653244,
+  "read_seconds": 0.010552207008004189,
+  "encode_seconds": 0.4346453472971916,
+  "offline_seconds": 0.7033258099108934,
+  "finite": true,
+  "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

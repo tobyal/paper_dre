@@ -1,0 +1,18 @@
+{
+  "version": 4,
+  "phase": "Before all-image reevaluation and first fresh heldout",
+  "reason": "Large-frame aggregate GPU queries returned 4294967295 or zero; compound zoom internally uses finite segments, so mixed wrapper unintentionally changed a declared inherited control and produced one nonfinite pixel.",
+  "fix": "Offline render sums valid per-dispatch GPU queries; full inherited official library used for compound control across all labels. Finite candidate scenes unchanged.",
+  "affected": "All images rerun. Numerical/sequence code byte-identical; v2 hot-frame benchmarks use single finite scene and unchanged default unmeasured dispatch call stream, so retained as v2 measurements. v2 cold-pipeline history remains explicitly versioned.",
+  "files": {
+    "render/runner.py": "5bcc96d0b2a1d39e11d288ee4398ae44dc09016f06fca87dfd3ec94f0e423f8a",
+    "scripts/images.py": "2529dbd2663bdb11a82ceb2691f3b4011ca62899758e8d61a15f894c9ad8a76a",
+    "scripts/final_evaluate.py": "9e305c618bd640500843b1bfe6b2b50dcf67a1fc2b594b8f01e6d63beddaeb8b",
+    "scripts/verify_frozen.py": "073dd49479eccaa1ff9e6ec6502289426a9234eff747db80718524364c537835",
+    "tests/test_compound_control.py": "3f63d308a14fa964d706ba0eefca963bb9b79b9d63a147ad0c7ded0f48a7165d"
+  },
+  "unchanged_components": {
+    "library": "2f657baa5b078825e6fe0d1fae72892fefbc82f423faad5a8569063a9726cea0",
+    "SequenceGPU": "9634cfcc1ba87a01a073736ae120ce0820198c3c6715074b0bfcd299d926430a"
+  }
+}

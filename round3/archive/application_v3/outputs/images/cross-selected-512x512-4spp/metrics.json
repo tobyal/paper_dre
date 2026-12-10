@@ -1,0 +1,29 @@
+{
+  "scene": "cross",
+  "method": "selected",
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0,
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true,
+    "state": "float64",
+    "io": "float64"
+  },
+  "alpha": 0.05,
+  "events": 3,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.0069078803062438965,
+  "compile_seconds": 0.002561096101999283,
+  "device_ms": 476.443872,
+  "compute_wall_seconds": 0.47789386101067066,
+  "read_seconds": 0.016092713922262192,
+  "encode_seconds": 0.44036769680678844,
+  "offline_seconds": 0.9412643648684025,
+  "finite": true,
+  "precision": "double world state until final float color evaluation",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

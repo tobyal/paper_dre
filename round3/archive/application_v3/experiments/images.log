@@ -1,0 +1,56 @@
+single 512 4 official_mask 0.135264
+single 512 4 original_unmasked 0.178976
+single 512 4 mixed 0.785248
+single 512 4 selected 193.99344
+single 512 4 bernstein_mixed 1.1608
+single 512 16 official_mask 0.474592
+single 512 16 original_unmasked 0.687488
+single 512 16 mixed 3.147904
+single 512 16 selected 658.284224
+single 512 16 bernstein_mixed 5.04048
+cross 512 4 official_mask 0.237888
+cross 512 4 original_unmasked 0.375264
+cross 512 4 mixed 1.561536
+cross 512 4 selected 476.443872
+cross 512 4 bernstein_mixed 2.52976
+cross 512 16 official_mask 1.196512
+cross 512 16 original_unmasked 2.71184
+cross 512 16 mixed 6.30768
+cross 512 16 selected 1693.951808
+cross 512 16 bernstein_mixed 10.062848
+random20 512 4 official_mask 2.437888
+random20 512 4 original_unmasked 4.733216
+random20 512 4 mixed 21.42
+random20 512 4 selected 2954.489568
+random20 512 4 bernstein_mixed 42.069568
+random20 512 16 official_mask 10.334496
+random20 512 16 original_unmasked 18.0048
+random20 512 16 mixed 84.58048
+random20 512 16 selected 4294.967295
+random20 512 16 bernstein_mixed 0.0
+random100 512 4 official_mask 42.475072
+random100 512 4 original_unmasked 51.259488
+random100 512 4 mixed 284.273664
+random100 512 4 selected 4294.967295
+random100 512 4 bernstein_mixed 0.0
+random100 512 16 official_mask 132.4024
+random100 512 16 original_unmasked 209.262624
+random100 512 16 mixed 1114.274592
+random100 512 16 selected 4294.967295
+random100 512 16 bernstein_mixed 0.0
+zoom 512 4 official_mask 19.442688
+zoom 512 4 original_unmasked 1.98192
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/scripts/images.py", line 66, in <module>
+    if __name__=='__main__':main()
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/scripts/images.py", line 56, in main
+    m,rgb,field=r.render(scene,label,s,w,h,spp,a,e);batch.append(m);arrays[label]=rgb;print(scene,w,spp,label,m['device_ms'],flush=True)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/render/runner.py", line 126, in render
+    self.ctx.finish();device=query.elapsed/1e6;compute=time.perf_counter()-t;t=time.perf_counter();rgb,field=self.read();read_s=time.perf_counter()-t;t=time.perf_counter()
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/round3/render/runner.py", line 121, in read
+    if self.ctx.error!='GL_NO_ERROR' or not all(np.isfinite(a).all() for a in arrays) or not np.any(arrays[1][:,:,:2]!=0):raise RuntimeError('Render GPU execution failed: GL, finite-output or nonzero-field check')
+RuntimeError: Render GPU execution failed: GL, finite-output or nonzero-field check

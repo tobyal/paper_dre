@@ -1,0 +1,20 @@
+{
+  "scene": "single",
+  "method": "official_mask",
+  "kernel": null,
+  "alpha": 0.1,
+  "events": 2,
+  "width": 512,
+  "height": 512,
+  "spp": 4,
+  "prepare_seconds": 0.004756053909659386,
+  "compile_seconds": 0.002195250242948532,
+  "device_ms": 0.135264,
+  "compute_wall_seconds": 0.002188136801123619,
+  "read_seconds": 0.02715742029249668,
+  "encode_seconds": 0.4502842575311661,
+  "offline_seconds": 0.4843886364251375,
+  "finite": true,
+  "precision": "float world state (infinite-only scenes keep inherited arithmetic)",
+  "input_sampling": "same float32 subpixel positions and original colors/scenes"
+}

@@ -81,6 +81,9 @@ def main():
             rr=[r for r in seq if r['family']==fam and r['method']==label and r['count']==1000];seqtable.append([fam,label,float(np.median([r['reverse']['p99'] for r in rr])),float(np.median([r['reference']['error']['p99'] for r in rr])) if rr[0]['reference'] else None])
     hrows=[[r['family'],r['count'],r['reference']['error']['p99'],r['reference']['error']['max'],r['reverse']['p99']] for r in hseq]
     maxref=max(r['difference']['max'] for r in cert['rows']);passed=sum(r['gate']['passed'] for r in gates)
+    conv=read('sequence_reference_convergence.json');unique_conv={r['family']:r for r in conv};convrows=[[fam,r['default']['n'],r['difference']['p99'],r['difference']['max']] for fam,r in unique_conv.items()]
+    repair=read('published_failure_repair.json');repairrows=[[r['mode'],r['alpha'],r['error']['p99'],r['error']['max']] for r in repair['rows']]
+    clean=read('clean_reproduction.json');tests=(ROOT/'experiments/clean_repro_1.log').read_text().strip().splitlines()[-1]
     status='通过冻结局部硬门槛' if final['passed'] else '未通过冻结局部硬门槛：'+', '.join(final['reasons'])
     decisions=[dict(scope='Fresh heldout local numerical gates',passed=final['passed'],reasons=final['reasons']),dict(scope='Speed challenge against same precision/model/alpha',threshold=1.5,rows=speed),dict(scope='Continuous Bernstein physical-design gain',status='Inherited Round 2 evidence, no new optimization'),dict(scope='Global exact area/reversibility',status='NOT CERTIFIED; excluded ill-conditioned geometry and long-sequence errors disclosed')]
     (ROOT/'experiments/decisions.json').write_text(json.dumps(decisions,indent=2))
@@ -123,6 +126,10 @@ mixed 保留补偿单精度积分与输出；state64 提升内部积分；world6
 E3 在普通近似 RK4 步已到后方外部后跳过剩余零速度长度，不进行 E2 的 22 次退出细化。
 它不提供精确退出时刻，也不声称 RK4 离散精确保面积。测试验证其与 E1 的离散结果一致而减少尾部步骤。
 
+对公开的旧最差 12 点重新在 GPU 求值，使用加严独立参考；这里只是回归证据，不是新留出：
+
+'''+table(['模式','alpha','P99','max'],repairrows)+'''
+
 ## 3. 开发与验证
 
 下面均为新验证集；恢复误差为全体 528 点，面积只在独立参考认可的有限差分样本上汇总。
@@ -159,7 +166,12 @@ state64 的 alpha=.05 在开发恢复相对门槛失败；完整原因见 local_
 
 ![长序列误差](../outputs/figures/sequences.png)
 
-1000 笔画 cluster/near_axis 的 12 点默认/加严参考收敛记录在 sequence_reference_convergence.json。
+1000 笔画参考默认/加严差值如下；相同 C1 物理模型的重复算术标签只计一次。
+这是有限子集检查，不是所有初值或任意精度参考认证。
+
+'''+table(['序列','点数','参考差 P99','参考差 max'],convrows)+'''
+
+病态复合可能放大有限 double 坐标变换误差；若参考差不可忽略，相应参考误差只能作为诊断而非可靠认证。
 新独立序列种子 202612107 只在锁定后执行：
 
 '''+table(['序列','笔画','参考 P99','参考 max','恢复 P99'],hrows)+'''
@@ -205,6 +217,8 @@ state64 的 alpha=.05 在开发恢复相对门槛失败；完整原因见 local_
 代码、输入、成功/失败原始输出、分组 TSV、图像和检查命令位于 round3/；
 大型缓存/渲染场仅留服务器，artifact_inventory.json 提供 SHA256，独立工作树记录见 clean_reproduction.json。
 复现入口和依赖见 README。所有早期冻结文件逐项核对，旧轮结论原样保留。
+
+'''+f'干净工作树源提交 `{clean["source_commit"]}`；实际测试结果：`{tests}`。另重新执行 352 点 smoke 与 22528 点标准 GPU 候选，全部完成；使用同一项目虚拟环境，未声称独立硬件/二进制环境。'+'''
 
 第三轮提供了有证据的数值修复与明确的性能负结果。更便宜的精度保持方案、病态长序列以及完整离散守恒仍是后续问题；本轮停止候选搜索，不扩大支撑、不利用新留出调参。
 完整未完成认证清单见 [limitations.md](limitations.md)。

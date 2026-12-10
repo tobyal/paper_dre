@@ -78,8 +78,8 @@ def main():
     seqtable=[]
     for fam in families:
         for label in ['official_mask','round2_C1','mixed','selected']:
-            rr=[r for r in seq if r['family']==fam and r['method']==label and r['count']==1000];seqtable.append([fam,label,float(np.median([r['reverse']['p99'] for r in rr])),float(np.median([r['reference']['error']['p99'] for r in rr])) if rr[0]['reference'] else None])
-    hrows=[[r['family'],r['count'],r['reference']['error']['p99'],r['reference']['error']['max'],r['reverse']['p99']] for r in hseq]
+            rr=[r for r in seq if r['family']==fam and r['method']==label and r['count']==1000];seqtable.append([fam,label,float(np.median([r['reverse']['p99'] for r in rr])),float(np.median([r['reference']['error']['p99'] for r in rr])) if rr[0]['reference'] else None,sum(r['invalid'] for r in rr)])
+    hrows=[[r['family'],r['count'],r['reference']['error']['p99'],r['reference']['error']['max'],r['reverse']['p99'],r['invalid']] for r in hseq]
     maxref=max(r['difference']['max'] for r in cert['rows']);passed=sum(r['gate']['passed'] for r in gates)
     conv=read('sequence_reference_convergence.json');unique_conv={r['family']:r for r in conv};convrows=[[fam,r['default']['n'],r['difference']['p99'],r['difference']['max']] for fam,r in unique_conv.items()]
     repair=read('published_failure_repair.json');repairrows=[[r['mode'],r['alpha'],r['error']['p99'],r['error']['max']] for r in repair['rows']]
@@ -164,11 +164,14 @@ state64 的 alpha=.05 在开发恢复相对门槛失败；完整原因见 local_
 短序列及小图颜色/场与旧实现逐位相同，另有完整 1000 笔画有效输出回归测试，新增 3 项均通过。
 应用驱动新 manifest 在重评前冻结，所有序列和完整帧/图像重新执行。单笔画候选、独立参考、输入与阈值没有改变，吞吐 shader library 源码完全相同，已有吞吐结果保留。
 
+第二次重跑明确捕获 mixed 密集恢复轨迹中的非有限点，哨兵正常。版本 3 保留其 NaN 终止状态，只继续求值其余独立样本，显式计数正向/恢复失败；不修补候选或隐藏失败。
+版本 2 的中止记录也完整归档，版本 3 全部序列重新执行，Renderer 与吞吐代码保持版本 2 原样。所有分位数对有限值计算，必须结合 invalid 列解读，含失败的行不算完整通过。
+
 3 个新种子 × 5 类序列 × 100/1000 笔画 × 4096 点。
 每组 C1 连续模型独立参考至少 100 点，所有三种子均补齐；对照原 mask 的误差主要用恢复度量，不能用 C1 参考充当它的真值。
 下表为 1000 笔画、三种子 P99 的中位数，单位是世界坐标距离，不是单笔画归一化误差。
 
-'''+table(['序列','方法','恢复 P99 中位数','同模型参考 P99 中位数'],seqtable)+'''
+'''+table(['序列','方法','恢复 P99 中位数','同模型参考 P99 中位数','失败点合计'],seqtable)+'''
 
 ![长序列误差](../outputs/figures/sequences.png)
 
@@ -180,7 +183,7 @@ state64 的 alpha=.05 在开发恢复相对门槛失败；完整原因见 local_
 病态复合可能放大有限 double 坐标变换误差；若参考差不可忽略，相应参考误差只能作为诊断而非可靠认证。
 新独立序列种子 202612107 只在锁定后执行：
 
-'''+table(['序列','笔画','参考 P99','参考 max','恢复 P99'],hrows)+'''
+'''+table(['序列','笔画','参考 P99','参考 max','恢复 P99','失败点'],hrows)+'''
 
 长序列误差和病态近轴敏感性不能由单笔画位置门槛排除。本轮没有新的全序列独立面积认证，不能声称完整守恒挑战已解决。
 

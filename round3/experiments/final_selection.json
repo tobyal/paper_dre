@@ -1,0 +1,52 @@
+{
+  "kernel": {
+    "family": "quintic",
+    "rc": 10.0,
+    "r0": 5.0,
+    "coordinates": "float64",
+    "compensated": true,
+    "support64": true,
+    "state": "float64",
+    "io": "float64"
+  },
+  "alpha": 0.05,
+  "events": 3,
+  "gate": {
+    "passed": true,
+    "reasons": [],
+    "detail": [
+      {
+        "split": "development",
+        "run_id": "8072a56504077afa-a0.05-e3-s0-gpu-standard-development",
+        "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-development",
+        "p99": 2.88748351430126e-06,
+        "area_p99": 0.0004264158322535107,
+        "reverse_p99": 5.0376076445150266e-05,
+        "trusted": 461
+      },
+      {
+        "split": "validation",
+        "run_id": "8072a56504077afa-a0.05-e3-s0-gpu-standard-validation",
+        "control": "8072a56504077afa-a0.1-e-1-s0-gpu-standard-validation",
+        "p99": 2.861257592122802e-06,
+        "area_p99": 0.0002533071534409347,
+        "reverse_p99": 6.996126825979727e-05,
+        "trusted": 462
+      }
+    ]
+  },
+  "validation_p99": 2.861257592122802e-06,
+  "source_commit": "6a0515c56a8afe7b00b6df39d16eeccae95a1f22",
+  "policy": "Selected only from development/validation by preregistered rule; applications and speed are reported as separate limitations, no new holdout selection.",
+  "hashes": {
+    "configs/frozen_manifest.json": "bbeb03adc6823139b79f1a7fbe6152b20b1657bfc3201026cd8c1730aa87d5c9",
+    "configs/application_manifest.json": "cf4d458b5803b025cc222db5a8724f6c123877cbca10d4d8f712795a2b23c0eb",
+    "configs/application_driver_manifest_v2.json": "dd7137f47460dbda577d44e8a5c29f5c51cf6f912f5b2a6edd72ed1b6318543a",
+    "configs/application_driver_manifest_v3.json": "5d1229ccf1c2fd917a9e5ac2557415ef478b70777c6ef09d44f78de55e60b9a3",
+    "configs/application_driver_manifest_v4.json": "afa3b2812700b244735b86e45ec436715036c8e920f9225c1abbcea048ff2090",
+    "solvers/core.glsl": "aeeeeb718e560274ef5fa9cfc5b992db8341e586db580ba3b05997b7233fb3e3",
+    "solvers/runtime.py": "a5581f7d34c97a08a3c9c9bce4ccf974603b765f2853e83b7992e10f7819fd48",
+    "gpu/runner.py": "29b104758cc386eeb15684813a2971639992f65f854c8abf77eb63729187d062",
+    "scripts/final_evaluate.py": "9e305c618bd640500843b1bfe6b2b50dcf67a1fc2b594b8f01e6d63beddaeb8b"
+  }
+}

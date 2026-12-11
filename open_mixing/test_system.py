@@ -11,8 +11,9 @@ def test_ordered_grid_preserves_points_crossing_cells():
     p=np.random.default_rng(81).uniform(-.8,.8,(2048,2)).astype('f4')
     args=(gpu,st,k,(96,64),VIEWS['overview'],'official')
     scan,_=RenderJob(*args,'scan').map(p)
-    indexed,n=RenderJob(*args,'grid64').map(p)
-    assert np.count_nonzero(np.max(abs(scan-p),axis=1)>.065)>100
+    job=RenderJob(*args,'grid64')
+    indexed,n=job.map(p)
+    assert np.count_nonzero(np.any(np.floor(scan*job.scale)!=np.floor(p*job.scale),axis=1))>100
     assert np.array_equal(scan,indexed)
     assert n.mean()<len(st)/2
 

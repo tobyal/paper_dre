@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-11",
+  "base": "543382d90a5cb4274f1f31541186acb09150fc30",
+  "research_question": "End-to-end incompressible 2D mixing, sharp source sampling, resolution independence and useful interactive previews",
+  "development": ["single", "curve", "sparse", "dense", "comb"],
+  "heldout": ["heldout_curve", "heldout_sparse", "heldout_dense"],
+  "render": {"standard": [384, 256, 4], "preview": [384, 256, 1], "large": [1920, 1080, 4], "progressive_spp": [1, 4, 16, 64], "crop_reference": [24, 16, 64]},
+  "timing": {"warmups": 2, "repeats": 5, "order_seed": 202612111, "fairness": "Equal samples and colors; same context; steady-state end-to-end includes dispatch, sync, final RGB read, and validation. Cold stages described independently."},
+  "same_model_gate": {"max_world_map_error": 0, "max_rgb_error": 0, "invalid": 0, "preview_speed_target": 1.25},
+  "new_model_gate": {"inverse_p99_world": 0.0002, "area_p99": 0.003, "folds": 0, "invalid": 0, "min_core_drag_ratio_to_ideal": 0.65, "min_mixing_interface_ratio_to_official": 0.8},
+  "index_variants": ["scan", "block", "grid32", "grid64"],
+  "rules": "Same-model identity includes full RGB and sampled coordinates. Model differences are evaluated by each model's independent reference plus task behavior metrics. Screen on development; lock variant before heldout; report failures. Spatial indices contain stroke bounds only. Default workloads use fixed user-visible source, path, region, and sample offsets. Large-field arrays stay on server with checksums."
+}

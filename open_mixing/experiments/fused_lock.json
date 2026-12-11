@@ -1,0 +1,17 @@
+{
+  "files": {
+    "fused.py": "be5419e0257c5f288bde04aec96ad30954908427742770645f06a190fb49881c",
+    "fused_experiment.py": "75008f3e90a278b4244bcd026242b4f30c6bc201dd517f4bdf1c7ac974e24bde",
+    "pipeline.py": "3436e1dc6e5710dc3eb72a96b3de850c7392e24d2d62b96f93dbcc058b60a55d",
+    "index.py": "a6b6ed329f51d40f61ba6e9de7991e0b9de13025071727e7249f50059e69bc1e",
+    "scenes.py": "e224d4d405ab1d1269561a7ab1ce0ca68372bd53e6dfd0da0c55503808c44616"
+  },
+  "shader_sha256": "824b661a12fdd9f66f9910351528af575473fb08abcf36e5c351e372e1334206",
+  "selected": "fused_grid64",
+  "score_ms": {
+    "official_full": 6.426842321899322,
+    "staged_grid64": 6.412135500679389,
+    "fused_scan": 3.600553920180663,
+    "fused_grid64": 3.312441770249129
+  }
+}

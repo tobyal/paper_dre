@@ -1,0 +1,140 @@
+[
+  {
+    "mode": "full_frame",
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "phase_rows": 256,
+    "wall_ms": [
+      12.025313451886177,
+      14.741860330104828,
+      10.413315147161484,
+      9.158115833997726,
+      15.154115855693817
+    ],
+    "median_ms": 12.025313451886177,
+    "drift_buffer_bytes": 1048576,
+    "image": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "finite": true,
+    "exact": true
+  },
+  {
+    "mode": "all_rows",
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "phase_rows": 256,
+    "wall_ms": [
+      9.712133556604385,
+      9.650131687521935,
+      9.953822940587997,
+      9.211061522364616,
+      10.386580601334572
+    ],
+    "median_ms": 9.712133556604385,
+    "drift_buffer_bytes": 2048,
+    "image": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "finite": true,
+    "exact": true
+  },
+  {
+    "mode": "canonical_strip",
+    "width": 512,
+    "height": 512,
+    "spp": 4,
+    "phase_rows": 256,
+    "wall_ms": [
+      11.98885403573513,
+      10.444872081279755,
+      8.772855624556541,
+      10.628731921315193,
+      10.288797318935394
+    ],
+    "median_ms": 10.444872081279755,
+    "drift_buffer_bytes": 1024,
+    "image": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "finite": true,
+    "exact": true
+  },
+  {
+    "mode": "full_frame",
+    "width": 1536,
+    "height": 1024,
+    "spp": 16,
+    "phase_rows": 256,
+    "wall_ms": [
+      74.22181963920593,
+      61.621878296136856,
+      57.826561853289604,
+      54.86873723566532,
+      56.62899650633335
+    ],
+    "median_ms": 57.826561853289604,
+    "drift_buffer_bytes": 6291456,
+    "image": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "finite": true,
+    "exact": true
+  },
+  {
+    "mode": "all_rows",
+    "width": 1536,
+    "height": 1024,
+    "spp": 16,
+    "phase_rows": 256,
+    "wall_ms": [
+      61.607709154486656,
+      60.580283403396606,
+      52.91029065847397,
+      72.0381885766983,
+      50.253862515091896
+    ],
+    "median_ms": 60.580283403396606,
+    "drift_buffer_bytes": 4096,
+    "image": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "finite": true,
+    "exact": true
+  },
+  {
+    "mode": "canonical_strip",
+    "width": 1536,
+    "height": 1024,
+    "spp": 16,
+    "phase_rows": 256,
+    "wall_ms": [
+      68.85298527777195,
+      70.91795280575752,
+      55.46039529144764,
+      55.953340604901314,
+      50.92175863683224
+    ],
+    "median_ms": 55.953340604901314,
+    "drift_buffer_bytes": 1024,
+    "image": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "finite": true,
+    "exact": true
+  }
+]

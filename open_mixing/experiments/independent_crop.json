@@ -1,0 +1,182 @@
+[
+  {
+    "model": "official",
+    "reference": {
+      "key": "09dca239f4fb9d5b8081583386e0237b5717b93d000a46b8674d20cef59afa05",
+      "seconds": 41.474748050794005,
+      "invalid": 0,
+      "nfev": 24848196,
+      "n": 24576,
+      "tight": false,
+      "g": 0.0
+    },
+    "tightened": {
+      "key": "3cf47d49a96de2716499580a7f4b0f568d22f1e5a170332948bb466df44ea90f",
+      "seconds": 1.7688555791974068,
+      "invalid": 0,
+      "nfev": 368212,
+      "n": 128,
+      "tight": true,
+      "g": 0.0
+    },
+    "result": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "position": {
+      "n": 24576,
+      "invalid": 0,
+      "mean": 1.2072742634966838e-05,
+      "rmse": 1.77205335451992e-05,
+      "p50": 1.02428153065601e-05,
+      "p95": 3.3191607193140515e-05,
+      "p99": 3.7322895916040756e-05,
+      "max": 0.0005520016573014905,
+      "worst_index": 15189
+    },
+    "reference_convergence": {
+      "n": 128,
+      "invalid": 0,
+      "mean": 1.917889508688825e-13,
+      "rmse": 2.7533876791918544e-13,
+      "p50": 1.1082995891461958e-13,
+      "p95": 6.499246509173218e-13,
+      "p99": 7.849165218660321e-13,
+      "max": 8.656360493379518e-13,
+      "worst_index": 15
+    }
+  },
+  {
+    "model": "mixed",
+    "reference": {
+      "key": "4f877748d4d1ef3264f93fbee7c7f2d6954809c032c2729c0d567cb416314375",
+      "seconds": 95.86241519264877,
+      "invalid": 0,
+      "nfev": 43009752,
+      "n": 24576,
+      "tight": false,
+      "g": 0.0
+    },
+    "tightened": {
+      "key": "e86a1e1ae19c91c2cd9b229f5762cc5e1a695f7fcb8167286942db16170db26a",
+      "seconds": 3.630489692091942,
+      "invalid": 0,
+      "nfev": 456940,
+      "n": 128,
+      "tight": true,
+      "g": 0.0
+    },
+    "result": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "position": {
+      "n": 24576,
+      "invalid": 0,
+      "mean": 3.336460285838325e-07,
+      "rmse": 3.818928481756697e-07,
+      "p50": 2.815214121861799e-07,
+      "p95": 7.198511212045174e-07,
+      "p99": 8.257100600842554e-07,
+      "max": 1.1699269518794163e-06,
+      "worst_index": 9983
+    },
+    "reference_convergence": {
+      "n": 128,
+      "invalid": 0,
+      "mean": 2.8816510212509564e-11,
+      "rmse": 1.0169423609380479e-10,
+      "p50": 1.3741111085418026e-12,
+      "p95": 2.0938219868846536e-10,
+      "p99": 5.391512232564959e-10,
+      "max": 7.043489112618088e-10,
+      "worst_index": 46
+    }
+  },
+  {
+    "model": "world64",
+    "reference": {
+      "key": "4f877748d4d1ef3264f93fbee7c7f2d6954809c032c2729c0d567cb416314375",
+      "seconds": 95.86241519264877,
+      "invalid": 0,
+      "nfev": 43009752,
+      "n": 24576,
+      "tight": false,
+      "g": 0.0
+    },
+    "tightened": {
+      "key": "e86a1e1ae19c91c2cd9b229f5762cc5e1a695f7fcb8167286942db16170db26a",
+      "seconds": 3.630489692091942,
+      "invalid": 0,
+      "nfev": 456940,
+      "n": 128,
+      "tight": true,
+      "g": 0.0
+    },
+    "result": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "position": {
+      "n": 24576,
+      "invalid": 0,
+      "mean": 4.0883784349874603e-08,
+      "rmse": 4.7994391672297205e-08,
+      "p50": 3.2339014434206434e-08,
+      "p95": 9.054613059941696e-08,
+      "p99": 1.2642988896220308e-07,
+      "max": 1.7222324329202464e-07,
+      "worst_index": 17686
+    },
+    "reference_convergence": {
+      "n": 128,
+      "invalid": 0,
+      "mean": 2.8816510212509564e-11,
+      "rmse": 1.0169423609380479e-10,
+      "p50": 1.3741111085418026e-12,
+      "p95": 2.0938219868846536e-10,
+      "p99": 5.391512232564959e-10,
+      "max": 7.043489112618088e-10,
+      "worst_index": 46
+    }
+  },
+  {
+    "model": "dipole",
+    "reference": {
+      "algorithm": "Independent polar composition of exact swirl subflows"
+    },
+    "tightened": {
+      "algorithm": "Independent polar composition of exact swirl subflows"
+    },
+    "result": {
+      "mse": 0.0,
+      "psnr": null,
+      "maximum": 0.0
+    },
+    "position": {
+      "n": 24576,
+      "invalid": 0,
+      "mean": 2.621141789757705e-07,
+      "rmse": 9.496724590171178e-07,
+      "p50": 9.928253459783568e-08,
+      "p95": 7.463028271102733e-07,
+      "p99": 3.680680492777883e-06,
+      "max": 3.6999819689412506e-05,
+      "worst_index": 11735
+    },
+    "reference_convergence": {
+      "n": 128,
+      "invalid": 0,
+      "mean": 0.0,
+      "rmse": 0.0,
+      "p50": 0.0,
+      "p95": 0.0,
+      "p99": 0.0,
+      "max": 0.0,
+      "worst_index": 0
+    }
+  }
+]

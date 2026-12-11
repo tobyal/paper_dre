@@ -1,0 +1,41 @@
+{
+  "method": "fused_grid64",
+  "size": [
+    257,
+    193
+  ],
+  "region": [
+    -0.53,
+    0.61,
+    -0.28,
+    0.46
+  ],
+  "history_size": 64,
+  "cold_seconds": 0.21869488805532455,
+  "index_bytes": 32768,
+  "index_build_seconds": 0.0009871870279312134,
+  "device_buffer_bytes": 1620284,
+  "progress": [
+    {
+      "spp": 1,
+      "end_ms": 4.2714923620224,
+      "sync_ms": 2.0045656710863113,
+      "finite": true,
+      "encode_save_ms": 13.576136901974678
+    },
+    {
+      "spp": 4,
+      "end_ms": 1.777036115527153,
+      "sync_ms": 0.7596593350172043,
+      "finite": true,
+      "encode_save_ms": 12.132329866290092
+    },
+    {
+      "spp": 16,
+      "end_ms": 2.160070464015007,
+      "sync_ms": 1.111472025513649,
+      "finite": true,
+      "encode_save_ms": 12.014646083116531
+    }
+  ]
+}

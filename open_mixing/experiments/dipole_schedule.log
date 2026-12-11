@@ -1,0 +1,30 @@
+[
+  {
+    "length_r": 0.2,
+    "gpu_ratio": 0.3999999463558197,
+    "gpu_steps": 1,
+    "independent_ratio": 0.3999999582043463,
+    "independent_steps": 1
+  },
+  {
+    "length_r": 1.4,
+    "gpu_ratio": 2.799999952316284,
+    "gpu_steps": 3,
+    "independent_ratio": 2.7999998694627126,
+    "independent_steps": 3
+  },
+  {
+    "length_r": 8.0,
+    "gpu_ratio": 15.999999046325684,
+    "gpu_steps": 16,
+    "independent_ratio": 16.000000041926306,
+    "independent_steps": 17
+  },
+  {
+    "length_r": 26.0,
+    "gpu_ratio": 52.000003814697266,
+    "gpu_steps": 53,
+    "independent_ratio": 52.00000016243632,
+    "independent_steps": 53
+  }
+]

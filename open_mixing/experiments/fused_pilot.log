@@ -1,0 +1,27 @@
+sparse 202612121 (384, 256) 1 official_full 5.7488 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+sparse 202612121 (384, 256) 1 staged_grid64 5.6525 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+sparse 202612121 (384, 256) 1 fused_scan 2.7108 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+sparse 202612121 (384, 256) 1 fused_grid64 2.1885 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+sparse 202612121 (384, 256) 4 official_full 8.6638 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+sparse 202612121 (384, 256) 4 staged_grid64 7.5634 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+sparse 202612121 (384, 256) 4 fused_scan 5.9036 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+sparse 202612121 (384, 256) 4 fused_grid64 3.9721 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+dense 202612122 (384, 256) 1 official_full 5.1107 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+dense 202612122 (384, 256) 1 staged_grid64 5.551 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+dense 202612122 (384, 256) 1 fused_scan 2.4259 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+dense 202612122 (384, 256) 1 fused_grid64 2.4941 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+dense 202612122 (384, 256) 4 official_full 8.1339 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+dense 202612122 (384, 256) 4 staged_grid64 8.6739 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+dense 202612122 (384, 256) 4 fused_scan 5.0335 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+dense 202612122 (384, 256) 4 fused_grid64 5.4516 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+ribbons 202612123 (384, 256) 1 official_full 4.5138 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+ribbons 202612123 (384, 256) 1 staged_grid64 4.4963 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+ribbons 202612123 (384, 256) 1 fused_scan 1.9689 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+ribbons 202612123 (384, 256) 1 fused_grid64 1.9848 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+ribbons 202612123 (384, 256) 4 official_full 7.54 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+ribbons 202612123 (384, 256) 4 staged_grid64 7.5096 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+ribbons 202612123 (384, 256) 4 fused_scan 5.663 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+ribbons 202612123 (384, 256) 4 fused_grid64 5.6306 {'mse': 0.0, 'psnr': None, 'maximum': 0.0}
+[research/open-mixing-20261211 e96233c] Lock fused rendering choice before new path seeds
+ 1 file changed, 17 insertions(+)
+ create mode 100644 open_mixing/experiments/fused_lock.json

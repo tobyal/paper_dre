@@ -1,0 +1,23 @@
+F.                                                                       [100%]
+=================================== FAILURES ===================================
+______________ test_ordered_grid_preserves_points_crossing_cells _______________
+
+    def test_ordered_grid_preserves_points_crossing_cells():
+        gpu=Pipeline()
+        st,k=scene('comb')
+        p=np.random.default_rng(81).uniform(-.8,.8,(2048,2)).astype('f4')
+        args=(gpu,st,k,(96,64),VIEWS['overview'],'official')
+        scan,_=RenderJob(*args,'scan').map(p)
+        indexed,n=RenderJob(*args,'grid64').map(p)
+>       assert np.count_nonzero(np.max(abs(scan-p),axis=1)>.065)>100
+E       assert 5 > 100
+E        +  where 5 = <function count_nonzero at 0x7f657b35d130>(array([0.0367597 , 0.00434464, 0.05180675, ..., 0.0185357 , 0.01917994,\n       0.0099349 ], dtype=float32) > 0.065)
+E        +    where <function count_nonzero at 0x7f657b35d130> = np.count_nonzero
+E        +    and   array([0.0367597 , 0.00434464, 0.05180675, ..., 0.0185357 , 0.01917994,\n       0.0099349 ], dtype=float32) = <function max at 0x7f657b352370>(array([[0.0367597 , 0.00219035],\n       [0.00434464, 0.00168017],\n       [0.01243283, 0.05180675],\n       ...,\n       [0.00543112, 0.0185357 ],\n       [0.00430162, 0.01917994],\n       [0.00496936, 0.0099349 ]], dtype=float32), axis=1)
+E        +      where <function max at 0x7f657b352370> = np.max
+E        +      and   array([[0.0367597 , 0.00219035],\n       [0.00434464, 0.00168017],\n       [0.01243283, 0.05180675],\n       ...,\n       [0.00543112, 0.0185357 ],\n       [0.00430162, 0.01917994],\n       [0.00496936, 0.0099349 ]], dtype=float32) = abs((array([[-0.06865903, -0.46358505],\n       [ 0.6636044 ,  0.17842294],\n       [-0.07629462,  0.05672083],\n       ...,\n       [-0.2887372 ,  0.34902152],\n       [-0.07763012, -0.39357838],\n       [-0.15245336, -0.4499259 ]], dtype=float32) - array([[-0.10541873, -0.4613947 ],\n       [ 0.65925974,  0.17674278],\n       [-0.08872744,  0.00491408],\n       ...,\n       [-0.29416832,  0.36755723],\n       [-0.08193174, -0.37439844],\n       [-0.15742272, -0.439991  ]], dtype=float32)))
+
+open_mixing/test_system.py:15: AssertionError
+=========================== short test summary info ============================
+FAILED open_mixing/test_system.py::test_ordered_grid_preserves_points_crossing_cells
+1 failed, 1 passed in 0.99s

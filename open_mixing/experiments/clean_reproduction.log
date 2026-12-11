@@ -1,0 +1,110 @@
+67eab145f005ac9cc9cc853f58ac0ffc9ad18264
+{
+  "passed": true,
+  "checks": [
+    {
+      "manifest": "inherited_manifest.json",
+      "count": 1632,
+      "mismatches": []
+    },
+    {
+      "manifest": "frozen_manifest.json",
+      "count": 15,
+      "mismatches": []
+    },
+    {
+      "manifest": "application_manifest.json",
+      "count": 33,
+      "mismatches": []
+    },
+    {
+      "manifest": "application_driver_manifest_v2.json",
+      "count": 6,
+      "mismatches": []
+    },
+    {
+      "manifest": "application_driver_manifest_v3.json",
+      "count": 5,
+      "mismatches": []
+    },
+    {
+      "manifest": "application_driver_manifest_v4.json",
+      "count": 5,
+      "mismatches": []
+    }
+  ]
+}
+.....................................................                    [100%]
+=============================== warnings summary ===============================
+tests/test_coordinates.py::test_axis_long
+  /mnt/sda/ubuntu/lkx/papers/paper_dre/.venv/lib/python3.10/site-packages/scipy/integrate/_ivp/rk.py:528: RuntimeWarning: invalid value encountered in scalar divide
+    return np.abs(h) * err5_norm_2 / np.sqrt(denom * len(scale))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+53 passed, 1 warning in 30.17s
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/open_mixing/.repro/open_mixing/experiment.py", line 185, in <module>
+    main()
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/open_mixing/.repro/open_mixing/experiment.py", line 151, in main
+    rows.extend(capacity(gpu,'curve',64,48,4,'official',VARIANTS+['official_full'],'overview',False))
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/open_mixing/.repro/open_mixing/experiment.py", line 50, in capacity
+    np.savez_compressed(ROOT/'data'/f'{name}.npz', strokes=strokes, color=kind)
+  File "/usr/local/lib/python3.10/dist-packages/numpy/lib/npyio.py", line 710, in savez_compressed
+    _savez(file, args, kwds, True)
+  File "/usr/local/lib/python3.10/dist-packages/numpy/lib/npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+  File "/usr/local/lib/python3.10/dist-packages/numpy/lib/npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+  File "/usr/lib/python3.10/zipfile.py", line 1270, in __init__
+    self.fp = io.open(file, filemode)
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/sda/ubuntu/lkx/papers/paper_dre/open_mixing/.repro/open_mixing/data/curve.npz'
+
+Retry smoke with empty output directories created. Frozen source unmodified.
+curve overview official scan 4 1.5 True 64.0
+curve overview official block 4 3.592 True 48.51
+curve overview official grid32 4 0.716 True 5.61
+curve overview official grid64 4 0.796 True 5.03
+curve overview official official_full 4 0.735 True 64.0
+curve overview dipole scan 4 0.773 True 64.0
+curve overview dipole grid32 4 2.556 True 5.63
+curve overview world64 scan 4 142.395 True 64.0
+curve overview world64 grid32 4 157.07 True 5.63
+{
+  "method": "fused_grid64",
+  "size": [
+    129,
+    97
+  ],
+  "region": [
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "history_size": 1024,
+  "cold_seconds": 0.2166001982986927,
+  "index_bytes": 524288,
+  "index_build_seconds": 0.012229874730110168,
+  "device_buffer_bytes": 1104540,
+  "progress": [
+    {
+      "spp": 1,
+      "end_ms": 2.575550228357315,
+      "sync_ms": 1.7755571752786636,
+      "finite": true,
+      "encode_save_ms": 10.697387158870697
+    },
+    {
+      "spp": 4,
+      "end_ms": 1.1750627309083939,
+      "sync_ms": 0.8220989257097244,
+      "finite": true,
+      "encode_save_ms": 5.274344235658646
+    }
+  ]
+}
+CLEAN_WORKTREE_REPRODUCTION_PASS

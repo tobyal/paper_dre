@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/open_mixing/experiment.py", line 185, in <module>
+    main()
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/open_mixing/experiment.py", line 151, in main
+    rows.extend(capacity(gpu,'curve',64,48,4,'official',VARIANTS+['official_full'],'overview',False))
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/open_mixing/experiment.py", line 72, in capacity
+    truth, baseline_visits = jobs[control].map(p)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dre/open_mixing/pipeline.py", line 197, in map
+    raise ValueError('Point batch exceeds render buffer capacity')
+ValueError: Point batch exceeds render buffer capacity

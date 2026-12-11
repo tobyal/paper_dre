@@ -1,0 +1,32 @@
+{
+  "chosen": "grid64",
+  "scores": {
+    "scan": {
+      "passed": true,
+      "geometric_mean_ms": 11.336028571088793
+    },
+    "block": {
+      "passed": true,
+      "geometric_mean_ms": 11.362312372639225
+    },
+    "grid32": {
+      "passed": true,
+      "geometric_mean_ms": 11.107177405331036
+    },
+    "grid64": {
+      "passed": true,
+      "geometric_mean_ms": 10.84239835468264
+    }
+  },
+  "data_policy": "One global index variant from the five development scenes; no selection from heldout.",
+  "files": {
+    "protocol.json": "9212e687392ce5f0d6803fcb1fa056f1f0661c4e2a053a5d1008c83977a66c9e",
+    "scenes.py": "e224d4d405ab1d1269561a7ab1ce0ca68372bd53e6dfd0da0c55503808c44616",
+    "pipeline.py": "3436e1dc6e5710dc3eb72a96b3de850c7392e24d2d62b96f93dbcc058b60a55d",
+    "index.py": "a6b6ed329f51d40f61ba6e9de7991e0b9de13025071727e7249f50059e69bc1e",
+    "quality.py": "9d057d47e693557d4d33d6fdc7bc6f16ac683c9b86244046519d2d32829b12e1",
+    "reference.py": "8419a059f7588bc2946e02bc7e6bc52f126a591a6e1eab20164b519be4dcf401",
+    "dipole.glsl": "ed019b8935153292929cf2ad40799f91c4d9611f5246b13db64b0fe2afcb9e14",
+    "experiment.py": "e85c56311c6469ec90cae9bdc14e0f28bf5f7baf4c4b16eed819b9fb4377ce37"
+  }
+}

@@ -65,7 +65,7 @@ def capacity(gpu, name, width, height, samples, model, modes, view, timings=True
             if i>=CFG['timing']['warmups'] or not timings:
                 runs[mode].append(meta)
             images[mode] = rgb
-    p = rng.uniform([domain[0],domain[2]],[domain[1],domain[3]],(4096,2)).astype('f4')
+    p = rng.uniform([domain[0],domain[2]],[domain[1],domain[3]],(min(4096,width*height-1),2)).astype('f4')
     raw = dict(points=p, strokes=strokes)
     scan = modes.index('scan') if 'scan' in modes else 0
     control = modes[scan]
